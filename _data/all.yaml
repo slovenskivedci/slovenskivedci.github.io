@@ -936,6 +936,39 @@
   affiliationurl: Norwegian_Institute_for_Air_Research
   cityurl: Kjeller
   sexurl: zena
+- name: Pavol Bauer
+  last: Bauer
+  year: 1962
+  sex: "mu\u017E"
+  position: profesor
+  field: elektronika
+  pribeh: "V Delfte u\u010D\xED silov\xFA elektroniku, aby energia pr\xFAdila tam,\
+    \ kam m\xE1, nie tam, kam sa jej chce."
+  affiliation: Delft University of Technology
+  city: Delft
+  country: Holandsko
+  hindex: 76
+  scholar: https://scholar.google.com/citations?user=hH3CJhcAAAAJ&amp
+  last_update: '2026-11-28'
+  links:
+  - - twitter
+    - https://twitter.com/bauer_p
+  - - web
+    - https://www.tudelft.nl/staff/p.bauer/?cHash=96dc8f6d55c5ea75995f7e9d5b68a50d
+  - - "\u017Eivotopis"
+    - https://www.tudelft.nl/en/staff/p.bauer/
+  img: Pavol_Bauer_size_280px.jpg
+  photos_alt:
+  - alt/Pavol_Bauer_alt1.jpg
+  update_status: UPDATED
+  countryurl: Holandsko
+  fieldurl: elektronika
+  area: "in\u017Einierstvo"
+  areaurl: inzinierstvo
+  positionurl: profesor
+  affiliationurl: Delft_University_of_Technology
+  cityurl: Delft
+  sexurl: muz
 - name: Marek Majdan
   last: Majdan
   year: 1980
@@ -1017,39 +1050,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
-- name: Pavol Bauer
-  last: Bauer
-  year: 1962
-  sex: "mu\u017E"
-  position: profesor
-  field: elektronika
-  pribeh: "V Delfte u\u010D\xED silov\xFA elektroniku, aby energia pr\xFAdila tam,\
-    \ kam m\xE1, nie tam, kam sa jej chce."
-  affiliation: Delft University of Technology
-  city: Delft
-  country: Holandsko
-  hindex: 75
-  scholar: https://scholar.google.com/citations?user=hH3CJhcAAAAJ&amp
-  last_update: '2026-10-11'
-  links:
-  - - twitter
-    - https://twitter.com/bauer_p
-  - - web
-    - https://www.tudelft.nl/staff/p.bauer/?cHash=96dc8f6d55c5ea75995f7e9d5b68a50d
-  - - "\u017Eivotopis"
-    - https://www.tudelft.nl/en/staff/p.bauer/
-  img: Pavol_Bauer_size_280px.jpg
-  photos_alt:
-  - alt/Pavol_Bauer_alt1.jpg
-  update_status: UPDATED
-  countryurl: Holandsko
-  fieldurl: elektronika
-  area: "in\u017Einierstvo"
-  areaurl: inzinierstvo
-  positionurl: profesor
-  affiliationurl: Delft_University_of_Technology
-  cityurl: Delft
-  sexurl: muz
 - name: "Vladim\xEDr Bencko"
   last: Bencko
   year: '1938'
@@ -1118,6 +1118,47 @@
   affiliationurl: University_of_Regensburg
   cityurl: Regensburg
   sexurl: muz
+- name: "Peter \u0160vihra"
+  last: Svihra
+  year: '1993'
+  sex: "mu\u017E"
+  position: vedec
+  field: "subjadrov\xE1 fyzika"
+  pribeh: "V CERN-e stavia krem\xEDkov\xE9 pixely pre ATLAS, aby ka\u017Ed\xE1 zr\xE1\
+    \u017Eka dostala ostr\xFA fotografiu, nie rozmazan\xFA historku."
+  affiliation: CERN
+  city: "\u017Deneva"
+  country: "\u0160vaj\u010Diarsko"
+  hindex: 74
+  scholar: https://scholar.google.com/citations?user=Ud3obX9UjLcC
+  last_update: '2026-11-28'
+  links:
+  - - "Denn\xEDk N"
+    - https://dennikn.sk/3366861/vyskum-v-cern-e-nam-rozok-o-par-centov-nezlacni-no-z-dlhodobeho-hladiska-zlepsuje-kvalitu-zivota-hovori-experimentalny-fyzik/
+  - - Forbes
+    - https://www.forbes.sk/lists/rebricek-30pod30-rocnik-2023/veda-a-vzdelavanie/peter-svihra/
+  - - instagram
+    - https://www.instagram.com/peter.svihra/
+  - - LinkedIn
+    - https://www.linkedin.com/in/peter-svihra/
+  - - orcid
+    - https://orcid.org/0000-0002-7811-2147
+  - - twitter
+    - https://twitter.com/svihrapeter
+  - - web
+    - https://ep-rnd.web.cern.ch/person/peter-svihra
+  - - "\u017Eivotopis"
+    - https://uni-freiburg.de/frias/dr-peter-svihra/
+  img: Peter_Svihra_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Svajciarsko
+  fieldurl: subjadrova_fyzika
+  area: fyzika
+  areaurl: fyzika
+  positionurl: vedec
+  affiliationurl: CERN
+  cityurl: Zeneva
+  sexurl: muz
 - name: "Jarom\xEDr Pastorek"
   last: Pastorek
   year: 1957-2026
@@ -1156,47 +1197,6 @@
   positionurl: profesor
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
-  sexurl: muz
-- name: "Peter \u0160vihra"
-  last: Svihra
-  year: '1993'
-  sex: "mu\u017E"
-  position: vedec
-  field: "subjadrov\xE1 fyzika"
-  pribeh: "V CERN-e stavia krem\xEDkov\xE9 pixely pre ATLAS, aby ka\u017Ed\xE1 zr\xE1\
-    \u017Eka dostala ostr\xFA fotografiu, nie rozmazan\xFA historku."
-  affiliation: CERN
-  city: "\u017Deneva"
-  country: "\u0160vaj\u010Diarsko"
-  hindex: 73
-  scholar: https://scholar.google.com/citations?user=Ud3obX9UjLcC
-  last_update: '2026-11-15'
-  links:
-  - - "Denn\xEDk N"
-    - https://dennikn.sk/3366861/vyskum-v-cern-e-nam-rozok-o-par-centov-nezlacni-no-z-dlhodobeho-hladiska-zlepsuje-kvalitu-zivota-hovori-experimentalny-fyzik/
-  - - Forbes
-    - https://www.forbes.sk/lists/rebricek-30pod30-rocnik-2023/veda-a-vzdelavanie/peter-svihra/
-  - - instagram
-    - https://www.instagram.com/peter.svihra/
-  - - LinkedIn
-    - https://www.linkedin.com/in/peter-svihra/
-  - - orcid
-    - https://orcid.org/0000-0002-7811-2147
-  - - twitter
-    - https://twitter.com/svihrapeter
-  - - web
-    - https://ep-rnd.web.cern.ch/person/peter-svihra
-  - - "\u017Eivotopis"
-    - https://uni-freiburg.de/frias/dr-peter-svihra/
-  img: Peter_Svihra_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Svajciarsko
-  fieldurl: subjadrova_fyzika
-  area: fyzika
-  areaurl: fyzika
-  positionurl: vedec
-  affiliationurl: CERN
-  cityurl: Zeneva
   sexurl: muz
 - name: Pavel Cheben
   last: Cheben
@@ -5791,6 +5791,37 @@
   affiliationurl: University_of_Strathclyde
   cityurl: Glasgow
   sexurl: muz
+- name: Alexander V. Sirotkin
+  last: Sirotkin
+  year: 1954
+  sex: "mu\u017E"
+  position: profesor
+  field: "biol\xF3gia reprodukcie"
+  pribeh: "V Nitre \u010D\xEDta vaje\u010Dn\xEDky a oocyty ako laborat\xF3rium bud\xFA\
+    cnosti st\xE1da."
+  affiliation: "Univerzita Kon\u0161tant\xEDna Filozofa"
+  city: Nitra
+  country: Slovensko
+  hindex: 46
+  scholar: https://scholar.google.sk/citations?hl=en&amp;user=hVqCXAcAAAAJ
+  last_update: '2026-11-28'
+  links:
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Alexander_Sirotkin
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/U-3466-2017
+  - - "\u017Eivotopis"
+    - https://portal.ukf.sk/kvalita/upload/inauguracie/5/1428071166_1440_551ea2fe525e0_zivotopis_asirotkin.pdf
+  img: Alexander_Sirotkin_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: biologia_reprodukcie
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesor
+  affiliationurl: Univerzita_Konstantina_Filozofa
+  cityurl: Nitra
+  sexurl: muz
 - name: "Viera Sk\xE1kalov\xE1"
   last: Skakalova
   year: ''
@@ -6127,37 +6158,6 @@
   positionurl: vedec
   affiliationurl: Apple
   cityurl: Seattle
-  sexurl: muz
-- name: Alexander V. Sirotkin
-  last: Sirotkin
-  year: 1954
-  sex: "mu\u017E"
-  position: profesor
-  field: "biol\xF3gia reprodukcie"
-  pribeh: "V Nitre \u010D\xEDta vaje\u010Dn\xEDky a oocyty ako laborat\xF3rium bud\xFA\
-    cnosti st\xE1da."
-  affiliation: "Univerzita Kon\u0161tant\xEDna Filozofa"
-  city: Nitra
-  country: Slovensko
-  hindex: 45
-  scholar: https://scholar.google.sk/citations?hl=en&amp;user=hVqCXAcAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Alexander_Sirotkin
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/U-3466-2017
-  - - "\u017Eivotopis"
-    - https://portal.ukf.sk/kvalita/upload/inauguracie/5/1428071166_1440_551ea2fe525e0_zivotopis_asirotkin.pdf
-  img: Alexander_Sirotkin_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: biologia_reprodukcie
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: profesor
-  affiliationurl: Univerzita_Konstantina_Filozofa
-  cityurl: Nitra
   sexurl: muz
 - name: "Vladim\xEDr Zachar"
   last: Zachar
@@ -6773,6 +6773,47 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: muz
+- name: "Tom\xE1\u0161 Hl\xE1sny"
+  last: Hlasny
+  year: null
+  sex: "mu\u017E"
+  position: profesor
+  field: "lesn\xEDctvo"
+  pribeh: "Lesy, \u0161kodce a kl\xEDma: modeluje, kedy sa z lyko\u017Er\xFAta stane\
+    \ epil\xF3g smre\u010Diny."
+  affiliation: "\u010Cesk\xE1 zem\u011Bd\u011Blsk\xE1 univerzita v Praze"
+  city: Praha
+  country: "\u010Cesko"
+  hindex: 42
+  scholar: https://scholar.google.com/citations?user=LgkWAqQAAAAJ
+  last_update: '2026-11-28'
+  links:
+  - - facebook
+    - https://www.facebook.com/tomas.hlasny/
+  - - loop
+    - https://loop.frontiersin.org/people/633726/bio
+  - - orcid
+    - https://orcid.org/0000-0001-9771-7435
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Tomas-Hlasny
+  - - twitter
+    - https://x.com/thlasny?lang=en
+  - - web
+    - https://home.czu.cz/hlasny/uvod?editmode=0
+  - - youtube
+    - https://www.youtube.com/watch?v=p6uf0nYehsw
+  - - "\u017Eivotopis"
+    - https://home.czu.cz/hlasny/zivotopis
+  img: Tomas_Hlasny_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Cesko
+  fieldurl: lesnictvo
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesor
+  affiliationurl: Ceska_zemedelska_univerzita_v_Praze
+  cityurl: Praha
+  sexurl: muz
 - name: Igor Jex
   last: Jex
   year: 1962
@@ -7345,47 +7386,6 @@
   positionurl: vedec
   affiliationurl: Microsoft_Research
   cityurl: New_York
-  sexurl: muz
-- name: "Tom\xE1\u0161 Hl\xE1sny"
-  last: Hlasny
-  year: null
-  sex: "mu\u017E"
-  position: profesor
-  field: "lesn\xEDctvo"
-  pribeh: "Lesy, \u0161kodce a kl\xEDma: modeluje, kedy sa z lyko\u017Er\xFAta stane\
-    \ epil\xF3g smre\u010Diny."
-  affiliation: "\u010Cesk\xE1 zem\u011Bd\u011Blsk\xE1 univerzita v Praze"
-  city: Praha
-  country: "\u010Cesko"
-  hindex: 41
-  scholar: https://scholar.google.com/citations?user=LgkWAqQAAAAJ
-  last_update: '2026-10-23'
-  links:
-  - - facebook
-    - https://www.facebook.com/tomas.hlasny/
-  - - loop
-    - https://loop.frontiersin.org/people/633726/bio
-  - - orcid
-    - https://orcid.org/0000-0001-9771-7435
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Tomas-Hlasny
-  - - twitter
-    - https://x.com/thlasny?lang=en
-  - - web
-    - https://home.czu.cz/hlasny/uvod?editmode=0
-  - - youtube
-    - https://www.youtube.com/watch?v=p6uf0nYehsw
-  - - "\u017Eivotopis"
-    - https://home.czu.cz/hlasny/zivotopis
-  img: Tomas_Hlasny_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Cesko
-  fieldurl: lesnictvo
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: profesor
-  affiliationurl: Ceska_zemedelska_univerzita_v_Praze
-  cityurl: Praha
   sexurl: muz
 - name: "J\xE1n Kormanec"
   last: Kormanec
@@ -11323,6 +11323,41 @@
   affiliationurl: Technicka_univerzita_v_Kosiciach
   cityurl: Kosice
   sexurl: muz
+- name: Jaroslav Frnda
+  last: Frnda
+  year: 1989
+  sex: "mu\u017E"
+  position: docent
+  field: "d\xE1tov\xE1 veda"
+  pribeh: "D\xE1tov\xE1 veda na \u017Dilinskej univerzite: siete a sign\xE1ly, z ktor\xFD\
+    ch vie vy\u010D\xEDta\u0165 kvalitu e\u0161te pred s\u0165a\u017Enos\u0165ou."
+  affiliation: "\u017Dilinsk\xE1 univerzita"
+  city: "\u017Dilina"
+  country: Slovensko
+  hindex: 34
+  scholar: https://scholar.google.com/citations?hl=sk&user=UBUvR_sAAAAJ
+  last_update: '2026-11-28'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/jaroslav-frnda-44787981/
+  - - orcid
+    - https://orcid.org/0000-0001-6065-3087
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jaroslav-Frnda
+  - - web
+    - https://fpedas.uniza.sk/~frnda/
+  img: Jaroslav_Frnda_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: datova_veda
+  area: informatika
+  areaurl: informatika
+  area2: "umel\xE1 inteligencia"
+  area2url: umela_inteligencia
+  positionurl: docent
+  affiliationurl: Zilinska_univerzita
+  cityurl: Zilina
+  sexurl: muz
 - name: "Pavol Hvizdo\u0161"
   last: Hvizdos
   year: 1965
@@ -11453,45 +11488,6 @@
   affiliationurl: University_of_Turku
   cityurl: Turku
   sexurl: muz
-- name: "Jana Kordul\xE1kov\xE1"
-  last: Kordulakova
-  year: 1977
-  sex: "\u017Eena"
-  position: docentka
-  field: "bioch\xE9mia"
-  pribeh: "Mykobakteri\xE1lne lipidy na UK: stena tuberkul\xF3zy u nej prest\xE1va\
-    \ by\u0165 tajn\xFDm opevnen\xEDm."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 34
-  scholar: https://scholar.google.sk/citations?user=Mf9iWOEAAAAJ&hl=sk
-  last_update: '2026-10-18'
-  links:
-  - - "Denn\xEDk N"
-    - https://dennikn.sk/429735/slovenski-vedci-pomahaju-boji-proti-tuberkuloze/
-  - - loop
-    - https://loop.frontiersin.org/people/1015202/overview
-  - - orcid
-    - https://orcid.org/0000-0003-2834-0165
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jana-Kordulakova
-  - - web
-    - https://fns.uniba.sk/en/departments/chemistry/kbi/staff/?tx_unibausers_pi1%5Bperson%5D=kordulakova1
-  - - "\u017Eivotopis"
-    - https://fns.uniba.sk/fileadmin/prif/veda/Podklady/VUPCH/VUPCH_2021_Kordulakova.pdf
-  img: Jana_Kordulakova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: biochemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  area2: "medic\xEDna"
-  area2url: medicina
-  positionurl: docentka
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
-  sexurl: zena
 - name: Ivan Kuric
   last: Kuric
   year: 1964
@@ -12387,41 +12383,6 @@
   affiliationurl: Universite_Jean_Monnet
   cityurl: Saint-Etienne
   sexurl: muz
-- name: Jaroslav Frnda
-  last: Frnda
-  year: 1989
-  sex: "mu\u017E"
-  position: docent
-  field: "d\xE1tov\xE1 veda"
-  pribeh: "D\xE1tov\xE1 veda na \u017Dilinskej univerzite: siete a sign\xE1ly, z ktor\xFD\
-    ch vie vy\u010D\xEDta\u0165 kvalitu e\u0161te pred s\u0165a\u017Enos\u0165ou."
-  affiliation: "\u017Dilinsk\xE1 univerzita"
-  city: "\u017Dilina"
-  country: Slovensko
-  hindex: 33
-  scholar: https://scholar.google.com/citations?hl=sk&user=UBUvR_sAAAAJ
-  last_update: '2026-09-13'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/jaroslav-frnda-44787981/
-  - - orcid
-    - https://orcid.org/0000-0001-6065-3087
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jaroslav-Frnda
-  - - web
-    - https://fpedas.uniza.sk/~frnda/
-  img: Jaroslav_Frnda_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: datova_veda
-  area: informatika
-  areaurl: informatika
-  area2: "umel\xE1 inteligencia"
-  area2url: umela_inteligencia
-  positionurl: docent
-  affiliationurl: Zilinska_univerzita
-  cityurl: Zilina
-  sexurl: muz
 - name: "Milo\u0161 Hitka"
   last: Hitka
   year: 1965
@@ -12481,6 +12442,44 @@
   areaurl: biologia
   positionurl: vedec
   affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: muz
+- name: Milan Hronec
+  last: Hronec
+  year: ''
+  sex: "mu\u017E"
+  position: "emeritn\xFD profesor"
+  field: "organick\xE1 technol\xF3gia"
+  pribeh: "Na STU men\xED organick\xE9 suroviny na u\u017Eito\u010Dn\xE9 l\xE1tky:\
+    \ technol\xF3gia, ktor\xE1 re\u0165azcu uhl\xEDka h\u013Ead\xE1 slu\u0161n\xE9\
+    \ zamestnanie."
+  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
+  city: Bratislava
+  country: Slovensko
+  hindex: 33
+  scholar: https://scholar.google.com/citations?user=2ZVSiB8AAAAJ&hl=en
+  last_update: '2026-11-28'
+  links:
+  - - AMiner
+    - https://www.aminer.cn/profile/milan-hronec/5405d945dabfae91d3014404
+  - - LinkedIn
+    - https://www.linkedin.com/in/milan-hronec-80624b75/?originalSubdomain=sk
+  - - orcid
+    - https://orcid.org/0000-0002-6958-1638
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Milan-Hronec
+  - - web
+    - https://www.fchpt.stuba.sk/english/institutes-and-departments/institute-of-organic-chemistry-catalysis-and-petrochemistry/department-of-organic-technology/staff.html?page_id=3974
+  img: Milan_Hronec_size_280px.gif
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: organicka_technologia
+  area: "in\u017Einierstvo"
+  areaurl: inzinierstvo
+  area2: "ch\xE9mia"
+  area2url: chemia
+  positionurl: emeritny_profesor
+  affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
   sexurl: muz
 - name: "Jana Jakub\xEDkov\xE1"
@@ -12576,6 +12575,45 @@
   affiliationurl: Goethe_University_Frankfurt
   cityurl: Frankfurt
   sexurl: muz
+- name: "Jana Kordul\xE1kov\xE1"
+  last: Kordulakova
+  year: 1977
+  sex: "\u017Eena"
+  position: docentka
+  field: "bioch\xE9mia"
+  pribeh: "Mykobakteri\xE1lne lipidy na UK: stena tuberkul\xF3zy u nej prest\xE1va\
+    \ by\u0165 tajn\xFDm opevnen\xEDm."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 33
+  scholar: https://scholar.google.sk/citations?user=Mf9iWOEAAAAJ&hl=sk
+  last_update: '2026-11-28'
+  links:
+  - - "Denn\xEDk N"
+    - https://dennikn.sk/429735/slovenski-vedci-pomahaju-boji-proti-tuberkuloze/
+  - - loop
+    - https://loop.frontiersin.org/people/1015202/overview
+  - - orcid
+    - https://orcid.org/0000-0003-2834-0165
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jana-Kordulakova
+  - - web
+    - https://fns.uniba.sk/en/departments/chemistry/kbi/staff/?tx_unibausers_pi1%5Bperson%5D=kordulakova1
+  - - "\u017Eivotopis"
+    - https://fns.uniba.sk/fileadmin/prif/veda/Podklady/VUPCH/VUPCH_2021_Kordulakova.pdf
+  img: Jana_Kordulakova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: biochemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  area2: "medic\xEDna"
+  area2url: medicina
+  positionurl: docentka
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: zena
 - name: "Mari\xE1n Kraj\u010D\xED"
   last: Krajci
   year: ''
@@ -12692,6 +12730,32 @@
   positionurl: docent
   affiliationurl: Technicka_univerzita_vo_Zvolene
   cityurl: Zvolen
+  sexurl: muz
+- name: "Ondrej Mita\u0161"
+  last: Mitas
+  year: 1982
+  sex: "mu\u017E"
+  position: vedec
+  field: "psychol\xF3gia turizmu"
+  pribeh: "V Brede meria, \u010Di dovolenka naozaj prid\xE1 \u0161\u0165astie, alebo\
+    \ len filtre na Instagrame. Psychol\xF3gia turizmu s \xFAsmevom a d\xE1tami."
+  affiliation: Breda University of Applied Sciences
+  city: Breda
+  country: Holandsko
+  hindex: 33
+  scholar: https://scholar.google.com/citations?user=8acrEiQAAAAJ
+  last_update: '2026-11-28'
+  links:
+  - - web
+    - https://pure.buas.nl/en/persons/ondrej-mitas
+  img: Ondrej_Mitas_size_280px.jpg
+  countryurl: Holandsko
+  fieldurl: psychologia_turizmu
+  area: "spolo\u010Densk\xE9 vedy"
+  areaurl: spolocenske_vedy
+  positionurl: vedec
+  affiliationurl: Breda_University_of_Applied_Sciences
+  cityurl: Breda
   sexurl: muz
 - name: "Veronika Ostatn\xE1"
   last: Ostatna
@@ -13224,44 +13288,6 @@
   affiliationurl: Cultech_Ltd.
   cityurl: Port_Talbot
   sexurl: zena
-- name: Milan Hronec
-  last: Hronec
-  year: ''
-  sex: "mu\u017E"
-  position: "emeritn\xFD profesor"
-  field: "organick\xE1 technol\xF3gia"
-  pribeh: "Na STU men\xED organick\xE9 suroviny na u\u017Eito\u010Dn\xE9 l\xE1tky:\
-    \ technol\xF3gia, ktor\xE1 re\u0165azcu uhl\xEDka h\u013Ead\xE1 slu\u0161n\xE9\
-    \ zamestnanie."
-  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
-  city: Bratislava
-  country: Slovensko
-  hindex: 32
-  scholar: https://scholar.google.com/citations?user=2ZVSiB8AAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - AMiner
-    - https://www.aminer.cn/profile/milan-hronec/5405d945dabfae91d3014404
-  - - LinkedIn
-    - https://www.linkedin.com/in/milan-hronec-80624b75/?originalSubdomain=sk
-  - - orcid
-    - https://orcid.org/0000-0002-6958-1638
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Milan-Hronec
-  - - web
-    - https://www.fchpt.stuba.sk/english/institutes-and-departments/institute-of-organic-chemistry-catalysis-and-petrochemistry/department-of-organic-technology/staff.html?page_id=3974
-  img: Milan_Hronec_size_280px.gif
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: organicka_technologia
-  area: "in\u017Einierstvo"
-  areaurl: inzinierstvo
-  area2: "ch\xE9mia"
-  area2url: chemia
-  positionurl: emeritny_profesor
-  affiliationurl: Slovenska_technicka_univerzita
-  cityurl: Bratislava
-  sexurl: muz
 - name: Marian Jandel
   last: Jandel
   year: ''
@@ -13560,32 +13586,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Kosice
   sexurl: zena
-- name: "Ondrej Mita\u0161"
-  last: Mitas
-  year: 1982
-  sex: "mu\u017E"
-  position: vedec
-  field: "psychol\xF3gia turizmu"
-  pribeh: "V Brede meria, \u010Di dovolenka naozaj prid\xE1 \u0161\u0165astie, alebo\
-    \ len filtre na Instagrame. Psychol\xF3gia turizmu s \xFAsmevom a d\xE1tami."
-  affiliation: Breda University of Applied Sciences
-  city: Breda
-  country: Holandsko
-  hindex: 32
-  scholar: https://scholar.google.com/citations?user=8acrEiQAAAAJ
-  last_update: '2026-09-16'
-  links:
-  - - web
-    - https://pure.buas.nl/en/persons/ondrej-mitas
-  img: Ondrej_Mitas_size_280px.jpg
-  countryurl: Holandsko
-  fieldurl: psychologia_turizmu
-  area: "spolo\u010Densk\xE9 vedy"
-  areaurl: spolocenske_vedy
-  positionurl: vedec
-  affiliationurl: Breda_University_of_Applied_Sciences
-  cityurl: Breda
-  sexurl: muz
 - name: "Daniela Reh\xE1kov\xE1"
   last: Rehakova
   year: 1955
