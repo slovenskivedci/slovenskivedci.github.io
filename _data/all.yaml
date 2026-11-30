@@ -1159,6 +1159,38 @@
   affiliationurl: CERN
   cityurl: Zeneva
   sexurl: muz
+- name: Pavel Cheben
+  last: Cheben
+  year: 1967
+  sex: "mu\u017E"
+  position: principal research officer
+  field: optika a fotonika
+  pribeh: "V kanadskej N\xE1rodnej v\xFDskumnej rade v Ottawe ryje do krem\xEDka subvlnov\xE9\
+    \ mrie\u017Eky, k\xFDm sa z fotoniky nestane \u010Dip, ktor\xFD svetlo posl\xFA\
+    cha."
+  affiliation: National Research Council
+  city: Ottawa
+  country: Kanada
+  hindex: 73
+  scholar: https://scholar.google.sk/citations?user=Krtl-TsAAAAJ
+  last_update: '2026-11-30'
+  links:
+  - - Envoy of the ESET Science Award
+    - https://www.esetscienceaward.sk/en/envoys/pavel-cheben
+  - - web
+    - https://nrc.canada.ca/en/stories/drs-pavel-cheben-laura-ferrarese-inducted-royal-society-canada
+  - - "\u017Eivotopis"
+    - https://drive.google.com/file/d/1uc5JzZPAZjk8NoGP0xPp_eEs1lv1gGcn/view?usp=sharing
+  img: Pavel_Cheben_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Kanada
+  fieldurl: optika_a_fotonika
+  area: fyzika
+  areaurl: fyzika
+  positionurl: principal_research_officer
+  affiliationurl: National_Research_Council
+  cityurl: Ottawa
+  sexurl: muz
 - name: "Jarom\xEDr Pastorek"
   last: Pastorek
   year: 1957-2026
@@ -1197,38 +1229,6 @@
   positionurl: profesor
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
-  sexurl: muz
-- name: Pavel Cheben
-  last: Cheben
-  year: 1967
-  sex: "mu\u017E"
-  position: principal research officer
-  field: optika a fotonika
-  pribeh: "V kanadskej N\xE1rodnej v\xFDskumnej rade v Ottawe ryje do krem\xEDka subvlnov\xE9\
-    \ mrie\u017Eky, k\xFDm sa z fotoniky nestane \u010Dip, ktor\xFD svetlo posl\xFA\
-    cha."
-  affiliation: National Research Council
-  city: Ottawa
-  country: Kanada
-  hindex: 72
-  scholar: https://scholar.google.sk/citations?user=Krtl-TsAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - Envoy of the ESET Science Award
-    - https://www.esetscienceaward.sk/en/envoys/pavel-cheben
-  - - web
-    - https://nrc.canada.ca/en/stories/drs-pavel-cheben-laura-ferrarese-inducted-royal-society-canada
-  - - "\u017Eivotopis"
-    - https://drive.google.com/file/d/1uc5JzZPAZjk8NoGP0xPp_eEs1lv1gGcn/view?usp=sharing
-  img: Pavel_Cheben_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Kanada
-  fieldurl: optika_a_fotonika
-  area: fyzika
-  areaurl: fyzika
-  positionurl: principal_research_officer
-  affiliationurl: National_Research_Council
-  cityurl: Ottawa
   sexurl: muz
 - name: Ervin Fodor
   last: Fodor
@@ -3068,6 +3068,56 @@
   affiliationurl: University_of_Minnesota
   cityurl: Minneapolis
   sexurl: muz
+- name: Michal Valko
+  last: Valko
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "strojov\xE9 u\u010Denie"
+  pribeh: "Predt\xFDm Google DeepMind a Meta, dnes v Isara Labs u\u010D\xED modely\
+    \ pou\u010Di\u0165 sa z omylu r\xFDchlej\u0161ie, ne\u017E sa \u010Dlovek pou\u010D\
+    \xED z pondelka."
+  affiliation: Isara Labs
+  city: "Par\xED\u017E"
+  country: "Franc\xFAzsko"
+  hindex: 56
+  scholar: https://scholar.google.com/citations?user=jrazNCQAAAAJ&hl=en
+  last_update: '2026-11-30'
+  links:
+  - - dblp
+    - https://dblp.org/pid/03/5455.html
+  - - DeepAI
+    - https://deepai.org/profile/michal-valko
+  - - Envoy of the ESET Science Award
+    - https://www.esetscienceaward.sk/en/envoys/michal-valko
+  - - LinkedIn
+    - https://www.linkedin.com/in/michalvalko/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=fr
+  - - Mathematics Genealogy
+    - https://www.genealogy.math.ndsu.nodak.edu/id.php?id=156876
+  - - ResearchGate
+    - https://www.researchgate.net/scientific-contributions/Michal-Valko-34958013
+  - - Semantic Scholar
+    - https://www.semanticscholar.org/author/Michal-Valko/1806291
+  - - SlidesLive
+    - https://slideslive.com/s/michal-valko-17029
+  - - sme.sk
+    - https://domov.sme.sk/c/22765422/vedec-valko-umelou-inteligenciou-chcem-zachranovat-zivoty.html
+  - - twitter
+    - https://twitter.com/misovalko?lang=en
+  - - web
+    - https://misovalko.github.io/index.html
+  - - "\u017Eivotopis"
+    - https://misovalko.github.io/cv/long-cv-michal-valko.pdf
+  img: Michal_Valko_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Francuzsko
+  fieldurl: strojove_ucenie
+  area: "umel\xE1 inteligencia"
+  areaurl: umela_inteligencia
+  positionurl: vedec
+  affiliationurl: Isara_Labs
+  cityurl: Pariz
+  sexurl: muz
 - name: "Rastislav Bod\xEDk"
   last: Bodik
   year: 1968
@@ -3270,56 +3320,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
-- name: Michal Valko
-  last: Valko
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "strojov\xE9 u\u010Denie"
-  pribeh: "Predt\xFDm Google DeepMind a Meta, dnes v Isara Labs u\u010D\xED modely\
-    \ pou\u010Di\u0165 sa z omylu r\xFDchlej\u0161ie, ne\u017E sa \u010Dlovek pou\u010D\
-    \xED z pondelka."
-  affiliation: Isara Labs
-  city: "Par\xED\u017E"
-  country: "Franc\xFAzsko"
-  hindex: 55
-  scholar: https://scholar.google.com/citations?user=jrazNCQAAAAJ&hl=en
-  last_update: '2026-10-18'
-  links:
-  - - dblp
-    - https://dblp.org/pid/03/5455.html
-  - - DeepAI
-    - https://deepai.org/profile/michal-valko
-  - - Envoy of the ESET Science Award
-    - https://www.esetscienceaward.sk/en/envoys/michal-valko
-  - - LinkedIn
-    - https://www.linkedin.com/in/michalvalko/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=fr
-  - - Mathematics Genealogy
-    - https://www.genealogy.math.ndsu.nodak.edu/id.php?id=156876
-  - - ResearchGate
-    - https://www.researchgate.net/scientific-contributions/Michal-Valko-34958013
-  - - Semantic Scholar
-    - https://www.semanticscholar.org/author/Michal-Valko/1806291
-  - - SlidesLive
-    - https://slideslive.com/s/michal-valko-17029
-  - - sme.sk
-    - https://domov.sme.sk/c/22765422/vedec-valko-umelou-inteligenciou-chcem-zachranovat-zivoty.html
-  - - twitter
-    - https://twitter.com/misovalko?lang=en
-  - - web
-    - https://misovalko.github.io/index.html
-  - - "\u017Eivotopis"
-    - https://misovalko.github.io/cv/long-cv-michal-valko.pdf
-  img: Michal_Valko_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Francuzsko
-  fieldurl: strojove_ucenie
-  area: "umel\xE1 inteligencia"
-  areaurl: umela_inteligencia
-  positionurl: vedec
-  affiliationurl: Isara_Labs
-  cityurl: Pariz
-  sexurl: muz
 - name: "Roman Bo\u010Da"
   last: Boca
   year: 1950
@@ -6670,6 +6670,43 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "\u013Dubom\xEDr \u0160vorc"
+  last: Svorc
+  year: 1983
+  sex: "mu\u017E"
+  position: profesor
+  field: "analytick\xE1 ch\xE9mia"
+  pribeh: "Na STU meria lie\u010Div\xE1 a biomolekuly elektr\xF3dou tak citlivo, \u017E\
+    e aj stopa v tablete dostane graf."
+  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
+  city: Bratislava
+  country: Slovensko
+  hindex: 43
+  scholar: https://scholar.google.com/citations?hl=en&user=AudOPSIAAAAJ
+  last_update: '2026-11-30'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-9588-8609
+  - - ResearchGate
+    - https://www.researchgate.net/scientific-contributions/Lubomir-Svorc-2052109038/publications/2
+  - - veda na dosah
+    - https://vedanadosah.cvtisr.sk/priroda/chemia/lubomir-svorc-patri-medzi-svetovu-spicku-mladych-chemikov/
+  - - vedec roka
+    - https://sk.wikipedia.org/wiki/Vedec_roka_SR
+  - - web
+    - https://is.stuba.sk/lide/clovek.pl?id=19350;lang=sk
+  - - "\u017Eivotopis"
+    - files/cv_Lubomir_Svorc_2025.pdf
+  img: Lubomir_Svorc_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: analyticka_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: profesor
+  affiliationurl: Slovenska_technicka_univerzita
+  cityurl: Bratislava
+  sexurl: muz
 - name: Oskar Vafek
   last: Vafek
   year: ''
@@ -7109,43 +7146,6 @@
   areaurl: materialy
   positionurl: vedec
   affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
-  sexurl: muz
-- name: "\u013Dubom\xEDr \u0160vorc"
-  last: Svorc
-  year: 1983
-  sex: "mu\u017E"
-  position: profesor
-  field: "analytick\xE1 ch\xE9mia"
-  pribeh: "Na STU meria lie\u010Div\xE1 a biomolekuly elektr\xF3dou tak citlivo, \u017E\
-    e aj stopa v tablete dostane graf."
-  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
-  city: Bratislava
-  country: Slovensko
-  hindex: 42
-  scholar: https://scholar.google.com/citations?hl=en&user=AudOPSIAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-9588-8609
-  - - ResearchGate
-    - https://www.researchgate.net/scientific-contributions/Lubomir-Svorc-2052109038/publications/2
-  - - veda na dosah
-    - https://vedanadosah.cvtisr.sk/priroda/chemia/lubomir-svorc-patri-medzi-svetovu-spicku-mladych-chemikov/
-  - - vedec roka
-    - https://sk.wikipedia.org/wiki/Vedec_roka_SR
-  - - web
-    - https://is.stuba.sk/lide/clovek.pl?id=19350;lang=sk
-  - - "\u017Eivotopis"
-    - files/cv_Lubomir_Svorc_2025.pdf
-  img: Lubomir_Svorc_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: analyticka_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: profesor
-  affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
   sexurl: muz
 - name: "Martin Tak\xE1\u010D"
@@ -8255,6 +8255,40 @@
   affiliationurl: KAUST
   cityurl: Thuwal
   sexurl: muz
+- name: "Zolt\xE1n V\xF6r\xF6s"
+  last: Voros
+  year: 1959
+  sex: "mu\u017E"
+  position: vedec
+  field: "fyzika vesm\xEDrnej plazmy"
+  pribeh: "Rod\xE1k z Kom\xE1rna, jadrov\xFA fyziku vy\u0161tudoval na UK a dvan\xE1\
+    s\u0165 rokov viedol geomagnetick\xE9 observat\xF3rium v Hurbanove. V Grazi sleduje,\
+    \ ako sa v turbulentnej plazme okolo Zeme trhaj\xFA a znova sp\xE1jaj\xFA magnetick\xE9\
+    \ silo\u010Diary."
+  affiliation: "Institut f\xFCr Weltraumforschung \xD6AW"
+  city: Graz
+  country: "Rak\xFAsko"
+  hindex: 40
+  scholar: https://scholar.google.com/citations?user=NEORYUkAAAAJ
+  last_update: '2026-11-30'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-7597-238X
+  - - web
+    - https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/voeroes-zoltan
+  - - "\u017Eivotopis"
+    - files/cv_Zoltan_Voros_2026.pdf
+  img: Zoltan_Voros_size_280px.jpg
+  countryurl: Rakusko
+  fieldurl: fyzika_vesmirnej_plazmy
+  area: fyzika
+  areaurl: fyzika
+  area2: geovedy
+  area2url: geovedy
+  positionurl: vedec
+  affiliationurl: Institut_fur_Weltraumforschung_OAW
+  cityurl: Graz
+  sexurl: muz
 - name: "Iveta Bern\xE1tov\xE1"
   last: Bernatova
   year: ''
@@ -8628,40 +8662,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Kosice
   sexurl: muz
-- name: "Zolt\xE1n V\xF6r\xF6s"
-  last: Voros
-  year: 1959
-  sex: "mu\u017E"
-  position: vedec
-  field: "fyzika vesm\xEDrnej plazmy"
-  pribeh: "Rod\xE1k z Kom\xE1rna, jadrov\xFA fyziku vy\u0161tudoval na UK a dvan\xE1\
-    s\u0165 rokov viedol geomagnetick\xE9 observat\xF3rium v Hurbanove. V Grazi sleduje,\
-    \ ako sa v turbulentnej plazme okolo Zeme trhaj\xFA a znova sp\xE1jaj\xFA magnetick\xE9\
-    \ silo\u010Diary."
-  affiliation: "Institut f\xFCr Weltraumforschung \xD6AW"
-  city: Graz
-  country: "Rak\xFAsko"
-  hindex: 39
-  scholar: https://scholar.google.com/citations?user=NEORYUkAAAAJ
-  last_update: '2026-10-19'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0001-7597-238X
-  - - web
-    - https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/voeroes-zoltan
-  - - "\u017Eivotopis"
-    - files/cv_Zoltan_Voros_2026.pdf
-  img: Zoltan_Voros_size_280px.jpg
-  countryurl: Rakusko
-  fieldurl: fyzika_vesmirnej_plazmy
-  area: fyzika
-  areaurl: fyzika
-  area2: geovedy
-  area2url: geovedy
-  positionurl: vedec
-  affiliationurl: Institut_fur_Weltraumforschung_OAW
-  cityurl: Graz
-  sexurl: muz
 - name: "Vladimir Zele\u0148\xE1k"
   last: Zelenak
   year: 1969
@@ -8890,6 +8890,38 @@
   positionurl: profesor
   affiliationurl: Zeppelin_University
   cityurl: Friedrichshafen
+  sexurl: muz
+- name: Peter Halama
+  last: Halama
+  year: 1975
+  sex: "mu\u017E"
+  position: profesor
+  field: "psychol\xF3gia"
+  pribeh: "V Trnave meria, \u010Do s nami rob\xED stres a viera v zvl\xE1danie \u2014\
+    \ psychol\xF3gia s meradlom, nie s m\xFDtom."
+  affiliation: "Trnavsk\xE1 univerzita"
+  city: Trnava
+  country: Slovensko
+  hindex: 38
+  scholar: https://scholar.google.com/citations?hl=sk&user=AGsfdO8AAAAJ
+  last_update: '2026-11-30'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-6938-4845
+  - - SAV
+    - https://www.sav.sk/?doc=user-org-user&lang=sk&user_no=2532
+  - - web
+    - https://ff.truni.sk/kontakty/peter-halama
+  - - "\u017Eivotopis"
+    - files/cv_Peter_Halama.pdf
+  img: Peter_Halama_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: psychologia
+  area: "spolo\u010Densk\xE9 vedy"
+  areaurl: spolocenske_vedy
+  positionurl: profesor
+  affiliationurl: Trnavska_univerzita
+  cityurl: Trnava
   sexurl: muz
 - name: "Klaudia Jomov\xE1"
   last: Jomova
@@ -9412,38 +9444,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: Peter Halama
-  last: Halama
-  year: 1975
-  sex: "mu\u017E"
-  position: profesor
-  field: "psychol\xF3gia"
-  pribeh: "V Trnave meria, \u010Do s nami rob\xED stres a viera v zvl\xE1danie \u2014\
-    \ psychol\xF3gia s meradlom, nie s m\xFDtom."
-  affiliation: "Trnavsk\xE1 univerzita"
-  city: Trnava
-  country: Slovensko
-  hindex: 37
-  scholar: https://scholar.google.com/citations?hl=sk&user=AGsfdO8AAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-6938-4845
-  - - SAV
-    - https://www.sav.sk/?doc=user-org-user&lang=sk&user_no=2532
-  - - web
-    - https://ff.truni.sk/kontakty/peter-halama
-  - - "\u017Eivotopis"
-    - files/cv_Peter_Halama.pdf
-  img: Peter_Halama_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: psychologia
-  area: "spolo\u010Densk\xE9 vedy"
-  areaurl: spolocenske_vedy
-  positionurl: profesor
-  affiliationurl: Trnavska_univerzita
-  cityurl: Trnava
-  sexurl: muz
 - name: Michal Javorka
   last: Javorka
   year: 1975
@@ -9544,6 +9544,34 @@
   positionurl: vedkyna
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
+  sexurl: zena
+- name: "Lenka Koklesov\xE1"
+  last: Koklesova
+  year: 1994
+  sex: "\u017Eena"
+  position: "odborn\xE1 asistentka"
+  field: "prevent\xEDvna onkol\xF3gia"
+  pribeh: "V Martine h\u013Ead\xE1, ako jedlo a molekuly chr\xE1nia prsn\xEDk: chemoprevencia\
+    \ s laborat\xF3riom namiesto m\xFDtu."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Martin
+  country: Slovensko
+  hindex: 37
+  scholar: https://scholar.google.com/citations?hl=sk&user=fYLdTWQAAAAJ
+  last_update: '2026-11-30'
+  links:
+  - - orcid
+    - https://orcid.org/0009-0000-2732-066X
+  - - web
+    - https://ais2.uniba.sk/repo2/repository/default/ais/zamestnanec/JLF/SK/koklesova5.uniba.sk.html
+  img: Lenka_Koklesova_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: preventivna_onkologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: odborna_asistentka
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Martin
   sexurl: zena
 - name: Jozef Kristek
   last: Kristek
@@ -10235,34 +10263,6 @@
   affiliationurl: Central_European_University
   cityurl: Vieden
   sexurl: muz
-- name: "Lenka Koklesov\xE1"
-  last: Koklesova
-  year: 1994
-  sex: "\u017Eena"
-  position: "odborn\xE1 asistentka"
-  field: "prevent\xEDvna onkol\xF3gia"
-  pribeh: "V Martine h\u013Ead\xE1, ako jedlo a molekuly chr\xE1nia prsn\xEDk: chemoprevencia\
-    \ s laborat\xF3riom namiesto m\xFDtu."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Martin
-  country: Slovensko
-  hindex: 36
-  scholar: https://scholar.google.com/citations?hl=sk&user=fYLdTWQAAAAJ
-  last_update: '2026-08-28'
-  links:
-  - - orcid
-    - https://orcid.org/0009-0000-2732-066X
-  - - web
-    - https://ais2.uniba.sk/repo2/repository/default/ais/zamestnanec/JLF/SK/koklesova5.uniba.sk.html
-  img: Lenka_Koklesova_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: preventivna_onkologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: odborna_asistentka
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Martin
-  sexurl: zena
 - name: "Juraj Ko\u0161ka"
   last: Koska
   year: 1971
@@ -13124,6 +13124,36 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
+- name: "Eva \u010Cell\xE1rov\xE1"
+  last: Cellarova
+  year: ''
+  sex: "\u017Eena"
+  position: profesorka
+  field: "rastlinn\xE1 biotechnol\xF3gia"
+  pribeh: "\u013Dubovn\xEDk a rastlinn\xE9 biotechnol\xF3gie: hyperic\xEDn u nej nie\
+    \ je ezoterika, ale metabolit s pasom."
+  affiliation: "Univerzita Pavla Jozefa \u0160af\xE1rika"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 32
+  scholar: https://scholar.google.com/citations?hl=sk&user=GAUnRuwAAAAJ
+  last_update: '2026-11-30'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0003-1393-7591
+  - - web
+    - https://www.upjs.sk/PF/zamestnanec/eva.cellarova
+  - - "\u017Eivotopis"
+    - https://ais2.upjs.sk/repo2/repository/default/ais/zamestnanec/PF_UPJS/EN/eva.cellarova.upjs.sk.html
+  img: Eva_Cellarova_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: rastlinna_biotechnologia
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesorka
+  affiliationurl: Univerzita_Pavla_Jozefa_Safarika
+  cityurl: Kosice
+  sexurl: zena
 - name: "Du\u0161an Chorv\xE1t"
   last: Chorvat
   year: ''
@@ -14049,36 +14079,6 @@
   affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
   sexurl: muz
-- name: "Eva \u010Cell\xE1rov\xE1"
-  last: Cellarova
-  year: ''
-  sex: "\u017Eena"
-  position: profesorka
-  field: "rastlinn\xE1 biotechnol\xF3gia"
-  pribeh: "\u013Dubovn\xEDk a rastlinn\xE9 biotechnol\xF3gie: hyperic\xEDn u nej nie\
-    \ je ezoterika, ale metabolit s pasom."
-  affiliation: "Univerzita Pavla Jozefa \u0160af\xE1rika"
-  city: "Ko\u0161ice"
-  country: Slovensko
-  hindex: 31
-  scholar: https://scholar.google.com/citations?hl=sk&user=GAUnRuwAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0003-1393-7591
-  - - web
-    - https://www.upjs.sk/PF/zamestnanec/eva.cellarova
-  - - "\u017Eivotopis"
-    - https://ais2.upjs.sk/repo2/repository/default/ais/zamestnanec/PF_UPJS/EN/eva.cellarova.upjs.sk.html
-  img: Eva_Cellarova_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: rastlinna_biotechnologia
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: profesorka
-  affiliationurl: Univerzita_Pavla_Jozefa_Safarika
-  cityurl: Kosice
-  sexurl: zena
 - name: "J\xE1n Fidrmuc"
   last: Fidrmuc
   year: 1971
@@ -14632,6 +14632,35 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: muz
+- name: "Anna Zahoranov\xE1"
+  last: Zahoranova
+  year: 1957
+  sex: "\u017Eena"
+  position: docentka
+  field: fyzika plazmy
+  pribeh: "Fyziku plazmy vy\u0161tudovala na Univerzite Komensk\xE9ho, kde p\xF4sob\xED\
+    \ dodnes. Sk\xFAma, ako studen\xE1 plazma pri atmosf\xE9rickom tlaku pom\xE1ha\
+    \ semen\xE1m lep\u0161ie kl\xED\u010Di\u0165 a zbavuje ich mikroorganizmov."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 31
+  scholar: https://scholar.google.com/citations?user=JltUYicAAAAJ
+  last_update: '2026-11-30'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-0772-9385
+  - - "\u017Eivotopis"
+    - https://ais2.uniba.sk/repo2/repository/default/ais/zamestnanec/FMFI/SK/zahoranova1.uniba.sk.html
+  img: Anna_Zahoranova_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: fyzika_plazmy
+  area: fyzika
+  areaurl: fyzika
+  positionurl: docentka
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: zena
 - name: "M\xE1rio Ziman"
   last: Ziman
   year: 1977
@@ -15577,35 +15606,6 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
-- name: "Anna Zahoranov\xE1"
-  last: Zahoranova
-  year: 1957
-  sex: "\u017Eena"
-  position: docentka
-  field: fyzika plazmy
-  pribeh: "Fyziku plazmy vy\u0161tudovala na Univerzite Komensk\xE9ho, kde p\xF4sob\xED\
-    \ dodnes. Sk\xFAma, ako studen\xE1 plazma pri atmosf\xE9rickom tlaku pom\xE1ha\
-    \ semen\xE1m lep\u0161ie kl\xED\u010Di\u0165 a zbavuje ich mikroorganizmov."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 30
-  scholar: https://scholar.google.com/citations?user=JltUYicAAAAJ
-  last_update: '2026-11-04'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-0772-9385
-  - - "\u017Eivotopis"
-    - https://ais2.uniba.sk/repo2/repository/default/ais/zamestnanec/FMFI/SK/zahoranova1.uniba.sk.html
-  img: Anna_Zahoranova_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: fyzika_plazmy
-  area: fyzika
-  areaurl: fyzika
-  positionurl: docentka
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
-  sexurl: zena
 - name: Peter Zvara
   last: Zvara
   year: ''
