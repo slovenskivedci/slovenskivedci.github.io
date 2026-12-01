@@ -9923,6 +9923,39 @@
   affiliationurl: University_of_Chicago
   cityurl: Chicago
   sexurl: muz
+- name: "Martina Petranikov\xE1"
+  last: Petranikova
+  year: ''
+  sex: "\u017Eena"
+  position: docentka
+  field: hydrometalurgia
+  pribeh: "Magistersk\xE9 \u0161t\xFAdium aj PhD. absolvovala na Technickej univerzite\
+    \ v Ko\u0161iciach, kde doktorandsk\xE9 \u0161t\xFAdium ukon\u010Dila v roku 2012.\
+    \ Od roku 2020 p\xF4sob\xED ako docentka na Chalmers University of Technology\
+    \ v G\xF6teborgu a venuje sa hydrometalurgii a recykl\xE1cii kovov z l\xEDtium-i\xF3\
+    nov\xFDch bat\xE9ri\xED."
+  affiliation: Chalmers University of Technology
+  city: "G\xF6teborg"
+  country: "\u0160v\xE9dsko"
+  hindex: 37
+  scholar: https://scholar.google.com/citations?user=6EVgRjAAAAAJ
+  last_update: '2026-12-01'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-0957-7768
+  - - web
+    - https://www.chalmers.se/en/persons/marpetr/
+  img: Martina_Petranikova_size_280px.jpg
+  countryurl: Svedsko
+  fieldurl: hydrometalurgia
+  area: "materi\xE1ly"
+  areaurl: materialy
+  area2: "ch\xE9mia"
+  area2url: chemia
+  positionurl: docentka
+  affiliationurl: Chalmers_University_of_Technology
+  cityurl: Goteborg
+  sexurl: zena
 - name: "\u0160tefan Porubsk\xFD"
   last: Porubsky
   year: ''
@@ -14664,6 +14697,76 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: muz
+- name: "J\xE1n Tur\u0148a"
+  last: Turna
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "molekul\xE1rna biol\xF3gia"
+  pribeh: "Bioch\xE9miu vy\u0161tudoval v roku 1978 na Pr\xEDrodovedeckej fakulte\
+    \ Univerzity Komensk\xE9ho v Bratislave, kde od roku 2004 p\xF4sob\xED ako profesor\
+    \ na Katedre molekul\xE1rnej biol\xF3gie. V rokoch 2007 a\u017E 2020 bol riadite\u013E\
+    om Centra vedecko-technick\xFDch inform\xE1ci\xED SR. Venuje sa molekul\xE1rnej\
+    \ biol\xF3gii prokaryotov, najm\xE4 technol\xF3gii rekombinantnej DNA a vektorom\
+    \ zalo\u017Een\xFDm na bakteriof\xE1gu Mu."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 31
+  scholar: https://scholar.google.com/citations?user=xhimIJgAAAAJ
+  last_update: '2026-12-01'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-5813-566X
+  - - web
+    - https://fns.uniba.sk/kmb/
+  - - "\u017Eivotopis"
+    - https://vedanadosah.cvtisr.sk/register-vedcov/prof-rndr-jan-turna-csc/
+  img: Jan_Turna_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: molekularna_biologia
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesor
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: muz
+- name: Marcel Uhrin
+  last: Uhrin
+  year: 1966
+  sex: "mu\u017E"
+  position: profesor
+  field: "zool\xF3gia"
+  pribeh: "Narodil sa v roku 1966 v Gelnici. RNDr. zo v\u0161eobecnej biol\xF3gie\
+    \ z\xEDskal v roku 1990 na Pr\xEDrodovedeckej fakulte Univerzity Pavla Jozefa\
+    \ \u0160af\xE1rika v Ko\u0161iciach. PhD. z ekol\xF3gie z\xEDskal v roku 2010\
+    \ na Technickej univerzite vo Zvolene a v \xDAstave ekol\xF3gie lesa SAV. Za profesora\
+    \ v odbore biol\xF3gia bol vymenovan\xFD v roku 2025. P\xF4sob\xED na Katedre\
+    \ zool\xF3gie \xDAstavu biologick\xFDch a ekologick\xFDch vied PriF UPJ\u0160\
+    \ a venuje sa zool\xF3gii a ekol\xF3gii stavovcov, najm\xE4 netopierom a urb\xE1\
+    nnej ekol\xF3gii."
+  affiliation: "Univerzita Pavla Jozefa \u0160af\xE1rika"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 31
+  scholar: https://scholar.google.com/citations?user=h2fG194AAAAJ
+  last_update: '2026-12-01'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0003-3855-1900
+  - - web
+    - https://ais2.upjs.sk/repo2/repository/default/ais/zamestnanec/PF_UPJS/SK/marcel.uhrin.upjs.sk.html
+  - - "\u017Eivotopis"
+    - files/cv_Marcel_Uhrin_2024.pdf
+  img: Marcel_Uhrin_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: zoologia
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesor
+  affiliationurl: Univerzita_Pavla_Jozefa_Safarika
+  cityurl: Kosice
+  sexurl: muz
 - name: "Anna Zahoranov\xE1"
   last: Zahoranova
   year: 1957
@@ -14927,6 +15030,42 @@
   positionurl: profesorka
   affiliationurl: University_of_Southampton
   cityurl: Southampton
+  sexurl: zena
+- name: "Erika Dutkov\xE1"
+  last: Dutkova
+  year: 1975
+  sex: "\u017Eena"
+  position: "samostatn\xE1 vedeck\xE1 pracovn\xED\u010Dka"
+  field: "mechanoch\xE9mia"
+  pribeh: "Narodila sa v roku 1975. RNDr. z anorganickej ch\xE9mie z\xEDskala v roku\
+    \ 1998 na Pr\xEDrodovedeckej fakulte Univerzity Pavla Jozefa \u0160af\xE1rika\
+    \ v Ko\u0161iciach. PhD. z\xEDskala v roku 2002 na Technickej univerzite v Ko\u0161\
+    iciach. P\xF4sob\xED ako samostatn\xE1 vedeck\xE1 pracovn\xED\u010Dka v \xDAstave\
+    \ geotechniky SAV v Ko\u0161iciach a venuje sa mechanoch\xE9mii, najm\xE4 synt\xE9\
+    ze nano\u010Dast\xEDc a tern\xE1rnych chalkogenidov."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 30
+  scholar: https://scholar.google.com/citations?user=YZw4KXQAAAAJ
+  last_update: '2026-12-01'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-4677-9123
+  - - web
+    - https://www.sav.sk/?lang=sk&doc=user-org-user&user_no=3427
+  - - "\u017Eivotopis"
+    - https://www.science.dennikn.sk/kto-je-kto-v-slovenskej-vede/osobnosti/veda-a-vyskum/1919-erika-dutkova
+  img: Erika_Dutkova_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: mechanochemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  area2: "materi\xE1ly"
+  area2url: materialy
+  positionurl: samostatna_vedecka_pracovnicka
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Kosice
   sexurl: zena
 - name: "Mari\xE1n Fabi\xE1n"
   last: Fabian
@@ -15520,6 +15659,35 @@
   positionurl: profesor
   affiliationurl: Slovenska_akademia_vied
   cityurl: Kosice
+  sexurl: muz
+- name: "Jaroslav \u0160kvarenina"
+  last: Skvarenina
+  year: 1963
+  sex: "mu\u017E"
+  position: profesor
+  field: "lesn\xEDcka bioklimatol\xF3gia"
+  pribeh: "Narodil sa v roku 1963. Je profesorom a od roku 2009 ved\xFAcim Katedry\
+    \ pr\xEDrodn\xE9ho prostredia na Lesn\xEDckej fakulte Technickej univerzity vo\
+    \ Zvolene. Venuje sa lesn\xEDckej bioklimatol\xF3gii."
+  affiliation: "Technick\xE1 univerzita vo Zvolene"
+  city: Zvolen
+  country: Slovensko
+  hindex: 30
+  scholar: https://scholar.google.com/citations?user=Ay4RYi0AAAAJ
+  last_update: '2026-12-01'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-9895-7481
+  - - web
+    - https://www.tuzvo.sk/sk/ludia-na-tuzvo/762
+  img: Jaroslav_Skvarenina_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: lesnicka_bioklimatologia
+  area: geovedy
+  areaurl: geovedy
+  positionurl: profesor
+  affiliationurl: Technicka_univerzita_vo_Zvolene
+  cityurl: Zvolen
   sexurl: muz
 - name: "J\xFAlius \u0160ub\xEDk"
   last: Subik

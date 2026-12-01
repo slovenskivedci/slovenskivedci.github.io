@@ -427,6 +427,13 @@ Groningen | Holandsko:
   lon: 6.5680077
   display: Groningen, Netherlands
   query: Groningen
+Göteborg | Švédsko:
+  city: Göteborg
+  country: Švédsko
+  lat: 57.7072326
+  lon: 11.9670171
+  display: Gothenburg, Göteborgs Stad, Västra Götaland County, 411 10, Sweden
+  query: Göteborg
 Hamilton | Kanada:
   city: Hamilton
   country: Kanada
