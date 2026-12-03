@@ -275,6 +275,40 @@
   affiliationurl: Slovenska_polnohospodarska_univerzita
   cityurl: Nitra
   sexurl: muz
+- name: "Katar\xEDna K\u0159\xED\u017Ekov\xE1 Gajdo\u0161ov\xE1"
+  last: Gajdosova
+  year: ''
+  sex: "\u017Eena"
+  position: "vedky\u0148a"
+  field: "subjadrov\xE1 fyzika"
+  pribeh: "V experimente ALICE po\u010D\xFAva kvarkovo-glu\xF3nov\xFA plazmu, k\xFD\
+    m sa z \u0165a\u017Ek\xFDch i\xF3nov nestane tekut\xFD vesm\xEDr v laborat\xF3\
+    riu."
+  affiliation: "\u010Cesk\xE9 vysok\xE9 u\u010Den\xED technick\xE9 v Prahe"
+  city: Praha
+  country: "\u010Cesko"
+  hindex: 108
+  scholar: https://scholar.google.com/citations?user=n1zAfusAAAAJ&amp;hl=en
+  last_update: '2026-12-03'
+  links:
+  - - facebook
+    - https://www.facebook.com/katarina.gajdosova.3
+  - - Melting Pot Forum
+    - https://www.meltingpotforum.com/cs/archiv/recnici-2019/katarina-krizkova-gajdosova-svk-cze
+  - - orcid
+    - https://orcid.org/0000-0002-5569-1254
+  - - "\u010CVUT"
+    - https://physics.fjfi.cvut.cz/en/cb-profile/gajdokat
+  img: Katarina_Krizkova_Gajdosova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Cesko
+  fieldurl: subjadrova_fyzika
+  area: fyzika
+  areaurl: fyzika
+  positionurl: vedkyna
+  affiliationurl: Ceske_vysoke_uceni_technicke_v_Prahe
+  cityurl: Praha
+  sexurl: zena
 - name: "Sl\xE1vka Jadlovsk\xE1"
   last: Jadlovska
   year: 1988
@@ -306,40 +340,6 @@
   positionurl: odborna_asistentka
   affiliationurl: Technicka_univerzita_v_Kosiciach
   cityurl: Presov
-  sexurl: zena
-- name: "Katar\xEDna K\u0159\xED\u017Ekov\xE1 Gajdo\u0161ov\xE1"
-  last: Gajdosova
-  year: ''
-  sex: "\u017Eena"
-  position: "vedky\u0148a"
-  field: "subjadrov\xE1 fyzika"
-  pribeh: "V experimente ALICE po\u010D\xFAva kvarkovo-glu\xF3nov\xFA plazmu, k\xFD\
-    m sa z \u0165a\u017Ek\xFDch i\xF3nov nestane tekut\xFD vesm\xEDr v laborat\xF3\
-    riu."
-  affiliation: "\u010Cesk\xE9 vysok\xE9 u\u010Den\xED technick\xE9 v Prahe"
-  city: Praha
-  country: "\u010Cesko"
-  hindex: 106
-  scholar: https://scholar.google.com/citations?user=n1zAfusAAAAJ&amp;hl=en
-  last_update: '2026-09-27'
-  links:
-  - - facebook
-    - https://www.facebook.com/katarina.gajdosova.3
-  - - Melting Pot Forum
-    - https://www.meltingpotforum.com/cs/archiv/recnici-2019/katarina-krizkova-gajdosova-svk-cze
-  - - orcid
-    - https://orcid.org/0000-0002-5569-1254
-  - - "\u010CVUT"
-    - https://physics.fjfi.cvut.cz/en/cb-profile/gajdokat
-  img: Katarina_Krizkova_Gajdosova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Cesko
-  fieldurl: subjadrova_fyzika
-  area: fyzika
-  areaurl: fyzika
-  positionurl: vedkyna
-  affiliationurl: Ceske_vysoke_uceni_technicke_v_Prahe
-  cityurl: Praha
   sexurl: zena
 - name: "J\xE1n Vil\u010Dek"
   last: Vilcek
@@ -384,9 +384,9 @@
   affiliation: University of Bonn
   city: Bonn
   country: Nemecko
-  hindex: 98
+  hindex: 99
   scholar: https://scholar.google.com/citations?user=KF4AYR4AAAAJ&amp;hl=en
-  last_update: '2026-09-27'
+  last_update: '2026-12-03'
   links:
   - - loop
     - https://loop.frontiersin.org/people/31110/overview
@@ -610,9 +610,9 @@
   affiliation: RWTH Aachen
   city: Aachen
   country: Nemecko
-  hindex: 89
+  hindex: 90
   scholar: https://scholar.google.com/citations?hl=en&amp;user=5d0eNiEAAAAJ
-  last_update: '2026-10-18'
+  last_update: '2026-12-02'
   links:
   - - web
     - https://www.ukaachen.de/kliniken-institute/institut-fuer-pathologie/forschung/labooratory-of-nephropathology/
@@ -758,6 +758,39 @@
   affiliationurl: University_of_California__Berkeley
   cityurl: Berkeley
   sexurl: zena
+- name: "Eleon\xF3ra Fabi\xE1nov\xE1"
+  last: Fabianova
+  year: 1953
+  sex: "\u017Eena"
+  position: docentka
+  field: "verejn\xE9 zdravotn\xEDctvo"
+  pribeh: "Z Banskej Bystrice meria, \u010Do n\xE1m rob\xED pr\xE1ca a ovzdu\u0161\
+    ie \u2014 epidemiol\xF3gia s erbom verejn\xE9ho zdravia."
+  affiliation: "Region\xE1lny \xFArad verejn\xE9ho zdravotn\xEDctva"
+  city: "Bansk\xE1 Bystrica"
+  country: Slovensko
+  hindex: 80
+  scholar: https://scholar.google.co.uk/citations?user=Ey9s5FcAAAAJ&hl=en&oi=ao
+  last_update: '2026-12-03'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/eleonora-fabianova-09818942/?originalSubdomain=sk
+  - - "wikip\xE9dia"
+    - "https://sk.wikipedia.org/wiki/Eleon\xF3ra_Fabi\xE1nov\xE1"
+  - - "\u017Eivotopis"
+    - https://www.vzbb.sk/sk/historia/fabianova_eleonora_zivotopis.pdf
+  img: Eleonora_Fabianova_size_280px.jpg
+  photos_alt:
+  - alt/Eleonora_Fabianova_alt1.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: verejne_zdravotnictvo
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docentka
+  affiliationurl: Regionalny_urad_verejneho_zdravotnictva
+  cityurl: Banska_Bystrica
+  sexurl: zena
 - name: "Fedor \u0160imkovic"
   last: Simkovic
   year: 1959
@@ -793,39 +826,6 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
-- name: "Eleon\xF3ra Fabi\xE1nov\xE1"
-  last: Fabianova
-  year: 1953
-  sex: "\u017Eena"
-  position: docentka
-  field: "verejn\xE9 zdravotn\xEDctvo"
-  pribeh: "Z Banskej Bystrice meria, \u010Do n\xE1m rob\xED pr\xE1ca a ovzdu\u0161\
-    ie \u2014 epidemiol\xF3gia s erbom verejn\xE9ho zdravia."
-  affiliation: "Region\xE1lny \xFArad verejn\xE9ho zdravotn\xEDctva"
-  city: "Bansk\xE1 Bystrica"
-  country: Slovensko
-  hindex: 79
-  scholar: https://scholar.google.co.uk/citations?user=Ey9s5FcAAAAJ&hl=en&oi=ao
-  last_update: '2026-08-25'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/eleonora-fabianova-09818942/?originalSubdomain=sk
-  - - "wikip\xE9dia"
-    - "https://sk.wikipedia.org/wiki/Eleon\xF3ra_Fabi\xE1nov\xE1"
-  - - "\u017Eivotopis"
-    - https://www.vzbb.sk/sk/historia/fabianova_eleonora_zivotopis.pdf
-  img: Eleonora_Fabianova_size_280px.jpg
-  photos_alt:
-  - alt/Eleonora_Fabianova_alt1.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: verejne_zdravotnictvo
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docentka
-  affiliationurl: Regionalny_urad_verejneho_zdravotnictva
-  cityurl: Banska_Bystrica
-  sexurl: zena
 - name: "Barbora (Voz\xE1rov\xE1) de Courten"
   last: de Courten
   year: ''
@@ -5989,6 +5989,47 @@
   affiliationurl: Indiana_University_Bloomington
   cityurl: Bloomington
   sexurl: muz
+- name: "Michal Fe\u010Dkan"
+  last: Feckan
+  year: 1960
+  sex: "mu\u017E"
+  position: profesor
+  field: "diferenci\xE1lne rovnice"
+  pribeh: "Chaos a neline\xE1rne rovnice na UK: matematika, ktor\xE1 predv\xEDda nepredv\xED\
+    date\u013En\xE9 aspo\u0148 qualit\xEDvne."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 45
+  scholar: https://scholar.google.com/citations?user=HicwXWIAAAAJ&amp;hl=en
+  last_update: '2026-12-02'
+  links:
+  - - ESET Science Award
+    - https://www.esetscienceaward.sk/sk/finalisti/michal-feckan
+  - - LinkedIn
+    - https://www.linkedin.com/in/michal-feckan-177b153b/?originalSubdomain=sk
+  - - Mathematics Genealogy
+    - https://www.genealogy.math.ndsu.nodak.edu/id.php?id=129264
+  - - orcid
+    - https://orcid.org/0000-0002-7385-6737
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Michal-Feckan
+  - - web
+    - https://www.mat.savba.sk/~feckan/
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/T-4397-2018
+  - - "\u017Eivotopis"
+    - https://www.mat.savba.sk/~feckan/#_toc16
+  img: Michal_Feckan_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: diferencialne_rovnice
+  area: matematika
+  areaurl: matematika
+  positionurl: profesor
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Peter Kas\xE1k"
   last: Kasak
   year: ''
@@ -6189,47 +6230,6 @@
   positionurl: profesor
   affiliationurl: Aalborg_University
   cityurl: Aalborg
-  sexurl: muz
-- name: "Michal Fe\u010Dkan"
-  last: Feckan
-  year: 1960
-  sex: "mu\u017E"
-  position: profesor
-  field: "diferenci\xE1lne rovnice"
-  pribeh: "Chaos a neline\xE1rne rovnice na UK: matematika, ktor\xE1 predv\xEDda nepredv\xED\
-    date\u013En\xE9 aspo\u0148 qualit\xEDvne."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 44
-  scholar: https://scholar.google.com/citations?user=HicwXWIAAAAJ&amp;hl=en
-  last_update: '2026-08-25'
-  links:
-  - - ESET Science Award
-    - https://www.esetscienceaward.sk/sk/finalisti/michal-feckan
-  - - LinkedIn
-    - https://www.linkedin.com/in/michal-feckan-177b153b/?originalSubdomain=sk
-  - - Mathematics Genealogy
-    - https://www.genealogy.math.ndsu.nodak.edu/id.php?id=129264
-  - - orcid
-    - https://orcid.org/0000-0002-7385-6737
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Michal-Feckan
-  - - web
-    - https://www.mat.savba.sk/~feckan/
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/T-4397-2018
-  - - "\u017Eivotopis"
-    - https://www.mat.savba.sk/~feckan/#_toc16
-  img: Michal_Feckan_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: diferencialne_rovnice
-  area: matematika
-  areaurl: matematika
-  positionurl: profesor
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
   sexurl: muz
 - name: Ivan Glesk
   last: Glesk
@@ -6909,39 +6909,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Kosice
   sexurl: muz
-- name: Jozef Masarik
-  last: Masarik
-  year: 1959
-  sex: "mu\u017E"
-  position: profesor
-  field: "jadrov\xE1 fyzika"
-  pribeh: "Kozmick\xE9 \u017Eiarenie a kozmog\xE9nne nuklidy: z neba po\u010D\xED\
-    ta, ako dlho le\u017Eal kame\u0148 na slnku."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 42
-  scholar: https://scholar.google.com/citations?user=DkqU0V4AAAAJ
-  last_update: '2026-11-27'
-  links:
-  - - web
-    - https://uniba.sk/o-univerzite/organy-uk/vedenie/prorektor-pre-vedu-doktorandske-studium-a-projektovu-cinnost/
-  - - "wikip\xE9dia"
-    - https://sk.wikipedia.org/wiki/Jozef_Masarik
-  - - "\u017Eivotopis"
-    - https://uniba.sk/fileadmin/ruk/ovv/2018/181031_Volby-JozefMasarikZivotopis.pdf
-  img: Jozef_Masarik_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: jadrova_fyzika
-  area: fyzika
-  areaurl: fyzika
-  area2: geovedy
-  area2url: geovedy
-  positionurl: profesor
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
-  sexurl: muz
 - name: Peter Moczo
   last: Moczo
   year: 1956
@@ -7520,6 +7487,39 @@
   areaurl: fyzika
   positionurl: vedec
   affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: muz
+- name: Jozef Masarik
+  last: Masarik
+  year: 1959
+  sex: "mu\u017E"
+  position: profesor
+  field: "jadrov\xE1 fyzika"
+  pribeh: "Kozmick\xE9 \u017Eiarenie a kozmog\xE9nne nuklidy: z neba po\u010D\xED\
+    ta, ako dlho le\u017Eal kame\u0148 na slnku."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 41
+  scholar: https://scholar.google.com/citations?user=DkqU0V4AAAAJ
+  last_update: '2026-12-03'
+  links:
+  - - web
+    - https://uniba.sk/o-univerzite/organy-uk/vedenie/prorektor-pre-vedu-doktorandske-studium-a-projektovu-cinnost/
+  - - "wikip\xE9dia"
+    - https://sk.wikipedia.org/wiki/Jozef_Masarik
+  - - "\u017Eivotopis"
+    - https://uniba.sk/fileadmin/ruk/ovv/2018/181031_Volby-JozefMasarikZivotopis.pdf
+  img: Jozef_Masarik_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: jadrova_fyzika
+  area: fyzika
+  areaurl: fyzika
+  area2: geovedy
+  area2url: geovedy
+  positionurl: profesor
+  affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
 - name: "Katar\xEDna Miku\u0161ov\xE1"
@@ -8663,6 +8663,33 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "R\xF3bert Tenzer"
+  last: Tenzer
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "fyzik\xE1lna geod\xE9zia"
+  pribeh: "Geod\xE9ziu vy\u0161tudoval na STU, kde z\xEDskal aj doktor\xE1t. Cez Kanadu,\
+    \ Anglicko, Holandsko, Nov\xFD Z\xE9land a Wuhan sa dostal do Hongkongu, kde meria\
+    \ tia\u017Eov\xE9 pole Zeme."
+  affiliation: The Hong Kong Polytechnic University
+  city: Hongkong
+  country: "\u010C\xEDna"
+  hindex: 39
+  scholar: https://scholar.google.com/citations?user=aVh3kbYAAAAJ
+  last_update: '2026-12-02'
+  links:
+  - - web
+    - https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/
+  img: Robert_Tenzer_size_280px.jpg
+  countryurl: Cina
+  fieldurl: fyzikalna_geodezia
+  area: geovedy
+  areaurl: geovedy
+  positionurl: profesor
+  affiliationurl: The_Hong_Kong_Polytechnic_University
+  cityurl: Hongkong
+  sexurl: muz
 - name: Milan Timko
   last: Timko
   year: 1954
@@ -9241,33 +9268,6 @@
   positionurl: profesor
   affiliationurl: University_of_Essex
   cityurl: Essex/Colchester
-  sexurl: muz
-- name: "R\xF3bert Tenzer"
-  last: Tenzer
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "fyzik\xE1lna geod\xE9zia"
-  pribeh: "Geod\xE9ziu vy\u0161tudoval na STU, kde z\xEDskal aj doktor\xE1t. Cez Kanadu,\
-    \ Anglicko, Holandsko, Nov\xFD Z\xE9land a Wuhan sa dostal do Hongkongu, kde meria\
-    \ tia\u017Eov\xE9 pole Zeme."
-  affiliation: The Hong Kong Polytechnic University
-  city: Hongkong
-  country: "\u010C\xEDna"
-  hindex: 38
-  scholar: https://scholar.google.com/citations?user=aVh3kbYAAAAJ
-  last_update: '2026-10-19'
-  links:
-  - - web
-    - https://www.polyu.edu.hk/lsgs/people/academic-staff/prof-robert-tenzer/
-  img: Robert_Tenzer_size_280px.jpg
-  countryurl: Cina
-  fieldurl: fyzikalna_geodezia
-  area: geovedy
-  areaurl: geovedy
-  positionurl: profesor
-  affiliationurl: The_Hong_Kong_Polytechnic_University
-  cityurl: Hongkong
   sexurl: muz
 - name: "Matej Bal\xE1\u017E"
   last: Balaz
@@ -11135,6 +11135,33 @@
   affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
   sexurl: muz
+- name: "Roman Sz\u0171cs"
+  last: Szucs
+  year: ''
+  sex: "mu\u017E"
+  position: docent
+  field: "analytick\xE1 ch\xE9mia"
+  pribeh: "Ing. zo STU, potom Pfizer v Sandwichi a docent na PriF UK. Chromatografii\
+    \ meria reten\u010Dn\xFD \u010Das tak, aby molekula prestala me\u0161ka\u0165\
+    \ na kol\xF3ne."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 35
+  scholar: https://scholar.google.com/citations?user=jFpsqPQAAAAJ
+  last_update: '2026-12-02'
+  links:
+  - - web
+    - https://analytika.sk/en/about-us/pracovnici/roman-szucs/
+  img: Roman_Szucs_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: analyticka_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: docent
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: muz
 - name: "J\xE1n Titi\u0161"
   last: Titis
   year: 1979
@@ -12090,33 +12117,6 @@
   affiliationurl: University_of_Rochester
   cityurl: Rochester
   sexurl: muz
-- name: "Roman Sz\u0171cs"
-  last: Szucs
-  year: ''
-  sex: "mu\u017E"
-  position: docent
-  field: "analytick\xE1 ch\xE9mia"
-  pribeh: "Ing. zo STU, potom Pfizer v Sandwichi a docent na PriF UK. Chromatografii\
-    \ meria reten\u010Dn\xFD \u010Das tak, aby molekula prestala me\u0161ka\u0165\
-    \ na kol\xF3ne."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 34
-  scholar: https://scholar.google.com/citations?user=jFpsqPQAAAAJ
-  last_update: '2026-10-05'
-  links:
-  - - web
-    - https://analytika.sk/en/about-us/pracovnici/roman-szucs/
-  img: Roman_Szucs_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: analyticka_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: docent
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
-  sexurl: muz
 - name: "\u013Dubom\xEDr Tom\xE1\u0161ka"
   last: Tomaska
   year: 1966
@@ -12159,6 +12159,38 @@
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
+  sexurl: muz
+- name: "Ladislav Valkovi\u010D"
+  last: Valkovic
+  year: 1986
+  sex: "mu\u017E"
+  position: docent
+  field: "metabolick\xE9 MR zobrazovanie"
+  pribeh: "V Oxforde zobrazuje metabolizmus svalu magnetickou rezonanciou: energia\
+    \ bunky u\u0148ho vidno, nielen tu\u0161i\u0165 z lakt\xE1tu."
+  affiliation: University of Oxford
+  city: Oxford
+  country: "Ve\u013Ek\xE1 Brit\xE1nia"
+  hindex: 34
+  scholar: https://scholar.google.com/citations?hl=sk&user=4EkIA-MAAAAJ
+  last_update: '2026-12-02'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0003-2567-3642
+  - - SAV
+    - https://um.sav.sk/osobne-stranky/7357-os/
+  - - web
+    - https://www.rdm.ox.ac.uk/people/ladislav-valkovic
+  img: Ladislav_Valkovic_size_280px.jpg
+  countryurl: Velka_Britania
+  fieldurl: metabolicke_MR_zobrazovanie
+  area: "medic\xEDna"
+  areaurl: medicina
+  area2: fyzika
+  area2url: fyzika
+  positionurl: docent
+  affiliationurl: University_of_Oxford
+  cityurl: Oxford
   sexurl: muz
 - name: "Tom\xE1\u0161 Vina\u0159"
   last: Vinar
@@ -13047,38 +13079,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: "Ladislav Valkovi\u010D"
-  last: Valkovic
-  year: 1986
-  sex: "mu\u017E"
-  position: docent
-  field: "metabolick\xE9 MR zobrazovanie"
-  pribeh: "V Oxforde zobrazuje metabolizmus svalu magnetickou rezonanciou: energia\
-    \ bunky u\u0148ho vidno, nielen tu\u0161i\u0165 z lakt\xE1tu."
-  affiliation: University of Oxford
-  city: Oxford
-  country: "Ve\u013Ek\xE1 Brit\xE1nia"
-  hindex: 33
-  scholar: https://scholar.google.com/citations?hl=sk&user=4EkIA-MAAAAJ
-  last_update: '2026-09-01'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0003-2567-3642
-  - - SAV
-    - https://um.sav.sk/osobne-stranky/7357-os/
-  - - web
-    - https://www.rdm.ox.ac.uk/people/ladislav-valkovic
-  img: Ladislav_Valkovic_size_280px.jpg
-  countryurl: Velka_Britania
-  fieldurl: metabolicke_MR_zobrazovanie
-  area: "medic\xEDna"
-  areaurl: medicina
-  area2: fyzika
-  area2url: fyzika
-  positionurl: docent
-  affiliationurl: University_of_Oxford
-  cityurl: Oxford
-  sexurl: muz
 - name: "Peter Vr\u0161ansk\xFD"
   last: Vrsansky
   year: null
@@ -13124,6 +13124,37 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
+- name: "Martina Zele\u0148\xE1kov\xE1"
+  last: Zelenakova
+  year: 1975
+  sex: "\u017Eena"
+  position: profesorka
+  field: "vodn\xE9 hospod\xE1rstvo"
+  pribeh: "Rod\xE1\u010Dka z Popradu, na Stavebnej fakulte TUKE sa venuje vode v krajine.\
+    \ Po\u010D\xEDta, ako sa pripravi\u0165 na povodne aj such\xE1 sk\xF4r, ne\u017E\
+    \ pr\xEDdu."
+  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 33
+  scholar: https://scholar.google.com/citations?user=G38Z2vEAAAAJ
+  last_update: '2026-12-02'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-7502-9586
+  - - web
+    - https://at.tuke.sk/people/2079
+  img: Martina_Zelenakova_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: vodne_hospodarstvo
+  area: "in\u017Einierstvo"
+  areaurl: inzinierstvo
+  area2: geovedy
+  area2url: geovedy
+  positionurl: profesorka
+  affiliationurl: Technicka_univerzita_v_Kosiciach
+  cityurl: Kosice
+  sexurl: zena
 - name: "Vladim\xEDr Bal\xE1\u017E"
   last: Balaz
   year: 1961
@@ -13959,37 +13990,6 @@
   affiliationurl: The_University_of_Melbourne
   cityurl: Melbourne
   sexurl: muz
-- name: "Martina Zele\u0148\xE1kov\xE1"
-  last: Zelenakova
-  year: 1975
-  sex: "\u017Eena"
-  position: profesorka
-  field: "vodn\xE9 hospod\xE1rstvo"
-  pribeh: "Rod\xE1\u010Dka z Popradu, na Stavebnej fakulte TUKE sa venuje vode v krajine.\
-    \ Po\u010D\xEDta, ako sa pripravi\u0165 na povodne aj such\xE1 sk\xF4r, ne\u017E\
-    \ pr\xEDdu."
-  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
-  city: "Ko\u0161ice"
-  country: Slovensko
-  hindex: 32
-  scholar: https://scholar.google.com/citations?user=G38Z2vEAAAAJ
-  last_update: '2026-10-20'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0001-7502-9586
-  - - web
-    - https://at.tuke.sk/people/2079
-  img: Martina_Zelenakova_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: vodne_hospodarstvo
-  area: "in\u017Einierstvo"
-  areaurl: inzinierstvo
-  area2: geovedy
-  area2url: geovedy
-  positionurl: profesorka
-  affiliationurl: Technicka_univerzita_v_Kosiciach
-  cityurl: Kosice
-  sexurl: zena
 - name: "Milan Bal\xE1\u017E"
   last: Balaz
   year: ''
