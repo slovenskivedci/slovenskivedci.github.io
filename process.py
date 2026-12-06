@@ -255,7 +255,38 @@ for y in glob.glob("./people/*.yaml"):
 
 
 
+
+def _hindex_is_frozen(person):
+	v = person.get("hindex_frozen")
+	if v is True:
+		return True
+	if v is False or v is None:
+		return False
+	return str(v).strip().lower() in ("true", "yes", "1")
+
+def _sk_date_from_iso(s):
+	m = re.match(r'^(\d{4})-(\d{2})-(\d{2})$', str(s or "").strip())
+	if not m:
+		return None
+	return "%d. %d. %d" % (int(m.group(3)), int(m.group(2)), int(m.group(1)))
+
+def _hindex_frozen_note(person):
+	d = _sk_date_from_iso(person.get("last_update"))
+	if not d:
+		return "Profil na Google Scholar je momentálne nedostupný, preto h-index zatiaľ neaktualizujeme."
+	return "Hodnota zo dňa %s. Profil na Google Scholar je momentálne nedostupný, preto h-index zatiaľ neaktualizujeme." % d
+
 alllst = sorted(alllst,key= lambda e: (-int(e['hindex']), e['last'] ))
+
+for _person in alllst:
+	if _hindex_is_frozen(_person):
+		_person["hindex_frozen"] = True
+		_person["hindex_frozen_note"] = _hindex_frozen_note(_person)
+	else:
+		_person.pop("hindex_frozen", None)
+		_person.pop("hindex_frozen_note", None)
+print("hindex_frozen", sum(1 for e in alllst if e.get("hindex_frozen")),
+	[(e.get("name"), e.get("hindex"), e.get("last_update")) for e in alllst if e.get("hindex_frozen")])
 
 # Optional witty one-liner; omit empty from all.yaml cleanliness is fine — keep if present.
 pribeh_have = sum(1 for e in alllst if str(e.get('pribeh') or '').strip())
@@ -642,7 +673,7 @@ stats["record_decade"] = "[" + ",".join(decade_rec_js) + "]"
 
 # --- Connection indexes for Súvislosti page (data-driven) ---
 def _member_brief(person):
-	return {
+	brief = {
 		"name": person.get("name") or person.get("last") or "",
 		"last": person.get("last") or "",
 		"hindex": int(person.get("hindex") or 0),
@@ -658,6 +689,11 @@ def _member_brief(person):
 		"cityurl": person.get("cityurl") or "",
 		"countryurl": person.get("countryurl") or "",
 	}
+	if person.get("hindex_frozen"):
+		brief["hindex_frozen"] = True
+		if person.get("hindex_frozen_note"):
+			brief["hindex_frozen_note"] = person["hindex_frozen_note"]
+	return brief
 
 def _build_conn(groups, label_key, url_key, min_count):
 	rows = []

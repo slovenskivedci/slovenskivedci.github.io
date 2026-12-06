@@ -5864,6 +5864,9 @@ conn_areas:
     affiliationurl: Univerzita_Palackeho_v_Olomouci
     cityurl: Olomouc
     countryurl: Cesko
+    hindex_frozen: true
+    hindex_frozen_note: "Hodnota zo d\u0148a 23. 10. 2026. Profil na Google Scholar\
+      \ je moment\xE1lne nedostupn\xFD, preto h-index zatia\u013E neaktualizujeme."
   - &id418
     name: "Eva Benkov\xE1"
     last: Benkova

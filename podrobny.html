@@ -26,7 +26,7 @@ title: Podrobný zoznam
 						<div class="w-col w-col-6 card-text">
 							<div class="card-title-row">
 								<h2 class="blog-title">{{ item.name }}{% if item.year.size > 0 %} ({{ item.year }}){% endif %}</h2>
-								<a class="hindex-link" href="{{ item.scholar }}" target="_blank">h-index:&nbsp;{{ item.hindex }}</a>
+								{% if item.hindex_frozen %}<span class="hindex-link hindex-frozen" title="{{ item.hindex_frozen_note }}" aria-label="h-index {{ item.hindex }}. {{ item.hindex_frozen_note }}">h-index:&nbsp;{{ item.hindex }}</span>{% else %}<a class="hindex-link" href="{{ item.scholar }}" target="_blank">h-index:&nbsp;{{ item.hindex }}</a>{% endif %}
 							</div>
 
 							<p class="post-summary card-facts">

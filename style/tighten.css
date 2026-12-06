@@ -1648,3 +1648,22 @@ button.filter-link:focus-visible {
 .hindex-note a:hover {
   color: #1f4e79;
 }
+
+/* Frozen h-index: last known value, no Google Scholar link, hover explains why. */
+.hindex-frozen {
+    cursor: help;
+    border-bottom: 1px dotted currentColor;
+    text-decoration: none;
+}
+span.compact-h.hindex-frozen:hover,
+span.hindex-link.hindex-frozen:hover,
+.conn-h.hindex-frozen:hover {
+    color: inherit;
+}
+span.hindex-link.hindex-frozen:hover {
+    color: #b44a4a;
+}
+span.compact-h.hindex-frozen:hover,
+.conn-h.hindex-frozen:hover {
+    color: #555;
+}

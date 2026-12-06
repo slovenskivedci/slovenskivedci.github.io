@@ -29,7 +29,7 @@ title: Súvislosti
                 {% for m in g.members %}
                 <li>
                   <a href="/podrobny.html#{{ m.card_id | url_encode }}">{{ m.name }}</a>
-                  <span class="conn-h">h&nbsp;{{ m.hindex }}</span>
+                  {% if m.hindex_frozen %}<span class="conn-h hindex-frozen" title="{{ m.hindex_frozen_note }}" aria-label="h-index {{ m.hindex }}. {{ m.hindex_frozen_note }}">h&nbsp;{{ m.hindex }}</span>{% else %}<span class="conn-h">h&nbsp;{{ m.hindex }}</span>{% endif %}
                   <span class="conn-meta">{{ m.field }}</span>
                 </li>
                 {% endfor %}
@@ -48,7 +48,7 @@ title: Súvislosti
                 {% for m in g.members %}
                 <li>
                   <a href="/podrobny.html#{{ m.card_id | url_encode }}">{{ m.name }}</a>
-                  <span class="conn-h">h&nbsp;{{ m.hindex }}</span>
+                  {% if m.hindex_frozen %}<span class="conn-h hindex-frozen" title="{{ m.hindex_frozen_note }}" aria-label="h-index {{ m.hindex }}. {{ m.hindex_frozen_note }}">h&nbsp;{{ m.hindex }}</span>{% else %}<span class="conn-h">h&nbsp;{{ m.hindex }}</span>{% endif %}
                   <span class="conn-meta">{{ m.field }} · {{ m.city }}</span>
                 </li>
                 {% endfor %}
@@ -67,7 +67,7 @@ title: Súvislosti
                 {% for m in g.members %}
                 <li>
                   <a href="/podrobny.html#{{ m.card_id | url_encode }}">{{ m.name }}</a>
-                  <span class="conn-h">h&nbsp;{{ m.hindex }}</span>
+                  {% if m.hindex_frozen %}<span class="conn-h hindex-frozen" title="{{ m.hindex_frozen_note }}" aria-label="h-index {{ m.hindex }}. {{ m.hindex_frozen_note }}">h&nbsp;{{ m.hindex }}</span>{% else %}<span class="conn-h">h&nbsp;{{ m.hindex }}</span>{% endif %}
                   <span class="conn-meta">{{ m.affiliation }}</span>
                 </li>
                 {% endfor %}
@@ -86,7 +86,7 @@ title: Súvislosti
                 {% for m in g.members %}
                 <li>
                   <a href="/podrobny.html#{{ m.card_id | url_encode }}">{{ m.name }}</a>
-                  <span class="conn-h">h&nbsp;{{ m.hindex }}</span>
+                  {% if m.hindex_frozen %}<span class="conn-h hindex-frozen" title="{{ m.hindex_frozen_note }}" aria-label="h-index {{ m.hindex }}. {{ m.hindex_frozen_note }}">h&nbsp;{{ m.hindex }}</span>{% else %}<span class="conn-h">h&nbsp;{{ m.hindex }}</span>{% endif %}
                   <span class="conn-meta">{{ m.city }} · {{ m.affiliation }}</span>
                 </li>
                 {% endfor %}
@@ -162,6 +162,7 @@ title: Súvislosti
   align-items: baseline;
 }
 .conn-h { color: #555; font-size: 13px; }
+.conn-h.hindex-frozen { cursor: help; border-bottom: 1px dotted currentColor; }
 .conn-meta { color: #888; font-size: 12px; }
 </style>
 

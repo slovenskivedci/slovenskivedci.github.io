@@ -62,6 +62,10 @@ CONTINUE = True
 for kv in people: # we start updating the last updated person
 	y, dic = kv
 
+	if dic.get("hindex_frozen"):
+		print("skip frozen", y, dic.get("hindex"), dic.get("last_update"))
+		continue
+
 	last_update_str = dic.get("last_update")
 	if last_update_str:
 		last_update = datetime.strptime(last_update_str, '%Y-%m-%d')

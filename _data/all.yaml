@@ -1332,6 +1332,7 @@
   hindex: 71
   scholar: https://scholar.google.com/citations?user=thQgjcsAAAAJ&amp;hl=en
   last_update: '2026-10-23'
+  hindex_frozen: true
   links:
   - - learned.sk
     - https://www.learned.sk/clenovia/riadni-clenovia/
@@ -1357,6 +1358,8 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: muz
+  hindex_frozen_note: "Hodnota zo d\u0148a 23. 10. 2026. Profil na Google Scholar\
+    \ je moment\xE1lne nedostupn\xFD, preto h-index zatia\u013E neaktualizujeme."
 - name: "Eva Benkov\xE1"
   last: Benkova
   year: 1969
