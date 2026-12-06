@@ -1118,6 +1118,45 @@
   affiliationurl: University_of_Regensburg
   cityurl: Regensburg
   sexurl: muz
+- name: "Jarom\xEDr Pastorek"
+  last: Pastorek
+  year: 1957-2026
+  sex: "mu\u017E"
+  position: profesor
+  field: "onkol\xF3gia"
+  pribeh: "Objavil g\xE9n karbonickej anhydr\xE1zy IX, ktor\xFD n\xE1dorom prezr\xE1\
+    dza dychtiacu hypoxiu, a onkol\xF3gii dal prekvapivo spo\u013Eahliv\xFD kompas."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 74
+  scholar: https://scholar.google.com/citations?user=r7j9ZoYAAAAJ&hl=en&oi=sra
+  last_update: '2026-12-06'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0003-2163-0864
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jaromir-Pastorek
+  - - vedec roka
+    - https://sk.wikipedia.org/wiki/Vedec_roka_SR
+  - - web
+    - https://www.sav.sk/?lang=en&doc=user-org-user&user_no=10256
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/AAR-2647-2020
+  - - "wikip\xE9dia"
+    - https://sk.wikipedia.org/wiki/Jarom%C3%ADr_Pastorek
+  - - "\u017Eivotopis"
+    - https://www.vedatechnika.sk/SK/enoviny/ZakciiNCPVaT/Documents/prof.Pastorek-curriculum%20vitae.pdf
+  img: Jaromir_Pastorek_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: onkologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Peter \u0160vihra"
   last: Svihra
   year: '1993'
@@ -1190,45 +1229,6 @@
   positionurl: principal_research_officer
   affiliationurl: National_Research_Council
   cityurl: Ottawa
-  sexurl: muz
-- name: "Jarom\xEDr Pastorek"
-  last: Pastorek
-  year: 1957-2026
-  sex: "mu\u017E"
-  position: profesor
-  field: "onkol\xF3gia"
-  pribeh: "Objavil g\xE9n karbonickej anhydr\xE1zy IX, ktor\xFD n\xE1dorom prezr\xE1\
-    dza dychtiacu hypoxiu, a onkol\xF3gii dal prekvapivo spo\u013Eahliv\xFD kompas."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 73
-  scholar: https://scholar.google.com/citations?user=r7j9ZoYAAAAJ&hl=en&oi=sra
-  last_update: '2026-08-25'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0003-2163-0864
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jaromir-Pastorek
-  - - vedec roka
-    - https://sk.wikipedia.org/wiki/Vedec_roka_SR
-  - - web
-    - https://www.sav.sk/?lang=en&doc=user-org-user&user_no=10256
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/AAR-2647-2020
-  - - "wikip\xE9dia"
-    - https://sk.wikipedia.org/wiki/Jarom%C3%ADr_Pastorek
-  - - "\u017Eivotopis"
-    - https://www.vedatechnika.sk/SK/enoviny/ZakciiNCPVaT/Documents/prof.Pastorek-curriculum%20vitae.pdf
-  img: Jaromir_Pastorek_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: onkologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesor
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
   sexurl: muz
 - name: Ervin Fodor
   last: Fodor
@@ -2257,6 +2257,43 @@
   affiliationurl: University_of_Minnesota
   cityurl: Minneapolis
   sexurl: zena
+- name: "Jozef Ke\u010Dk\xE9\u0161"
+  last: Keckes
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "materi\xE1lov\xE1 veda"
+  pribeh: "V Leobene lad\xED tenk\xE9 vrstvy a nap\xE4tia, k\xFDm sa z povlaku nestane\
+    \ pancier s diplomatick\xFDm pasom."
+  affiliation: "Montanuniversit\xE4t Leoben"
+  city: Leoben
+  country: "Rak\xFAsko"
+  hindex: 59
+  scholar: https://scholar.google.com/citations?user=vPBEaHQAAAAJ&hl=en
+  last_update: '2026-12-06'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/jozef-keckes-427669110/?originalSubdomain=at
+  - - oeaw
+    - https://www.oeaw.ac.at/esi/institute/staff/jozef-keckes
+  - - orcid
+    - https://orcid.org/0000-0003-4770-4331
+  - - pure
+    - https://pure.unileoben.ac.at/portal/en/persons/jozef-keckes(310f4028-1a13-409a-a61d-f45288696f83)/publications.html
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jozef-Keckes
+  - - web
+    - https://nmaxs.unileoben.ac.at/contact/
+  img: Jozef_Keckes_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Rakusko
+  fieldurl: materialova_veda
+  area: "materi\xE1ly"
+  areaurl: materialy
+  positionurl: profesor
+  affiliationurl: Montanuniversitat_Leoben
+  cityurl: Leoben
+  sexurl: muz
 - name: "Vladim\xEDr Sl\xE1dek"
   last: Sladek
   year: 1954
@@ -2433,43 +2470,6 @@
   positionurl: profesor
   affiliationurl: Vysoke_uceni_technicke_v_Brne
   cityurl: Brno
-  sexurl: muz
-- name: "Jozef Ke\u010Dk\xE9\u0161"
-  last: Keckes
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "materi\xE1lov\xE1 veda"
-  pribeh: "V Leobene lad\xED tenk\xE9 vrstvy a nap\xE4tia, k\xFDm sa z povlaku nestane\
-    \ pancier s diplomatick\xFDm pasom."
-  affiliation: "Montanuniversit\xE4t Leoben"
-  city: Leoben
-  country: "Rak\xFAsko"
-  hindex: 58
-  scholar: https://scholar.google.com/citations?user=vPBEaHQAAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/jozef-keckes-427669110/?originalSubdomain=at
-  - - oeaw
-    - https://www.oeaw.ac.at/esi/institute/staff/jozef-keckes
-  - - orcid
-    - https://orcid.org/0000-0003-4770-4331
-  - - pure
-    - https://pure.unileoben.ac.at/portal/en/persons/jozef-keckes(310f4028-1a13-409a-a61d-f45288696f83)/publications.html
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jozef-Keckes
-  - - web
-    - https://nmaxs.unileoben.ac.at/contact/
-  img: Jozef_Keckes_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Rakusko
-  fieldurl: materialova_veda
-  area: "materi\xE1ly"
-  areaurl: materialy
-  positionurl: profesor
-  affiliationurl: Montanuniversitat_Leoben
-  cityurl: Leoben
   sexurl: muz
 - name: "Michal Mokr\xFD"
   last: Mokry
@@ -3068,56 +3068,6 @@
   affiliationurl: University_of_Minnesota
   cityurl: Minneapolis
   sexurl: muz
-- name: Michal Valko
-  last: Valko
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "strojov\xE9 u\u010Denie"
-  pribeh: "Predt\xFDm Google DeepMind a Meta, dnes v Isara Labs u\u010D\xED modely\
-    \ pou\u010Di\u0165 sa z omylu r\xFDchlej\u0161ie, ne\u017E sa \u010Dlovek pou\u010D\
-    \xED z pondelka."
-  affiliation: Isara Labs
-  city: "Par\xED\u017E"
-  country: "Franc\xFAzsko"
-  hindex: 56
-  scholar: https://scholar.google.com/citations?user=jrazNCQAAAAJ&hl=en
-  last_update: '2026-11-30'
-  links:
-  - - dblp
-    - https://dblp.org/pid/03/5455.html
-  - - DeepAI
-    - https://deepai.org/profile/michal-valko
-  - - Envoy of the ESET Science Award
-    - https://www.esetscienceaward.sk/en/envoys/michal-valko
-  - - LinkedIn
-    - https://www.linkedin.com/in/michalvalko/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=fr
-  - - Mathematics Genealogy
-    - https://www.genealogy.math.ndsu.nodak.edu/id.php?id=156876
-  - - ResearchGate
-    - https://www.researchgate.net/scientific-contributions/Michal-Valko-34958013
-  - - Semantic Scholar
-    - https://www.semanticscholar.org/author/Michal-Valko/1806291
-  - - SlidesLive
-    - https://slideslive.com/s/michal-valko-17029
-  - - sme.sk
-    - https://domov.sme.sk/c/22765422/vedec-valko-umelou-inteligenciou-chcem-zachranovat-zivoty.html
-  - - twitter
-    - https://twitter.com/misovalko?lang=en
-  - - web
-    - https://misovalko.github.io/index.html
-  - - "\u017Eivotopis"
-    - https://misovalko.github.io/cv/long-cv-michal-valko.pdf
-  img: Michal_Valko_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Francuzsko
-  fieldurl: strojove_ucenie
-  area: "umel\xE1 inteligencia"
-  areaurl: umela_inteligencia
-  positionurl: vedec
-  affiliationurl: Isara_Labs
-  cityurl: Pariz
-  sexurl: muz
 - name: "Rastislav Bod\xEDk"
   last: Bodik
   year: 1968
@@ -3320,6 +3270,56 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
+- name: Michal Valko
+  last: Valko
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "strojov\xE9 u\u010Denie"
+  pribeh: "Predt\xFDm Google DeepMind a Meta, dnes v Isara Labs u\u010D\xED modely\
+    \ pou\u010Di\u0165 sa z omylu r\xFDchlej\u0161ie, ne\u017E sa \u010Dlovek pou\u010D\
+    \xED z pondelka."
+  affiliation: Isara Labs
+  city: "Par\xED\u017E"
+  country: "Franc\xFAzsko"
+  hindex: 55
+  scholar: https://scholar.google.com/citations?user=jrazNCQAAAAJ&hl=en
+  last_update: '2026-12-06'
+  links:
+  - - dblp
+    - https://dblp.org/pid/03/5455.html
+  - - DeepAI
+    - https://deepai.org/profile/michal-valko
+  - - Envoy of the ESET Science Award
+    - https://www.esetscienceaward.sk/en/envoys/michal-valko
+  - - LinkedIn
+    - https://www.linkedin.com/in/michalvalko/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=fr
+  - - Mathematics Genealogy
+    - https://www.genealogy.math.ndsu.nodak.edu/id.php?id=156876
+  - - ResearchGate
+    - https://www.researchgate.net/scientific-contributions/Michal-Valko-34958013
+  - - Semantic Scholar
+    - https://www.semanticscholar.org/author/Michal-Valko/1806291
+  - - SlidesLive
+    - https://slideslive.com/s/michal-valko-17029
+  - - sme.sk
+    - https://domov.sme.sk/c/22765422/vedec-valko-umelou-inteligenciou-chcem-zachranovat-zivoty.html
+  - - twitter
+    - https://twitter.com/misovalko?lang=en
+  - - web
+    - https://misovalko.github.io/index.html
+  - - "\u017Eivotopis"
+    - https://misovalko.github.io/cv/long-cv-michal-valko.pdf
+  img: Michal_Valko_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Francuzsko
+  fieldurl: strojove_ucenie
+  area: "umel\xE1 inteligencia"
+  areaurl: umela_inteligencia
+  positionurl: vedec
+  affiliationurl: Isara_Labs
+  cityurl: Pariz
+  sexurl: muz
 - name: "Roman Bo\u010Da"
   last: Boca
   year: 1950
@@ -8543,6 +8543,33 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: Ladislav Paule
+  last: Paule
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "genetika drev\xEDn"
+  pribeh: "Genetika lesa vo Zvolene: strom u\u0148ho m\xE1 alely, nielen letokruhy\
+    \ a povesti."
+  affiliation: "Technick\xE1 univerzita vo Zvolene"
+  city: Zvolen
+  country: Slovensko
+  hindex: 39
+  scholar: https://scholar.google.com/citations?user=ojrd884AAAAJ
+  last_update: '2026-12-06'
+  links:
+  - - web
+    - http://kavt.fvt.tuke.sk/katedra/zamestnanci/4
+  img: Ladislav_Paule_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: genetika_drevin
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesor
+  affiliationurl: Technicka_univerzita_vo_Zvolene
+  cityurl: Zvolen
+  sexurl: muz
 - name: "Martin Rusn\xE1k"
   last: Rusnak
   year: 1951
@@ -9187,32 +9214,38 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: muz
-- name: Ladislav Paule
-  last: Paule
-  year: ''
+- name: "\u013Dubo\u0161 P\xE1stor"
+  last: Pastor
+  year: 1974
   sex: "mu\u017E"
   position: profesor
-  field: "genetika drev\xEDn"
-  pribeh: "Genetika lesa vo Zvolene: strom u\u0148ho m\xE1 alely, nielen letokruhy\
-    \ a povesti."
-  affiliation: "Technick\xE1 univerzita vo Zvolene"
-  city: Zvolen
-  country: Slovensko
+  field: "ekon\xF3mia"
+  pribeh: "V Chicagu modeluje, ako sa trhy boja neistoty \u2014 ekon\xF3mia, ktor\xE1\
+    \ m\xE1 na volatilitu zmysel pre humor aj rovnice."
+  affiliation: University of Chicago
+  city: Chicago
+  country: USA
   hindex: 38
-  scholar: https://scholar.google.com/citations?user=ojrd884AAAAJ
-  last_update: '2026-08-25'
+  scholar: https://scholar.google.com/citations?hl=en&amp;user=Ttsxv0IAAAAJ
+  last_update: '2026-12-06'
   links:
+  - - NBS
+    - https://www.nbs.sk/en/about-the-bank/bank-board-of-the-nbs/the-bank-board-member-lubos-pastor
+  - - osobnosti
+    - https://www.osobnosti.sk/osobnost/lubos-pastor-1801
   - - web
-    - http://kavt.fvt.tuke.sk/katedra/zamestnanci/4
-  img: Ladislav_Paule_size_280px.jpg
+    - https://faculty.chicagobooth.edu/lubos-pastor
+  - - "\u017Eivotopis"
+    - files/cv_Lubos_Pastor.pdf
+  img: Lubos_Pastor_size_280px.png
   update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: genetika_drevin
-  area: "biol\xF3gia"
-  areaurl: biologia
+  countryurl: USA
+  fieldurl: ekonomia
+  area: "ekon\xF3mia a mana\u017Ement"
+  areaurl: ekonomia_a_manazment
   positionurl: profesor
-  affiliationurl: Technicka_univerzita_vo_Zvolene
-  cityurl: Zvolen
+  affiliationurl: University_of_Chicago
+  cityurl: Chicago
   sexurl: muz
 - name: "\u013Dudov\xEDt Paulis"
   last: Paulis
@@ -9891,39 +9924,6 @@
   positionurl: vedec
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
-  sexurl: muz
-- name: "\u013Dubo\u0161 P\xE1stor"
-  last: Pastor
-  year: 1974
-  sex: "mu\u017E"
-  position: profesor
-  field: "ekon\xF3mia"
-  pribeh: "V Chicagu modeluje, ako sa trhy boja neistoty \u2014 ekon\xF3mia, ktor\xE1\
-    \ m\xE1 na volatilitu zmysel pre humor aj rovnice."
-  affiliation: University of Chicago
-  city: Chicago
-  country: USA
-  hindex: 37
-  scholar: https://scholar.google.com/citations?hl=en&amp;user=Ttsxv0IAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - NBS
-    - https://www.nbs.sk/en/about-the-bank/bank-board-of-the-nbs/the-bank-board-member-lubos-pastor
-  - - osobnosti
-    - https://www.osobnosti.sk/osobnost/lubos-pastor-1801
-  - - web
-    - https://faculty.chicagobooth.edu/lubos-pastor
-  - - "\u017Eivotopis"
-    - files/cv_Lubos_Pastor.pdf
-  img: Lubos_Pastor_size_280px.png
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: ekonomia
-  area: "ekon\xF3mia a mana\u017Ement"
-  areaurl: ekonomia_a_manazment
-  positionurl: profesor
-  affiliationurl: University_of_Chicago
-  cityurl: Chicago
   sexurl: muz
 - name: "Martina Petranikov\xE1"
   last: Petranikova
@@ -10795,6 +10795,41 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: Richard Imrich
+  last: Imrich
+  year: 1974
+  sex: "mu\u017E"
+  position: docent
+  field: "biomedic\xEDna"
+  pribeh: "Endokrinol\xF3gia a metabolizmus na SAV: horm\xF3n u\u0148ho nie je n\xE1\
+    lada d\u0148a, ale merate\u013En\xFD vodi\u010D zdravia."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 35
+  scholar: https://scholar.google.sk/citations?user=UTQ13_oAAAAJ&hl=en
+  last_update: '2026-12-06'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/richard-imrich-8347269/?originalSubdomain=sk
+  - - Nylon Union
+    - https://www.newmodelradio.sk/120-minut-s-hudbou-nasho-hosta-richard-imrich-nylon-union/
+  - - orcid
+    - https://orcid.org/0000-0002-1747-7150
+  - - web
+    - https://www.sav.sk/?lang=en&doc=user-org-user&user_no=6429
+  - - "\u017Eivotopis"
+    - https://www.sav.sk/uploads/users_cv/20210319102833_120_RichardImrichCV03-2021.docx
+  img: Richard_Imrich_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: biomedicina
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docent
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Monika Jani\u0161ov\xE1"
   last: Janisova
   year: 1969
@@ -11480,41 +11515,6 @@
   positionurl: docent
   affiliationurl: Slovenska_akademia_vied
   cityurl: Kosice
-  sexurl: muz
-- name: Richard Imrich
-  last: Imrich
-  year: 1974
-  sex: "mu\u017E"
-  position: docent
-  field: "biomedic\xEDna"
-  pribeh: "Endokrinol\xF3gia a metabolizmus na SAV: horm\xF3n u\u0148ho nie je n\xE1\
-    lada d\u0148a, ale merate\u013En\xFD vodi\u010D zdravia."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 34
-  scholar: https://scholar.google.sk/citations?user=UTQ13_oAAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/richard-imrich-8347269/?originalSubdomain=sk
-  - - Nylon Union
-    - https://www.newmodelradio.sk/120-minut-s-hudbou-nasho-hosta-richard-imrich-nylon-union/
-  - - orcid
-    - https://orcid.org/0000-0002-1747-7150
-  - - web
-    - https://www.sav.sk/?lang=en&doc=user-org-user&user_no=6429
-  - - "\u017Eivotopis"
-    - https://www.sav.sk/uploads/users_cv/20210319102833_120_RichardImrichCV03-2021.docx
-  img: Richard_Imrich_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: biomedicina
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docent
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
   sexurl: muz
 - name: "Michal Jablonsk\xFD"
   last: Jablonsky
@@ -13079,6 +13079,38 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
+- name: Martin Tomko
+  last: Tomko
+  year: 1979
+  sex: "mu\u017E"
+  position: docent
+  field: "geografick\xE9 informa\u010Dn\xE9 vedy"
+  pribeh: "V Melbourne u\u010D\xED mapy myslie\u0165: miesto u\u0148ho nie je \u0161\
+    pendl\xEDk, ale vz\u0165ah v priestore."
+  affiliation: The University of Melbourne
+  city: Melbourne
+  country: "Austr\xE1lia"
+  hindex: 33
+  scholar: https://scholar.google.com/citations?hl=sk&user=Ww8A0yAAAAAJ
+  last_update: '2026-12-06'
+  links:
+  - - findanexpert
+    - https://findanexpert.unimelb.edu.au/profile/64610-martin-tomko
+  - - orcid
+    - https://orcid.org/0000-0002-5736-4679
+  - - web
+    - https://tomko.org
+  img: Martin_Tomko_size_280px.jpg
+  countryurl: Australia
+  fieldurl: geograficke_informacne_vedy
+  area: informatika
+  areaurl: informatika
+  area2: geovedy
+  area2url: geovedy
+  positionurl: docent
+  affiliationurl: The_University_of_Melbourne
+  cityurl: Melbourne
+  sexurl: muz
 - name: "Peter Vr\u0161ansk\xFD"
   last: Vrsansky
   year: null
@@ -13957,38 +13989,6 @@
   positionurl: docent
   affiliationurl: Technicka_univerzita_vo_Zvolene
   cityurl: Zvolen
-  sexurl: muz
-- name: Martin Tomko
-  last: Tomko
-  year: 1979
-  sex: "mu\u017E"
-  position: docent
-  field: "geografick\xE9 informa\u010Dn\xE9 vedy"
-  pribeh: "V Melbourne u\u010D\xED mapy myslie\u0165: miesto u\u0148ho nie je \u0161\
-    pendl\xEDk, ale vz\u0165ah v priestore."
-  affiliation: The University of Melbourne
-  city: Melbourne
-  country: "Austr\xE1lia"
-  hindex: 32
-  scholar: https://scholar.google.com/citations?hl=sk&user=Ww8A0yAAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - findanexpert
-    - https://findanexpert.unimelb.edu.au/profile/64610-martin-tomko
-  - - orcid
-    - https://orcid.org/0000-0002-5736-4679
-  - - web
-    - https://tomko.org
-  img: Martin_Tomko_size_280px.jpg
-  countryurl: Australia
-  fieldurl: geograficke_informacne_vedy
-  area: informatika
-  areaurl: informatika
-  area2: geovedy
-  area2url: geovedy
-  positionurl: docent
-  affiliationurl: The_University_of_Melbourne
-  cityurl: Melbourne
   sexurl: muz
 - name: "Milan Bal\xE1\u017E"
   last: Balaz

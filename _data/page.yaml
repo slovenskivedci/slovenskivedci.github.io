@@ -119,7 +119,7 @@ hindex:
 - 51
 - 48
 - 44
-- 56
+- 55
 - 52
 - 30
 - 36
@@ -190,7 +190,7 @@ hindex:
 - 37
 - 47
 - 48
-- 73
+- 74
 - 34
 - 52
 - 49
@@ -199,7 +199,7 @@ hindex:
 - 55
 - 53
 - 53
-- 34
+- 35
 - 33
 - 33
 - 80
@@ -224,7 +224,7 @@ hindex:
 - 56
 - 30
 - 30
-- 37
+- 38
 - 40
 - 42
 - 47
@@ -244,7 +244,7 @@ hindex:
 - 44
 - 34
 - 33
-- 58
+- 59
 - 32
 - 37
 - 41
@@ -304,7 +304,7 @@ hindex:
 - 45
 - 31
 - 36
-- 38
+- 39
 - 41
 - 52
 - 49
@@ -376,7 +376,7 @@ hindex:
 - 31
 - 37
 - 39
-- 32
+- 33
 - 30
 - 32
 - 30
@@ -585,7 +585,7 @@ fields:
   - 48
   - 52
   - 34
-  - 32
+  - 33
   - 40
   - 34
   - 36
@@ -667,9 +667,9 @@ fields:
   - 102
   - 39
   - 45
-  - 73
+  - 74
   - 55
-  - 34
+  - 35
   - 80
   - 55
   - 78
@@ -939,7 +939,7 @@ fields:
   - 38
   - 31
   - 33
-  - 38
+  - 39
   - 70
   - 32
   - 36
@@ -1017,7 +1017,7 @@ fields:
   - 33
   - 39
   - 45
-  - 58
+  - 59
   - 37
   - 56
   - 34
@@ -1038,7 +1038,7 @@ fields:
   - 31
   - 53
   - 30
-  - 37
+  - 38
   - 36
   - 34
   - 33
@@ -1052,7 +1052,7 @@ fields:
   "umel\xE1 inteligencia":
   - 45
   - 80
-  - 56
+  - 55
   - 81
   - 37
   - 41
@@ -1254,8 +1254,9 @@ year_hindex_xy: "[{x:1952,y:279,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \ drevn\xE9 materi\xE1ly',area:'materi\xE1ly'},{x:1957,y:38,name:'Daniela Ostatn\xED\
   kov\xE1',id:'Ostatnikova:Slovensko:Univerzita_Komenskeho:Bratislava:profesorka:fyziologia:zena',field:'fyziol\xF3\
   gia',area:'medic\xEDna'},{x:1967,y:38,name:'Miroslav Ove\u010Dka',id:'Ovecka:Cesko:Univerzita_Palackeho_v_Olomouci:Olomouc:profesor:molekularna_a_bunkova_biologia:muz',field:'molekul\xE1\
-  rna a bunkov\xE1 biol\xF3gia',area:'biol\xF3gia'},{x:1981,y:38,name:'\u013Dudov\xED\
-  t Paulis',id:'Paulis:Slovensko:Univerzita_Komenskeho:Bratislava:odborny_asistent:patofyziologia:muz',field:'patofyziol\xF3\
+  rna a bunkov\xE1 biol\xF3gia',area:'biol\xF3gia'},{x:1974,y:38,name:'\u013Dubo\u0161\
+  \ P\xE1stor',id:'Pastor:USA:University_of_Chicago:Chicago:profesor:ekonomia:muz',field:'ekon\xF3\
+  mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1981,y:38,name:'\u013Dudov\xEDt Paulis',id:'Paulis:Slovensko:Univerzita_Komenskeho:Bratislava:odborny_asistent:patofyziologia:muz',field:'patofyziol\xF3\
   gia',area:'medic\xEDna'},{x:1988,y:37,name:'Matej Bal\xE1\u017E',id:'Balaz:Slovensko:Slovenska_akademia_vied:Kosice:vedec:mechanochemia:muz',field:'mechanoch\xE9\
   mia',area:'ch\xE9mia'},{x:1982,y:37,name:'Csaba B\xF6d\xF6r',id:'Bodor:Madarsko:Semmelweisova_univerzita:Budapest:profesor:onkohematologia:muz',field:'onkohematol\xF3\
   gia',area:'medic\xEDna'},{x:1962,y:37,name:'Milan \u010Cert\xEDk',id:'Certik:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:biotechnologia:muz',field:'biotechnol\xF3\
@@ -1270,9 +1271,8 @@ year_hindex_xy: "[{x:1952,y:279,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \ kondenzovan\xFDch l\xE1tok',area:'fyzika'},{x:1981,y:37,name:'Peter Moln\xE1r',id:'Molnar:Norsko:University_of_Stavanger:Stavanger:profesor:ekonomia:muz',field:'ekon\xF3\
   mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1943,y:37,name:'Pavel Oblo\u017Einsk\xFD\
   ',id:'Oblozinsky:USA:Brookhaven_National_Laboratory:Upton:profesor:jadrova_fyzika:muz',field:'jadrov\xE1\
-  \ fyzika',area:'fyzika'},{x:1952,y:37,name:'Karol Ondria\u0161',id:'Ondrias:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:biofyzika:muz',field:'biofyzika',area:'fyzika'},{x:1974,y:37,name:'\u013D\
-  ubo\u0161 P\xE1stor',id:'Pastor:USA:University_of_Chicago:Chicago:profesor:ekonomia:muz',field:'ekon\xF3\
-  mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1975,y:37,name:'Peter Sta\u0148o',id:'Stano:Japonsko:RIKEN:Wako:vedec:teoreticka_fyzika:muz',field:'teoretick\xE1\
+  \ fyzika',area:'fyzika'},{x:1952,y:37,name:'Karol Ondria\u0161',id:'Ondrias:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:biofyzika:muz',field:'biofyzika',area:'fyzika'},{x:1975,y:37,name:'Peter\
+  \ Sta\u0148o',id:'Stano:Japonsko:RIKEN:Wako:vedec:teoreticka_fyzika:muz',field:'teoretick\xE1\
   \ fyzika',area:'fyzika'},{x:1961,y:36,name:'Imrich Bar\xE1k',id:'Barak:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:molekularna_biologia:muz',field:'molekul\xE1\
   rna biol\xF3gia',area:'biol\xF3gia'},{x:1964,y:36,name:'Da\u0161a \u010C\xED\u017E\
   kov\xE1',id:'Cizkova:Slovensko:Slovenska_akademia_vied:Bratislava:profesorka:neuroimunologia:zena',field:'neuroimunol\xF3\
@@ -1286,7 +1286,8 @@ year_hindex_xy: "[{x:1952,y:279,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   lna jadrov\xE1 fyzika',area:'fyzika'},{x:1947,y:35,name:'Ferdinand Dev\xEDnsky',id:'Devinsky:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:farmaceuticka_chemia:muz',field:'farmaceutick\xE1\
   \ ch\xE9mia',area:'ch\xE9mia'},{x:1949,y:35,name:'Anatolij Dvure\u010Denskij',id:'Dvurecenskij:Slovensko:Slovenska_akademia_vied:Bratislava:profesor:teoria_pravdepodobnosti:muz',field:'te\xF3\
   ria pravdepodobnosti',area:'matematika'},{x:1966,y:35,name:'Miroslav Grajcar',id:'Grajcar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:kvantova_fyzika:muz',field:'kvantov\xE1\
-  \ fyzika',area:'fyzika'},{x:1969,y:35,name:'Monika Jani\u0161ov\xE1',id:'Janisova:Slovensko:Slovenska_akademia_vied:Bratislava:samostatna_vedecka_pracovnicka:geobotanika_a_ekologia_luk:zena',field:'geobotanika\
+  \ fyzika',area:'fyzika'},{x:1974,y:35,name:'Richard Imrich',id:'Imrich:Slovensko:Slovenska_akademia_vied:Bratislava:docent:biomedicina:muz',field:'biomedic\xED\
+  na',area:'medic\xEDna'},{x:1969,y:35,name:'Monika Jani\u0161ov\xE1',id:'Janisova:Slovensko:Slovenska_akademia_vied:Bratislava:samostatna_vedecka_pracovnicka:geobotanika_a_ekologia_luk:zena',field:'geobotanika\
   \ a ekol\xF3gia l\xFAk',area:'biol\xF3gia'},{x:1968,y:35,name:'Miroslav Kocifaj',id:'Kocifaj:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:optika:muz',field:'optika',area:'fyzika'},{x:1989,y:35,name:'M\xE1\
   ria Kov\xE1\u010Dov\xE1',id:'Kovacova:Slovensko:Zilinska_univerzita:Zilina:docentka:ekonomia:zena',field:'ekon\xF3\
   mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1963,y:35,name:'Karol Mikula',id:'Mikula:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:aplikovana_matematika:muz',field:'aplikovan\xE1\
@@ -1302,8 +1303,7 @@ year_hindex_xy: "[{x:1952,y:279,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   ctvo',area:'biol\xF3gia'},{x:1958,y:34,name:'Jozef D\u017Eurina',id:'Dzurina:Slovensko:Technicka_univerzita_v_Kosiciach:Kosice:profesor:diferencialne_rovnice:muz',field:'diferenci\xE1\
   lne rovnice',area:'matematika'},{x:1989,y:34,name:'Jaroslav Frnda',id:'Frnda:Slovensko:Zilinska_univerzita:Zilina:docent:datova_veda:muz',field:'d\xE1\
   tov\xE1 veda',area:'informatika'},{x:1965,y:34,name:'Pavol Hvizdo\u0161',id:'Hvizdos:Slovensko:Slovenska_akademia_vied:Kosice:docent:keramicke_materialy:muz',field:'keramick\xE9\
-  \ materi\xE1ly',area:'materi\xE1ly'},{x:1974,y:34,name:'Richard Imrich',id:'Imrich:Slovensko:Slovenska_akademia_vied:Bratislava:docent:biomedicina:muz',field:'biomedic\xED\
-  na',area:'medic\xEDna'},{x:1978,y:34,name:'Michal Jablonsk\xFD',id:'Jablonsky:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:technologia_bunicin_a_lignocelulozy:muz',field:'technol\xF3\
+  \ materi\xE1ly',area:'materi\xE1ly'},{x:1978,y:34,name:'Michal Jablonsk\xFD',id:'Jablonsky:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:technologia_bunicin_a_lignocelulozy:muz',field:'technol\xF3\
   gia buni\u010D\xEDn a lignocelul\xF3zy',area:'ch\xE9mia'},{x:1964,y:34,name:'Ivan\
   \ Kuric',id:'Kuric:Slovensko:Zilinska_univerzita:Zilina:profesor:automatizacia_vyrobnych_systemov:muz',field:'automatiz\xE1\
   cia v\xFDrobn\xFDch syst\xE9mov',area:'in\u017Einierstvo'},{x:1937,y:34,name:'Ivan\
@@ -1339,7 +1339,9 @@ year_hindex_xy: "[{x:1952,y:279,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   ',id:'Mitas:Holandsko:Breda_University_of_Applied_Sciences:Breda:vedec:psychologia_turizmu:muz',field:'psychol\xF3\
   gia turizmu',area:'spolo\u010Densk\xE9 vedy'},{x:1958,y:33,name:'Pavol Quittner',id:'Quittner:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:diferencialne_rovnice:muz',field:'diferenci\xE1\
   lne rovnice',area:'matematika'},{x:1977,y:33,name:'Peter Surov\xFD',id:'Surovy:Cesko:Ceska_zemedelska_univerzita_v_Praze:Praha:docent:lesnictvo:muz',field:'lesn\xED\
-  ctvo',area:'biol\xF3gia'},{x:1975,y:33,name:'Martina Zele\u0148\xE1kov\xE1',id:'Zelenakova:Slovensko:Technicka_univerzita_v_Kosiciach:Kosice:profesorka:vodne_hospodarstvo:zena',field:'vodn\xE9\
+  ctvo',area:'biol\xF3gia'},{x:1979,y:33,name:'Martin Tomko',id:'Tomko:Australia:The_University_of_Melbourne:Melbourne:docent:geograficke_informacne_vedy:muz',field:'geografick\xE9\
+  \ informa\u010Dn\xE9 vedy',area:'informatika'},{x:1975,y:33,name:'Martina Zele\u0148\
+  \xE1kov\xE1',id:'Zelenakova:Slovensko:Technicka_univerzita_v_Kosiciach:Kosice:profesorka:vodne_hospodarstvo:zena',field:'vodn\xE9\
   \ hospod\xE1rstvo',area:'in\u017Einierstvo'},{x:1961,y:32,name:'Vladim\xEDr Bal\xE1\
   \u017E',id:'Balaz:Slovensko:Slovenska_akademia_vied:Bratislava:docent:ekonomia:muz',field:'ekon\xF3\
   mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1986,y:32,name:'Tom\xE1\u0161 Bert\xF3\
@@ -1355,9 +1357,7 @@ year_hindex_xy: "[{x:1952,y:279,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   gia',area:'geovedy'},{x:1975,y:32,name:'Peter \u0160iffalovi\u010D',id:'Siffalovic:Slovensko:Slovenska_akademia_vied:Bratislava:veduci_vedecky_pracovnik:rontgenovy_rozptyl:muz',field:'r\xF6\
   ntgenov\xFD rozptyl',area:'fyzika'},{x:1954,y:32,name:'Jozef \u0160ir\xE1\u0148\
   ',id:'Siran:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:algebraicka_teoria_grafov:muz',field:'algebraick\xE1\
-  \ te\xF3ria grafov',area:'matematika'},{x:1979,y:32,name:'Martin Tomko',id:'Tomko:Australia:The_University_of_Melbourne:Melbourne:docent:geograficke_informacne_vedy:muz',field:'geografick\xE9\
-  \ informa\u010Dn\xE9 vedy',area:'informatika'},{x:1944,y:31,name:'Pavol Balgav\xFD\
-  ',id:'Balgavy:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:biofyzika:muz',field:'biofyzika',area:'fyzika'},{x:1943,y:31,name:'Tom\xE1\
+  \ te\xF3ria grafov',area:'matematika'},{x:1944,y:31,name:'Pavol Balgav\xFD',id:'Balgavy:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:biofyzika:muz',field:'biofyzika',area:'fyzika'},{x:1943,y:31,name:'Tom\xE1\
   \u0161 Bleha',id:'Bleha:Slovensko:Slovenska_akademia_vied:Bratislava:profesor:fyzikalna_chemia:muz',field:'fyzik\xE1\
   lna ch\xE9mia',area:'ch\xE9mia'},{x:1961,y:31,name:'Igor Bod\xEDk',id:'Bodik:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:environmentalne_inzinierstvo:muz',field:'environment\xE1\
   lne in\u017Einierstvo',area:'in\u017Einierstvo'},{x:1957,y:31,name:'Albert Breier',id:'Breier:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:biochemia:muz',field:'bioch\xE9\
@@ -1413,8 +1413,8 @@ odbor: "['medic\xEDna','fyzika','ch\xE9mia','biol\xF3gia','in\u017Einierstvo','g
   ensk\xE9 vedy']"
 odborCount: '[110,77,72,66,28,25,21,19,18,17,12,11]'
 odborMin: '[30,30,30,30,30,30,30,30,30,30,31,30]'
-odborAvg: '[49.6,58.2,41.4,42.4,43.7,41.3,38.4,40.8,38.3,46.6,49.2,41.1]'
-odborMax: '[183,279,66,109,107,92,57,58,83,95,81,56]'
+odborAvg: '[49.6,58.2,41.4,42.4,43.7,41.3,38.5,40.8,38.3,46.7,49.2,41.1]'
+odborMax: '[183,279,66,109,107,92,57,59,83,95,81,56]'
 odborMedian: '[44.0,42.0,39.0,35.5,36.0,37.0,36.0,39.0,34.5,40.0,43.5,38.0]'
 odborUrl: '[''medicina'',''fyzika'',''chemia'',''biologia'',''inzinierstvo'',''geovedy'',''ekonomia_a_manazment'',''materialy'',''matematika'',''informatika'',''umela_inteligencia'',''spolocenske_vedy'']'
 odbor_key:
@@ -1775,7 +1775,7 @@ city_markers: "[{name:'Bratislava',country:'Slovensko',count:164,lat:48.1516988,
   lia',count:1,lat:-34.4243941,lon:150.89385,url:'Wollongong'},{name:'\u017Deneva',country:'\u0160\
   vaj\u010Diarsko',count:1,lat:46.2017559,lon:6.1466014,url:'Zeneva'}]"
 sk_institutions: "[{name:'Slovensk\xE1 akad\xE9mia vied',city:'Bratislava',count:70,lat:48.19977272649522,lon:17.26579625087611,url:'Slovenska_akademia_vied',names:[{name:'Silvia\
-  \ Pastorekov\xE1',h:76},{name:'Jarom\xEDr Pastorek',h:73},{name:'Peter Biely',h:66},{name:'Vladim\xED\
+  \ Pastorekov\xE1',h:76},{name:'Jarom\xEDr Pastorek',h:74},{name:'Peter Biely',h:66},{name:'Vladim\xED\
   r Bu\u017Eek',h:66},{name:'J\xE1n Sl\xE1dek',h:61},{name:'Richard Kvet\u0148ansk\xFD\
   ',h:61},{name:'Vladim\xEDr Sl\xE1dek',h:59},{name:'Daniela Je\u017Eov\xE1',h:56},{name:'M\xE1\
   ria Omastov\xE1',h:56},{name:'Jana Madejov\xE1',h:55},{name:'J\xE1n Tk\xE1\u010D\
@@ -1792,13 +1792,13 @@ sk_institutions: "[{name:'Slovensk\xE1 akad\xE9mia vied',city:'Bratislava',count
   \ Ga\u0161per\xEDkov\xE1',h:36},{name:'Da\u0161a \u010C\xED\u017Ekov\xE1',h:36},{name:'Imrich\
   \ Bar\xE1k',h:36},{name:'Jaroslav Mosn\xE1\u010Dek',h:36},{name:'Martin Venhart',h:36},{name:'Anatolij\
   \ Dvure\u010Denskij',h:35},{name:'Marcel Z\xE1mock\xFD',h:35},{name:'Miroslav Kocifaj',h:35},{name:'Monika\
-  \ Jani\u0161ov\xE1',h:35},{name:'Igor Nov\xE1k',h:34},{name:'Jaroslav Lexa',h:34},{name:'Richard\
-  \ Imrich',h:34},{name:'Eva \u0160pitalsk\xE1',h:33},{name:'Jana Jakub\xEDkov\xE1\
-  ',h:33},{name:'Mari\xE1n Kraj\u010D\xED',h:33},{name:'Peter Tatarko',h:33},{name:'Peter\
-  \ Vr\u0161ansk\xFD',h:33},{name:'Richard Hrivn\xE1k',h:33},{name:'Jozef \u0160ib\xED\
-  k',h:32},{name:'Mark\xE9ta Derd\xE1kov\xE1',h:32},{name:'Peter \u0160iffalovi\u010D\
-  ',h:32},{name:'Stanislav Komorovsk\xFD',h:32},{name:'Tom\xE1\u0161 Bert\xF3k',h:32},{name:'Vladim\xED\
-  r Bal\xE1\u017E',h:32},{name:'Eva Majkov\xE1',h:31},{name:'Jozef Hanes',h:31},{name:'\u013D\
+  \ Jani\u0161ov\xE1',h:35},{name:'Richard Imrich',h:35},{name:'Igor Nov\xE1k',h:34},{name:'Jaroslav\
+  \ Lexa',h:34},{name:'Eva \u0160pitalsk\xE1',h:33},{name:'Jana Jakub\xEDkov\xE1',h:33},{name:'Mari\xE1\
+  n Kraj\u010D\xED',h:33},{name:'Peter Tatarko',h:33},{name:'Peter Vr\u0161ansk\xFD\
+  ',h:33},{name:'Richard Hrivn\xE1k',h:33},{name:'Jozef \u0160ib\xEDk',h:32},{name:'Mark\xE9\
+  ta Derd\xE1kov\xE1',h:32},{name:'Peter \u0160iffalovi\u010D',h:32},{name:'Stanislav\
+  \ Komorovsk\xFD',h:32},{name:'Tom\xE1\u0161 Bert\xF3k',h:32},{name:'Vladim\xEDr\
+  \ Bal\xE1\u017E',h:32},{name:'Eva Majkov\xE1',h:31},{name:'Jozef Hanes',h:31},{name:'\u013D\
   ubom\xEDr Lichner',h:31},{name:'M\xE1rio Ziman',h:31},{name:'Tom\xE1\u0161 Bleha',h:31},{name:'\u013D\
   ubo\u0161 \u010Cip\xE1k',h:30},{name:'Milan \u0164apajna',h:30},{name:'Miroslava\
   \ Mat\xFA\u0161kov\xE1',h:30},{name:'Peter Cifra',h:30}]},{name:'Univerzita Komensk\xE9\
@@ -1848,12 +1848,11 @@ sk_institutions: "[{name:'Slovensk\xE1 akad\xE9mia vied',city:'Bratislava',count
   korv\xE1nek',h:35},{name:'Eva \u010Cell\xE1rov\xE1',h:32},{name:'Marcel Uhrin',h:31},{name:'Pavol\
   \ \u0160tekauer',h:31},{name:'Peter Jar\u010Du\u0161ka',h:31}]},{name:'Technick\xE1\
   \ univerzita vo Zvolene',city:'Zvolen',count:10,lat:48.629000000000005,lon:19.125,url:'Technicka_univerzita_vo_Zvolene',names:[{name:'Du\u0161\
-  an G\xF6m\xF6ry',h:42},{name:'Franti\u0161ek Ka\u010D\xEDk',h:38},{name:'Ladislav\
-  \ Paule',h:38},{name:'\u013Dubo\u0161 Kri\u0161\u0165\xE1k',h:38},{name:'Michal\
-  \ Bo\u0161e\u013Ea',h:34},{name:'Franti\u0161ek M\xE1li\u0161',h:33},{name:'Milo\u0161\
-  \ Hitka',h:33},{name:'Marek Svitok',h:32},{name:'Jaroslav \u0160kvarenina',h:30},{name:'Roman\
-  \ R\xE9h',h:30}]},{name:'Technick\xE1 univerzita v Ko\u0161iciach',city:'Ko\u0161\
-  ice',count:9,lat:48.775999999999996,lon:21.25,url:'Technicka_univerzita_v_Kosiciach',names:[{name:'Be\xE1\
+  an G\xF6m\xF6ry',h:42},{name:'Ladislav Paule',h:39},{name:'Franti\u0161ek Ka\u010D\
+  \xEDk',h:38},{name:'\u013Dubo\u0161 Kri\u0161\u0165\xE1k',h:38},{name:'Michal Bo\u0161\
+  e\u013Ea',h:34},{name:'Franti\u0161ek M\xE1li\u0161',h:33},{name:'Milo\u0161 Hitka',h:33},{name:'Marek\
+  \ Svitok',h:32},{name:'Jaroslav \u0160kvarenina',h:30},{name:'Roman R\xE9h',h:30}]},{name:'Technick\xE1\
+  \ univerzita v Ko\u0161iciach',city:'Ko\u0161ice',count:9,lat:48.775999999999996,lon:21.25,url:'Technicka_univerzita_v_Kosiciach',names:[{name:'Be\xE1\
   ta Gavurov\xE1',h:57},{name:'Ivo Petr\xE1\u0161',h:48},{name:'Sergej Hloch',h:44},{name:'Igor\
   \ Podlubn\xFD',h:42},{name:'Gabriel Fedorko',h:38},{name:'Martin Ba\u010Da',h:35},{name:'Jozef\
   \ D\u017Eurina',h:34},{name:'Martina Zele\u0148\xE1kov\xE1',h:33},{name:'Peter Papcun',h:30}]},{name:'\u017D\
@@ -1907,7 +1906,7 @@ record_area: "[{name:'Stanislav Tok\xE1r',h:279,id:'Tokar:Slovensko:Univerzita_K
   \ Mesiar',h:83,id:'Mesiar:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:aplikovana_matematika:muz',area:'matematika'},{name:'Peter\
   \ Richt\xE1rik',h:81,id:'Richtarik:Saudska_Arabia:KAUST:Thuwal:profesor:optimalizacia:muz',area:'umel\xE1\
   \ inteligencia'},{name:'Peter Biely',h:66,id:'Biely:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:biochemia:muz',area:'ch\xE9\
-  mia'},{name:'Jozef Ke\u010Dk\xE9\u0161',h:58,id:'Keckes:Rakusko:Montanuniversitat_Leoben:Leoben:profesor:materialova_veda:muz',area:'materi\xE1\
+  mia'},{name:'Jozef Ke\u010Dk\xE9\u0161',h:59,id:'Keckes:Rakusko:Montanuniversitat_Leoben:Leoben:profesor:materialova_veda:muz',area:'materi\xE1\
   ly'},{name:'Be\xE1ta Gavurov\xE1',h:57,id:'Gavurova:Slovensko:Technicka_univerzita_v_Kosiciach:Kosice:profesorka:manazment:zena',area:'ekon\xF3\
   mia a mana\u017Ement'},{name:'Andrea Madarasov\xE1 Geckov\xE1',h:56,id:'Geckova:Slovensko:Univerzita_Pavla_Jozefa_Safarika:Kosice:profesorka:socialna_psychologia:zena',area:'spolo\u010D\
   ensk\xE9 vedy'}]"
@@ -2106,7 +2105,7 @@ conn_areas:
   - &id002
     name: "Jarom\xEDr Pastorek"
     last: Pastorek
-    hindex: 73
+    hindex: 74
     field: "onkol\xF3gia"
     area: "medic\xEDna"
     affiliation: "Slovensk\xE1 akad\xE9mia vied"
@@ -3198,6 +3197,21 @@ conn_areas:
     affiliationurl: Georgia_Institute_of_Technology
     cityurl: Atlanta
     countryurl: USA
+  - &id049
+    name: Richard Imrich
+    last: Imrich
+    hindex: 35
+    field: "biomedic\xEDna"
+    area: "medic\xEDna"
+    affiliation: "Slovensk\xE1 akad\xE9mia vied"
+    city: Bratislava
+    country: Slovensko
+    img: Richard_Imrich_size_280px.jpg
+    card_id: Imrich:Slovensko:Slovenska_akademia_vied:Bratislava:docent:biomedicina:muz
+    areaurl: medicina
+    affiliationurl: Slovenska_akademia_vied
+    cityurl: Bratislava
+    countryurl: Slovensko
   - &id182
     name: "Matej \u0160korv\xE1nek"
     last: Skorvanek
@@ -3228,21 +3242,6 @@ conn_areas:
     affiliationurl: Akershus_University_Hospital
     cityurl: Oslo
     countryurl: Norsko
-  - &id053
-    name: Richard Imrich
-    last: Imrich
-    hindex: 34
-    field: "biomedic\xEDna"
-    area: "medic\xEDna"
-    affiliation: "Slovensk\xE1 akad\xE9mia vied"
-    city: Bratislava
-    country: Slovensko
-    img: Richard_Imrich_size_280px.jpg
-    card_id: Imrich:Slovensko:Slovenska_akademia_vied:Bratislava:docent:biomedicina:muz
-    areaurl: medicina
-    affiliationurl: Slovenska_akademia_vied
-    cityurl: Bratislava
-    countryurl: Slovensko
   - &id469
     name: Ivan Jambor
     last: Jambor
@@ -4327,7 +4326,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id406
+  - &id407
     name: "Pavel Oblo\u017Einsk\xFD"
     last: Oblozinsky
     hindex: 37
@@ -4417,7 +4416,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id050
+  - &id051
     name: Miroslav Kocifaj
     last: Kocifaj
     hindex: 35
@@ -5486,7 +5485,7 @@ conn_areas:
     affiliationurl: Univerzita_svateho_Cyrila_a_Metoda_v_Trnave
     cityurl: Trnava
     countryurl: Slovensko
-  - &id051
+  - &id052
     name: "Marcel Z\xE1mock\xFD"
     last: Zamocky
     hindex: 35
@@ -6211,6 +6210,21 @@ conn_areas:
     cityurl: Bratislava
     countryurl: Slovensko
   - &id199
+    name: Ladislav Paule
+    last: Paule
+    hindex: 39
+    field: "genetika drev\xEDn"
+    area: "biol\xF3gia"
+    affiliation: "Technick\xE1 univerzita vo Zvolene"
+    city: Zvolen
+    country: Slovensko
+    img: Ladislav_Paule_size_280px.jpg
+    card_id: Paule:Slovensko:Technicka_univerzita_vo_Zvolene:Zvolen:profesor:genetika_drevin:muz
+    areaurl: biologia
+    affiliationurl: Technicka_univerzita_vo_Zvolene
+    cityurl: Zvolen
+    countryurl: Slovensko
+  - &id200
     name: "Franti\u0161ek Ka\u010D\xEDk"
     last: Kacik
     hindex: 38
@@ -6240,21 +6254,6 @@ conn_areas:
     affiliationurl: Univerzita_Palackeho_v_Olomouci
     cityurl: Olomouc
     countryurl: Cesko
-  - &id201
-    name: Ladislav Paule
-    last: Paule
-    hindex: 38
-    field: "genetika drev\xEDn"
-    area: "biol\xF3gia"
-    affiliation: "Technick\xE1 univerzita vo Zvolene"
-    city: Zvolen
-    country: Slovensko
-    img: Ladislav_Paule_size_280px.jpg
-    card_id: Paule:Slovensko:Technicka_univerzita_vo_Zvolene:Zvolen:profesor:genetika_drevin:muz
-    areaurl: biologia
-    affiliationurl: Technicka_univerzita_vo_Zvolene
-    cityurl: Zvolen
-    countryurl: Slovensko
   - &id158
     name: "Milan \u010Cert\xEDk"
     last: Certik
@@ -6330,7 +6329,7 @@ conn_areas:
     affiliationurl: US_Food_and_Drug_Administration
     cityurl: Bethesda
     countryurl: USA
-  - &id049
+  - &id050
     name: "Monika Jani\u0161ov\xE1"
     last: Janisova
     hindex: 35
@@ -7737,6 +7736,21 @@ conn_areas:
     affiliationurl: Zeppelin_University
     cityurl: Friedrichshafen
     countryurl: Nemecko
+  - &id406
+    name: "\u013Dubo\u0161 P\xE1stor"
+    last: Pastor
+    hindex: 38
+    field: "ekon\xF3mia"
+    area: "ekon\xF3mia a mana\u017Ement"
+    affiliation: University of Chicago
+    city: Chicago
+    country: USA
+    img: Lubos_Pastor_size_280px.png
+    card_id: Pastor:USA:University_of_Chicago:Chicago:profesor:ekonomia:muz
+    areaurl: ekonomia_a_manazment
+    affiliationurl: University_of_Chicago
+    cityurl: Chicago
+    countryurl: USA
   - &id323
     name: "Peter Moln\xE1r"
     last: Molnar
@@ -7752,21 +7766,6 @@ conn_areas:
     affiliationurl: University_of_Stavanger
     cityurl: Stavanger
     countryurl: Norsko
-  - &id407
-    name: "\u013Dubo\u0161 P\xE1stor"
-    last: Pastor
-    hindex: 37
-    field: "ekon\xF3mia"
-    area: "ekon\xF3mia a mana\u017Ement"
-    affiliation: University of Chicago
-    city: Chicago
-    country: USA
-    img: Lubos_Pastor_size_280px.png
-    card_id: Pastor:USA:University_of_Chicago:Chicago:profesor:ekonomia:muz
-    areaurl: ekonomia_a_manazment
-    affiliationurl: University_of_Chicago
-    cityurl: Chicago
-    countryurl: USA
   - &id350
     name: Martin Kahanec
     last: Kahanec
@@ -7939,7 +7938,7 @@ conn_areas:
   - &id419
     name: "Jozef Ke\u010Dk\xE9\u0161"
     last: Keckes
-    hindex: 58
+    hindex: 59
     field: "materi\xE1lov\xE1 veda"
     area: "materi\xE1ly"
     affiliation: "Montanuniversit\xE4t Leoben"
@@ -8086,7 +8085,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id200
+  - &id201
     name: "\u013Dubo\u0161 Kri\u0161\u0165\xE1k"
     last: Kristak
     hindex: 38
@@ -8116,7 +8115,7 @@ conn_areas:
     affiliationurl: Chalmers_University_of_Technology
     cityurl: Goteborg
     countryurl: Svedsko
-  - &id052
+  - &id053
     name: "Pavol Hvizdo\u0161"
     last: Hvizdos
     hindex: 34
@@ -8727,7 +8726,7 @@ conn_areas:
   - &id280
     name: Martin Tomko
     last: Tomko
-    hindex: 32
+    hindex: 33
     field: "geografick\xE9 informa\u010Dn\xE9 vedy"
     area: informatika
     affiliation: The University of Melbourne
@@ -8791,7 +8790,7 @@ conn_areas:
   - &id453
     name: Michal Valko
     last: Valko
-    hindex: 56
+    hindex: 55
     field: "strojov\xE9 u\u010Denie"
     area: "umel\xE1 inteligencia"
     affiliation: Isara Labs
@@ -9727,14 +9726,14 @@ conn_cities:
   - *id130
   - *id049
   - *id050
+  - *id051
   - *id159
   - *id160
   - *id131
   - *id161
   - *id132
   - *id133
-  - *id051
-  - *id053
+  - *id052
   - *id162
   - *id054
   - *id163
@@ -9818,7 +9817,7 @@ conn_cities:
   - *id193
   - *id182
   - *id194
-  - *id052
+  - *id053
   - *id056
   - *id196
   - *id183
@@ -10304,6 +10303,7 @@ conn_countries:
   - *id035
   - *id115
   - *id116
+  - *id199
   - *id282
   - *id036
   - *id117
@@ -10315,11 +10315,10 @@ conn_countries:
   - *id192
   - *id283
   - *id257
-  - *id199
-  - *id119
   - *id200
-  - *id120
+  - *id119
   - *id201
+  - *id120
   - *id121
   - *id038
   - *id158
@@ -10348,6 +10347,7 @@ conn_countries:
   - *id130
   - *id049
   - *id050
+  - *id051
   - *id159
   - *id229
   - *id160
@@ -10358,12 +10358,11 @@ conn_countries:
   - *id289
   - *id238
   - *id133
-  - *id051
+  - *id052
   - *id202
   - *id230
   - *id194
   - *id231
-  - *id052
   - *id053
   - *id162
   - *id232
@@ -10496,9 +10495,9 @@ conn_countries:
   - *id321
   - *id404
   - *id405
+  - *id406
   - *id373
   - *id317
-  - *id406
   - *id407
   - *id408
   - *id409
@@ -10600,8 +10599,8 @@ conn_countries:
   - *id279
   - *id422
   - *id369
-  - *id262
   - *id280
+  - *id262
 - label: Nemecko
   url: Nemecko
   count: 13
@@ -10791,8 +10790,8 @@ conn_countries:
   count: 1
   members:
   - *id476
-h_updated: 15. 11. 2026
-h_updated_iso: '2026-11-15'
+h_updated: 6. 12. 2026
+h_updated_iso: '2026-12-06'
 area_menu:
 - name: "biol\xF3gia"
   url: biologia
