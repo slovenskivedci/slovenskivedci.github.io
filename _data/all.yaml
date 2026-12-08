@@ -122,9 +122,9 @@
   affiliation: Technical University Dortmund
   city: Dortmund
   country: Nemecko
-  hindex: 202
+  hindex: 203
   scholar: https://scholar.google.com/citations?hl=sk&user=ySoDoW4AAAAJ
-  last_update: '2026-10-11'
+  last_update: '2026-12-08'
   links:
   - - inspirehep
     - https://inspirehep.net/authors/1346585
@@ -2201,6 +2201,32 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
+- name: "Veronika Bachanov\xE1"
+  last: Bachanova
+  year: ''
+  sex: "\u017Eena"
+  position: profesorka
+  field: "hematol\xF3gia a onkol\xF3gia"
+  pribeh: "Medic\xEDnu vy\u0161tudovala na UK v Bratislave. V Minneapolise prestavuje\
+    \ imunitn\xE9 bunky CAR-T a NK na lovcov lymf\xF3mov a leuk\xE9mi\xED."
+  affiliation: University of Minnesota
+  city: Minneapolis
+  country: USA
+  hindex: 60
+  scholar: https://scholar.google.com/citations?user=1hzFH18AAAAJ
+  last_update: '2026-12-08'
+  links:
+  - - web
+    - https://cancer.umn.edu/staff/veronika-bachanova
+  img: Veronika_Bachanova_size_280px.jpg
+  countryurl: USA
+  fieldurl: hematologia_a_onkologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesorka
+  affiliationurl: University_of_Minnesota
+  cityurl: Minneapolis
+  sexurl: zena
 - name: "Jozef Adam\u010D\xEDk"
   last: Adamcik
   year: null
@@ -2234,32 +2260,6 @@
   affiliationurl: Adolphe_Merkle_Institute
   cityurl: Fribourg
   sexurl: muz
-- name: "Veronika Bachanov\xE1"
-  last: Bachanova
-  year: ''
-  sex: "\u017Eena"
-  position: profesorka
-  field: "hematol\xF3gia a onkol\xF3gia"
-  pribeh: "Medic\xEDnu vy\u0161tudovala na UK v Bratislave. V Minneapolise prestavuje\
-    \ imunitn\xE9 bunky CAR-T a NK na lovcov lymf\xF3mov a leuk\xE9mi\xED."
-  affiliation: University of Minnesota
-  city: Minneapolis
-  country: USA
-  hindex: 59
-  scholar: https://scholar.google.com/citations?user=1hzFH18AAAAJ
-  last_update: '2026-10-19'
-  links:
-  - - web
-    - https://cancer.umn.edu/staff/veronika-bachanova
-  img: Veronika_Bachanova_size_280px.jpg
-  countryurl: USA
-  fieldurl: hematologia_a_onkologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesorka
-  affiliationurl: University_of_Minnesota
-  cityurl: Minneapolis
-  sexurl: zena
 - name: "Jozef Ke\u010Dk\xE9\u0161"
   last: Keckes
   year: ''
@@ -3356,6 +3356,43 @@
   affiliationurl: Univerzita_svateho_Cyrila_a_Metoda_v_Trnave
   cityurl: Trnava
   sexurl: muz
+- name: "Marcela Brissov\xE1"
+  last: Brissova
+  year: null
+  sex: "\u017Eena"
+  position: "vedky\u0148a"
+  field: "fyziol\xF3gia"
+  pribeh: "Vo Vanderbilte mapuje ostrov\u010Deky pankreasu: beta bunky u nej nie s\xFA\
+    \ \u0161tatistika, ale krajina s vlastnou mapou."
+  affiliation: Vanderbilt University
+  city: Nashville
+  country: USA
+  hindex: 54
+  scholar: https://scholar.google.com.tr/citations?user=3rQF3wIAAAAJ&hl=en
+  last_update: '2026-12-08'
+  links:
+  - - lab
+    - https://labnodes.vanderbilt.edu/community/profile/id/2228
+  - - "na\u0161i a svetov\xED"
+    - https://slovensko.rtvs.sk/rubriky/nasi-a-svetovi/210476/nasi-a-svetovi-marcela-brissova
+  - - orcid
+    - https://orcid.org/0000-0002-4999-3280
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Marcela-Brissova
+  - - Vanderbilt
+    - https://labnodes.vanderbilt.edu/member/profile/id/10427
+  - - VUMC
+    - https://medicine.vumc.org/person/marcela-brissova-phd
+  img: Marcela_Brissova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: fyziologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: vedkyna
+  affiliationurl: Vanderbilt_University
+  cityurl: Nashville
+  sexurl: zena
 - name: "J\xE1n Dusza"
   last: Dusza
   year: 1952
@@ -3396,6 +3433,37 @@
   positionurl: profesor
   affiliationurl: Slovenska_akademia_vied
   cityurl: Kosice
+  sexurl: muz
+- name: "Peter Kru\u017Eliak"
+  last: Kruzliak
+  year: ''
+  sex: "mu\u017E"
+  position: CEO
+  field: "kardiol\xF3gia"
+  pribeh: "Kardiovaskul\xE1rny v\xFDskum vedie ako prekladate\u013E medzi klinikou\
+    \ a molekulou \u2014 srdce u\u0148ho m\xE1 bibliografiu."
+  affiliation: Research and Development Services
+  city: Brno
+  country: "\u010Cesko"
+  hindex: 54
+  scholar: https://scholar.google.com/citations?user=ICo_N5sAAAAJ&hl=sk
+  last_update: '2026-12-08'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/peter-kruzliak-b61a8a47/?originalSubdomain=cz
+  - - omicsonline
+    - https://www.omicsonline.org/author-profile/peter-kruzliak-243383/
+  - - orcid
+    - https://orcid.org/0000-0002-7069-3784
+  img: Peter_Kruzliak_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Cesko
+  fieldurl: kardiologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: CEO
+  affiliationurl: Research_and_Development_Services
+  cityurl: Brno
   sexurl: muz
 - name: "J\xE1n Tk\xE1\u010D"
   last: Tkac
@@ -3540,43 +3608,6 @@
   affiliationurl: University_of_Zurich
   cityurl: Zurich
   sexurl: muz
-- name: "Marcela Brissov\xE1"
-  last: Brissova
-  year: null
-  sex: "\u017Eena"
-  position: "vedky\u0148a"
-  field: "fyziol\xF3gia"
-  pribeh: "Vo Vanderbilte mapuje ostrov\u010Deky pankreasu: beta bunky u nej nie s\xFA\
-    \ \u0161tatistika, ale krajina s vlastnou mapou."
-  affiliation: Vanderbilt University
-  city: Nashville
-  country: USA
-  hindex: 53
-  scholar: https://scholar.google.com.tr/citations?user=3rQF3wIAAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - lab
-    - https://labnodes.vanderbilt.edu/community/profile/id/2228
-  - - "na\u0161i a svetov\xED"
-    - https://slovensko.rtvs.sk/rubriky/nasi-a-svetovi/210476/nasi-a-svetovi-marcela-brissova
-  - - orcid
-    - https://orcid.org/0000-0002-4999-3280
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Marcela-Brissova
-  - - Vanderbilt
-    - https://labnodes.vanderbilt.edu/member/profile/id/10427
-  - - VUMC
-    - https://medicine.vumc.org/person/marcela-brissova-phd
-  img: Marcela_Brissova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: fyziologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: vedkyna
-  affiliationurl: Vanderbilt_University
-  cityurl: Nashville
-  sexurl: zena
 - name: "Du\u0161an Hesek"
   last: Hesek
   year: ''
@@ -3710,37 +3741,6 @@
   positionurl: profesor
   affiliationurl: Zilinska_univerzita
   cityurl: Zilina
-  sexurl: muz
-- name: "Peter Kru\u017Eliak"
-  last: Kruzliak
-  year: ''
-  sex: "mu\u017E"
-  position: CEO
-  field: "kardiol\xF3gia"
-  pribeh: "Kardiovaskul\xE1rny v\xFDskum vedie ako prekladate\u013E medzi klinikou\
-    \ a molekulou \u2014 srdce u\u0148ho m\xE1 bibliografiu."
-  affiliation: Research and Development Services
-  city: Brno
-  country: "\u010Cesko"
-  hindex: 53
-  scholar: https://scholar.google.com/citations?user=ICo_N5sAAAAJ&hl=sk
-  last_update: '2026-08-25'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/peter-kruzliak-b61a8a47/?originalSubdomain=cz
-  - - omicsonline
-    - https://www.omicsonline.org/author-profile/peter-kruzliak-243383/
-  - - orcid
-    - https://orcid.org/0000-0002-7069-3784
-  img: Peter_Kruzliak_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Cesko
-  fieldurl: kardiologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: CEO
-  affiliationurl: Research_and_Development_Services
-  cityurl: Brno
   sexurl: muz
 - name: Karol Marhold
   last: Marhold
@@ -3937,6 +3937,47 @@
   affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
   sexurl: muz
+- name: "Anna Zajacov\xE1"
+  last: Zajacova
+  year: null
+  sex: "\u017Eena"
+  position: docentka
+  field: "sociol\xF3gia"
+  pribeh: "Zdravie, vek a nerovnosti: sociol\xF3gia, ktor\xE1 \u0161tatistike nedovol\xED\
+    \ zabudn\xFA\u0165 na \u013Eud\xED."
+  affiliation: University of Western Ontario
+  city: London
+  country: Kanada
+  hindex: 53
+  scholar: https://scholar.google.com/citations?user=KuJXbr4AAAAJ
+  last_update: '2026-12-08'
+  links:
+  - - facebook
+    - https://www.facebook.com/anna.zajacova.50
+  - - LinkedIn
+    - https://www.linkedin.com/in/anna-zajacova-2065a332/?originalSubdomain=ca
+  - - orcid
+    - https://orcid.org/0000-0002-3880-6187
+  - - twitter
+    - https://twitter.com/AnnaZajacova
+  - - web
+    - https://annazajacova.com
+  - - Western University
+    - https://sociology.uwo.ca/people/profiles/Zajacova.html
+  - - "\u017Eivotopis"
+    - https://annazajacova.com/wp-content/uploads/2021/11/Zajacova-CV-Nov-2021.pdf
+  img: Anna_Zajacova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Kanada
+  fieldurl: sociologia
+  area: "spolo\u010Densk\xE9 vedy"
+  areaurl: spolocenske_vedy
+  area2: "medic\xEDna"
+  area2url: medicina
+  positionurl: docentka
+  affiliationurl: University_of_Western_Ontario
+  cityurl: London
+  sexurl: zena
 - name: "Vlasta Brezov\xE1"
   last: Brezova
   year: 1958
@@ -4152,47 +4193,6 @@
   affiliationurl: Medical_University_of_Vienna
   cityurl: Vieden
   sexurl: muz
-- name: "Anna Zajacov\xE1"
-  last: Zajacova
-  year: null
-  sex: "\u017Eena"
-  position: docentka
-  field: "sociol\xF3gia"
-  pribeh: "Zdravie, vek a nerovnosti: sociol\xF3gia, ktor\xE1 \u0161tatistike nedovol\xED\
-    \ zabudn\xFA\u0165 na \u013Eud\xED."
-  affiliation: University of Western Ontario
-  city: London
-  country: Kanada
-  hindex: 52
-  scholar: https://scholar.google.com/citations?user=KuJXbr4AAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - facebook
-    - https://www.facebook.com/anna.zajacova.50
-  - - LinkedIn
-    - https://www.linkedin.com/in/anna-zajacova-2065a332/?originalSubdomain=ca
-  - - orcid
-    - https://orcid.org/0000-0002-3880-6187
-  - - twitter
-    - https://twitter.com/AnnaZajacova
-  - - web
-    - https://annazajacova.com
-  - - Western University
-    - https://sociology.uwo.ca/people/profiles/Zajacova.html
-  - - "\u017Eivotopis"
-    - https://annazajacova.com/wp-content/uploads/2021/11/Zajacova-CV-Nov-2021.pdf
-  img: Anna_Zajacova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Kanada
-  fieldurl: sociologia
-  area: "spolo\u010Densk\xE9 vedy"
-  areaurl: spolocenske_vedy
-  area2: "medic\xEDna"
-  area2url: medicina
-  positionurl: docentka
-  affiliationurl: University_of_Western_Ontario
-  cityurl: London
-  sexurl: zena
 - name: Peter Komadel
   last: Komadel
   year: 1955-2021
@@ -5380,6 +5380,49 @@
   affiliationurl: New_York_University
   cityurl: New_York
   sexurl: muz
+- name: "Nat\xE1lia Kryvinsk\xE1"
+  last: Kryvinska
+  year: 1967
+  sex: "\u017Eena"
+  position: profesorka
+  field: "mana\u017Ement"
+  pribeh: "Slu\u017Eby, inov\xE1cie a mal\xE9 firmy: mana\u017Ement, ktor\xFD vie,\
+    \ \u017Ee z\xE1kazn\xEDk nie je st\u013Apec v Exceli."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 47
+  scholar: https://scholar.google.com/citations?user=HJtnSAkAAAAJ
+  last_update: '2026-12-08'
+  links:
+  - - dblp
+    - https://dblp.org/pid/79/1814.html
+  - - IEEE Xplore
+    - https://ieeexplore.ieee.org/author/37297240400
+  - - LinkedIn
+    - https://www.linkedin.com/in/natalia-kryvinska-dr-university-professor-4b9b2840/?originalSubdomain=sk
+  - - loop
+    - https://loop.frontiersin.org/people/1288512/overview
+  - - orcid
+    - https://orcid.org/0000-0003-3678-9229
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Natalia-Kryvinska-2
+  - - web
+    - https://uniba.sk/ludia/kryvinska1/publications/
+  - - "\u017Eivotopis"
+    - https://uniba.sk/fileadmin/ruk/veda/docprof/FM_UK/2015_Kryvinska/AppendixB--Kryvinska-CV-FM-2014.pdf
+  img: Natalia_Kryvinska_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: manazment
+  area: "ekon\xF3mia a mana\u017Ement"
+  areaurl: ekonomia_a_manazment
+  area2: informatika
+  area2url: informatika
+  positionurl: profesorka
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: zena
 - name: "Andrea Laukov\xE1"
   last: Laukova
   year: ''
@@ -5640,49 +5683,6 @@
   affiliationurl: National_Institutes_of_Health
   cityurl: Bethesda
   sexurl: muz
-- name: "Nat\xE1lia Kryvinsk\xE1"
-  last: Kryvinska
-  year: 1967
-  sex: "\u017Eena"
-  position: profesorka
-  field: "mana\u017Ement"
-  pribeh: "Slu\u017Eby, inov\xE1cie a mal\xE9 firmy: mana\u017Ement, ktor\xFD vie,\
-    \ \u017Ee z\xE1kazn\xEDk nie je st\u013Apec v Exceli."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 46
-  scholar: https://scholar.google.com/citations?user=HJtnSAkAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - dblp
-    - https://dblp.org/pid/79/1814.html
-  - - IEEE Xplore
-    - https://ieeexplore.ieee.org/author/37297240400
-  - - LinkedIn
-    - https://www.linkedin.com/in/natalia-kryvinska-dr-university-professor-4b9b2840/?originalSubdomain=sk
-  - - loop
-    - https://loop.frontiersin.org/people/1288512/overview
-  - - orcid
-    - https://orcid.org/0000-0003-3678-9229
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Natalia-Kryvinska-2
-  - - web
-    - https://uniba.sk/ludia/kryvinska1/publications/
-  - - "\u017Eivotopis"
-    - https://uniba.sk/fileadmin/ruk/veda/docprof/FM_UK/2015_Kryvinska/AppendixB--Kryvinska-CV-FM-2014.pdf
-  img: Natalia_Kryvinska_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: manazment
-  area: "ekon\xF3mia a mana\u017Ement"
-  areaurl: ekonomia_a_manazment
-  area2: informatika
-  area2url: informatika
-  positionurl: profesorka
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
-  sexurl: zena
 - name: Ondrej Lexa
   last: Lexa
   year: 1972
@@ -5758,6 +5758,42 @@
   positionurl: profesor
   affiliationurl: Univerzita_svateho_Cyrila_a_Metoda_v_Trnave
   cityurl: Trnava
+  sexurl: muz
+- name: "J\xE1n Moj\u017Ei\u0161"
+  last: Mojzis
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "farmakol\xF3gia"
+  pribeh: "V Ko\u0161iciach sk\xFA\u0161a, ktor\xE9 molekuly n\xE1dorom kazia chu\u0165\
+    \ do \u017Eivota \u2014 farmakol\xF3gia s tich\xFDm odhodlan\xEDm."
+  affiliation: "Univerzita Pavla Jozefa \u0160af\xE1rika"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 46
+  scholar: https://scholar.google.sk/citations?user=TjtaxQ8AAAAJ
+  last_update: '2026-12-08'
+  links:
+  - - "Ko\u0161ick\xE9 spr\xE1vy"
+    - https://www.kosickespravy.eu/unikatny-vyskum
+  - - "Nov\xFD \u010Cas"
+    - https://www.cas.sk/fotogaleria/322223/slovensky-profesor-pracuje-na-prestiznom-svetovom-vyskume-neuverite-cim-poraza-rakovinu/2/
+  - - web
+    - https://www.upjs.sk/LF/zamestnanec/jan.mojzis/
+  - - "\u017Eivotopis"
+    - https://ais2.upjs.sk/repo2/repository/default/ais/zamestnanec/LF_UPJS/SK/jan.mojzis.upjs.sk.html
+  img: Jan_Mojzis_size_280px.jpg
+  photos_alt:
+  - alt/Jan_Mojzis_alt1.jpg
+  - alt/Jan_Mojzis_alt2.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: farmakologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: Univerzita_Pavla_Jozefa_Safarika
+  cityurl: Kosice
   sexurl: muz
 - name: "J\xE1n \u0160ef\u010D\xEDk"
   last: Sefcik
@@ -6131,42 +6167,6 @@
   positionurl: vedec
   affiliationurl: Joint_Institute_for_Nuclear_Research
   cityurl: Dubna
-  sexurl: muz
-- name: "J\xE1n Moj\u017Ei\u0161"
-  last: Mojzis
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "farmakol\xF3gia"
-  pribeh: "V Ko\u0161iciach sk\xFA\u0161a, ktor\xE9 molekuly n\xE1dorom kazia chu\u0165\
-    \ do \u017Eivota \u2014 farmakol\xF3gia s tich\xFDm odhodlan\xEDm."
-  affiliation: "Univerzita Pavla Jozefa \u0160af\xE1rika"
-  city: "Ko\u0161ice"
-  country: Slovensko
-  hindex: 45
-  scholar: https://scholar.google.sk/citations?user=TjtaxQ8AAAAJ
-  last_update: '2026-09-13'
-  links:
-  - - "Ko\u0161ick\xE9 spr\xE1vy"
-    - https://www.kosickespravy.eu/unikatny-vyskum
-  - - "Nov\xFD \u010Cas"
-    - https://www.cas.sk/fotogaleria/322223/slovensky-profesor-pracuje-na-prestiznom-svetovom-vyskume-neuverite-cim-poraza-rakovinu/2/
-  - - web
-    - https://www.upjs.sk/LF/zamestnanec/jan.mojzis/
-  - - "\u017Eivotopis"
-    - https://ais2.upjs.sk/repo2/repository/default/ais/zamestnanec/LF_UPJS/SK/jan.mojzis.upjs.sk.html
-  img: Jan_Mojzis_size_280px.jpg
-  photos_alt:
-  - alt/Jan_Mojzis_alt1.jpg
-  - alt/Jan_Mojzis_alt2.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: farmakologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesor
-  affiliationurl: Univerzita_Pavla_Jozefa_Safarika
-  cityurl: Kosice
   sexurl: muz
 - name: "Martin Pelik\xE1n"
   last: Pelikan
@@ -6745,6 +6745,36 @@
   affiliationurl: Florida_State_University
   cityurl: Tallahassee
   sexurl: muz
+- ResearchGate: https://www.researchgate.net/profile/Stanislav-Antalic
+  name: Stanislav Antalic
+  last: Antalic
+  year: ''
+  sex: "mu\u017E"
+  position: docent
+  field: "jadrov\xE1 fyzika"
+  pribeh: "Na UK lov\xED super\u0165a\u017Ek\xE9 jadr\xE1: r\xE1dioakt\xEDvne rozpady\
+    \ u\u0148ho maj\xFA rodokme\u0148 a stopky s nanosekundami."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 42
+  scholar: https://scholar.google.com/citations?user=h08MR_wAAAAJ&amp;hl=en
+  last_update: '2026-12-08'
+  links:
+  - - web
+    - http://antalic.dnp.fmph.uniba.sk/index.php
+  - - "\u017Eivotopis"
+    - http://antalic.dnp.fmph.uniba.sk/cv.php
+  img: Stanislav_Antalic_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: jadrova_fyzika
+  area: fyzika
+  areaurl: fyzika
+  positionurl: docent
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Du\u0161an G\xF6m\xF6ry"
   last: Gomory
   year: ''
@@ -7210,36 +7240,6 @@
   areaurl: medicina
   positionurl: vedec
   affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
-  sexurl: muz
-- ResearchGate: https://www.researchgate.net/profile/Stanislav-Antalic
-  name: Stanislav Antalic
-  last: Antalic
-  year: ''
-  sex: "mu\u017E"
-  position: docent
-  field: "jadrov\xE1 fyzika"
-  pribeh: "Na UK lov\xED super\u0165a\u017Ek\xE9 jadr\xE1: r\xE1dioakt\xEDvne rozpady\
-    \ u\u0148ho maj\xFA rodokme\u0148 a stopky s nanosekundami."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 41
-  scholar: https://scholar.google.com/citations?user=h08MR_wAAAAJ&amp;hl=en
-  last_update: '2026-08-25'
-  links:
-  - - web
-    - http://antalic.dnp.fmph.uniba.sk/index.php
-  - - "\u017Eivotopis"
-    - http://antalic.dnp.fmph.uniba.sk/cv.php
-  img: Stanislav_Antalic_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: jadrova_fyzika
-  area: fyzika
-  areaurl: fyzika
-  positionurl: docent
-  affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
 - name: "Juraj Bujd\xE1k"
@@ -8437,6 +8437,41 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
+- name: Gabriel Fedorko
+  last: Fedorko
+  year: null
+  sex: "mu\u017E"
+  position: profesor
+  field: "dopravn\xEDkov\xE1 technika a logistika"
+  pribeh: "R\xFArov\xE9 dopravn\xEDky a logistika v Ko\u0161iciach: sypk\xFD materi\xE1\
+    l u\u0148ho cestuje pod\u013Ea rovn\xEDc, nie pod\u013Ea n\xE1hody."
+  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 39
+  scholar: https://scholar.google.com/citations?user=n0aQzRcAAAAJ
+  last_update: '2026-12-08'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/gabriel-fedorko-753a9033/?originalSubdomain=sk
+  - - orcid
+    - https://orcid.org/0000-0002-5187-5283
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Gabriel-Fedorko/3
+  - - web
+    - http://www.gabrielfedorko.com/
+  - - "\u017Eivotopis"
+    - https://vslg.cz/sk/profil/prof-ing-gabriel-fedorko-phd/
+  img: Gabriel_Fedorko_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: dopravnikova_technika_a_logistika
+  area: "in\u017Einierstvo"
+  areaurl: inzinierstvo
+  positionurl: profesor
+  affiliationurl: Technicka_univerzita_v_Kosiciach
+  cityurl: Kosice
+  sexurl: muz
 - name: "O\u013Ega Kri\u017Eanov\xE1"
   last: Krizanova
   year: '1960'
@@ -8913,41 +8948,6 @@
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
-  sexurl: muz
-- name: Gabriel Fedorko
-  last: Fedorko
-  year: null
-  sex: "mu\u017E"
-  position: profesor
-  field: "dopravn\xEDkov\xE1 technika a logistika"
-  pribeh: "R\xFArov\xE9 dopravn\xEDky a logistika v Ko\u0161iciach: sypk\xFD materi\xE1\
-    l u\u0148ho cestuje pod\u013Ea rovn\xEDc, nie pod\u013Ea n\xE1hody."
-  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
-  city: "Ko\u0161ice"
-  country: Slovensko
-  hindex: 38
-  scholar: https://scholar.google.com/citations?user=n0aQzRcAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/gabriel-fedorko-753a9033/?originalSubdomain=sk
-  - - orcid
-    - https://orcid.org/0000-0002-5187-5283
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Gabriel-Fedorko/3
-  - - web
-    - http://www.gabrielfedorko.com/
-  - - "\u017Eivotopis"
-    - https://vslg.cz/sk/profil/prof-ing-gabriel-fedorko-phd/
-  img: Gabriel_Fedorko_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: dopravnikova_technika_a_logistika
-  area: "in\u017Einierstvo"
-  areaurl: inzinierstvo
-  positionurl: profesor
-  affiliationurl: Technicka_univerzita_v_Kosiciach
-  cityurl: Kosice
   sexurl: muz
 - name: Jarko Fidrmuc
   last: Fidrmuc
@@ -9544,6 +9544,51 @@
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Martin
+  sexurl: muz
+- name: Martin Kahanec
+  last: Kahanec
+  year: 1977
+  sex: "mu\u017E"
+  position: profesor
+  field: "ekon\xF3mia"
+  pribeh: "Trh pr\xE1ce, E\xDA a migr\xE1cia: ekon\xF3mia, ktor\xE1 \u013Eud\xED nepo\u010D\
+    \xEDta ako bal\xEDky, ale ako rozhodnutia."
+  affiliation: Central European University
+  city: "Viede\u0148"
+  country: "Rak\xFAsko"
+  hindex: 37
+  scholar: https://scholar.google.com/citations?user=2lo3e7sAAAAJ&hl=en
+  last_update: '2026-12-08'
+  links:
+  - - Academia Europaea
+    - https://www.ae-info.org/ae/Member/Kahanec_Martin
+  - - CELSI
+    - https://www.celsi.sk/sk/ludia/detail/64/martin-kahanec/
+  - - IZA World of Labor
+    - https://wol.iza.org/authors/martin-kahanec
+  - - LinkedIn
+    - https://www.linkedin.com/in/martin-kahanec-6aaba32/?originalSubdomain=sk
+  - - orcid
+    - https://orcid.org/0000-0003-4397-3083
+  - - RePEc
+    - https://ideas.repec.org/f/pka206.html
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Martin-Kahanec
+  - - twitter
+    - https://twitter.com/martinkahanec
+  - - "wikip\xE9dia"
+    - https://sk.wikipedia.org/wiki/Martin_Kahanec
+  - - "\u017Eivotopis"
+    - https://www.celsi.sk/media/people/cv/Kahanec_CV_20190917_ONLINE.pdf
+  img: Martin_Kahanec_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Rakusko
+  fieldurl: ekonomia
+  area: "ekon\xF3mia a mana\u017Ement"
+  areaurl: ekonomia_a_manazment
+  positionurl: profesor
+  affiliationurl: Central_European_University
+  cityurl: Vieden
   sexurl: muz
 - name: Karol Kajo
   last: Kajo
@@ -10288,51 +10333,6 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
-- name: Martin Kahanec
-  last: Kahanec
-  year: 1977
-  sex: "mu\u017E"
-  position: profesor
-  field: "ekon\xF3mia"
-  pribeh: "Trh pr\xE1ce, E\xDA a migr\xE1cia: ekon\xF3mia, ktor\xE1 \u013Eud\xED nepo\u010D\
-    \xEDta ako bal\xEDky, ale ako rozhodnutia."
-  affiliation: Central European University
-  city: "Viede\u0148"
-  country: "Rak\xFAsko"
-  hindex: 36
-  scholar: https://scholar.google.com/citations?user=2lo3e7sAAAAJ&hl=en
-  last_update: '2026-09-13'
-  links:
-  - - Academia Europaea
-    - https://www.ae-info.org/ae/Member/Kahanec_Martin
-  - - CELSI
-    - https://www.celsi.sk/sk/ludia/detail/64/martin-kahanec/
-  - - IZA World of Labor
-    - https://wol.iza.org/authors/martin-kahanec
-  - - LinkedIn
-    - https://www.linkedin.com/in/martin-kahanec-6aaba32/?originalSubdomain=sk
-  - - orcid
-    - https://orcid.org/0000-0003-4397-3083
-  - - RePEc
-    - https://ideas.repec.org/f/pka206.html
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Martin-Kahanec
-  - - twitter
-    - https://twitter.com/martinkahanec
-  - - "wikip\xE9dia"
-    - https://sk.wikipedia.org/wiki/Martin_Kahanec
-  - - "\u017Eivotopis"
-    - https://www.celsi.sk/media/people/cv/Kahanec_CV_20190917_ONLINE.pdf
-  img: Martin_Kahanec_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Rakusko
-  fieldurl: ekonomia
-  area: "ekon\xF3mia a mana\u017Ement"
-  areaurl: ekonomia_a_manazment
-  positionurl: profesor
-  affiliationurl: Central_European_University
-  cityurl: Vieden
-  sexurl: muz
 - name: "Juraj Ko\u0161ka"
   last: Koska
   year: 1971
@@ -10563,6 +10563,39 @@
   affiliationurl: Solargis
   cityurl: Bratislava
   sexurl: muz
+- name: "J\xE1n Titi\u0161"
+  last: Titis
+  year: 1979
+  sex: "mu\u017E"
+  position: docent
+  field: "anorganick\xE1 ch\xE9mia"
+  pribeh: "V Trnave lad\xED magnetizmus koordinovan\xFDch komplexov: spin u\u0148\
+    ho nie je n\xE1lada, ale dizajn."
+  affiliation: "Univerzita sv\xE4t\xE9ho Cyrila a Metoda v Trnave"
+  city: Trnava
+  country: Slovensko
+  hindex: 36
+  scholar: https://scholar.google.com/citations?user=9SBHxBAAAAAJ
+  last_update: '2026-12-08'
+  links:
+  - - academia.edu
+    - https://ucm-sk.academia.edu/J%C3%A1nTiti%C5%A1
+  - - LinkedIn
+    - https://www.linkedin.com/in/j%C3%A1n-titi%C5%A1-409160172/?originalSubdomain=sk
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jan-Titis
+  - - sme.sk
+    - https://mytrnava.sme.sk/c/22543407/chemia-je-jednoducho-uzasna.html
+  img: Jan_Titis_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: anorganicka_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: docent
+  affiliationurl: Univerzita_svateho_Cyrila_a_Metoda_v_Trnave
+  cityurl: Trnava
+  sexurl: muz
 - name: Martin Venhart
   last: Venhart
   year: 1981
@@ -10768,6 +10801,41 @@
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
+  sexurl: muz
+- name: Jaroslav Frnda
+  last: Frnda
+  year: 1989
+  sex: "mu\u017E"
+  position: docent
+  field: "d\xE1tov\xE1 veda"
+  pribeh: "D\xE1tov\xE1 veda na \u017Dilinskej univerzite: siete a sign\xE1ly, z ktor\xFD\
+    ch vie vy\u010D\xEDta\u0165 kvalitu e\u0161te pred s\u0165a\u017Enos\u0165ou."
+  affiliation: "\u017Dilinsk\xE1 univerzita"
+  city: "\u017Dilina"
+  country: Slovensko
+  hindex: 35
+  scholar: https://scholar.google.com/citations?hl=sk&user=UBUvR_sAAAAJ
+  last_update: '2026-12-08'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/jaroslav-frnda-44787981/
+  - - orcid
+    - https://orcid.org/0000-0001-6065-3087
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jaroslav-Frnda
+  - - web
+    - https://fpedas.uniza.sk/~frnda/
+  img: Jaroslav_Frnda_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: datova_veda
+  area: informatika
+  areaurl: informatika
+  area2: "umel\xE1 inteligencia"
+  area2url: umela_inteligencia
+  positionurl: docent
+  affiliationurl: Zilinska_univerzita
+  cityurl: Zilina
   sexurl: muz
 - name: Miroslav Grajcar
   last: Grajcar
@@ -11200,39 +11268,6 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
-- name: "J\xE1n Titi\u0161"
-  last: Titis
-  year: 1979
-  sex: "mu\u017E"
-  position: docent
-  field: "anorganick\xE1 ch\xE9mia"
-  pribeh: "V Trnave lad\xED magnetizmus koordinovan\xFDch komplexov: spin u\u0148\
-    ho nie je n\xE1lada, ale dizajn."
-  affiliation: "Univerzita sv\xE4t\xE9ho Cyrila a Metoda v Trnave"
-  city: Trnava
-  country: Slovensko
-  hindex: 35
-  scholar: https://scholar.google.com/citations?user=9SBHxBAAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - academia.edu
-    - https://ucm-sk.academia.edu/J%C3%A1nTiti%C5%A1
-  - - LinkedIn
-    - https://www.linkedin.com/in/j%C3%A1n-titi%C5%A1-409160172/?originalSubdomain=sk
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jan-Titis
-  - - sme.sk
-    - https://mytrnava.sme.sk/c/22543407/chemia-je-jednoducho-uzasna.html
-  img: Jan_Titis_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: anorganicka_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: docent
-  affiliationurl: Univerzita_svateho_Cyrila_a_Metoda_v_Trnave
-  cityurl: Trnava
-  sexurl: muz
 - name: "Jan Val\xED\u010Dek"
   last: Valicek
   year: '1976'
@@ -11455,41 +11490,6 @@
   affiliationurl: Technicka_univerzita_v_Kosiciach
   cityurl: Kosice
   sexurl: muz
-- name: Jaroslav Frnda
-  last: Frnda
-  year: 1989
-  sex: "mu\u017E"
-  position: docent
-  field: "d\xE1tov\xE1 veda"
-  pribeh: "D\xE1tov\xE1 veda na \u017Dilinskej univerzite: siete a sign\xE1ly, z ktor\xFD\
-    ch vie vy\u010D\xEDta\u0165 kvalitu e\u0161te pred s\u0165a\u017Enos\u0165ou."
-  affiliation: "\u017Dilinsk\xE1 univerzita"
-  city: "\u017Dilina"
-  country: Slovensko
-  hindex: 34
-  scholar: https://scholar.google.com/citations?hl=sk&user=UBUvR_sAAAAJ
-  last_update: '2026-11-28'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/jaroslav-frnda-44787981/
-  - - orcid
-    - https://orcid.org/0000-0001-6065-3087
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jaroslav-Frnda
-  - - web
-    - https://fpedas.uniza.sk/~frnda/
-  img: Jaroslav_Frnda_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: datova_veda
-  area: informatika
-  areaurl: informatika
-  area2: "umel\xE1 inteligencia"
-  area2url: umela_inteligencia
-  positionurl: docent
-  affiliationurl: Zilinska_univerzita
-  cityurl: Zilina
-  sexurl: muz
 - name: "Pavol Hvizdo\u0161"
   last: Hvizdos
   year: 1965
@@ -11585,6 +11585,45 @@
   affiliationurl: University_of_Turku
   cityurl: Turku
   sexurl: muz
+- name: "Jana Kordul\xE1kov\xE1"
+  last: Kordulakova
+  year: 1977
+  sex: "\u017Eena"
+  position: docentka
+  field: "bioch\xE9mia"
+  pribeh: "Mykobakteri\xE1lne lipidy na UK: stena tuberkul\xF3zy u nej prest\xE1va\
+    \ by\u0165 tajn\xFDm opevnen\xEDm."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 34
+  scholar: https://scholar.google.sk/citations?user=Mf9iWOEAAAAJ&hl=sk
+  last_update: '2026-12-08'
+  links:
+  - - "Denn\xEDk N"
+    - https://dennikn.sk/429735/slovenski-vedci-pomahaju-boji-proti-tuberkuloze/
+  - - loop
+    - https://loop.frontiersin.org/people/1015202/overview
+  - - orcid
+    - https://orcid.org/0000-0003-2834-0165
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jana-Kordulakova
+  - - web
+    - https://fns.uniba.sk/en/departments/chemistry/kbi/staff/?tx_unibausers_pi1%5Bperson%5D=kordulakova1
+  - - "\u017Eivotopis"
+    - https://fns.uniba.sk/fileadmin/prif/veda/Podklady/VUPCH/VUPCH_2021_Kordulakova.pdf
+  img: Jana_Kordulakova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: biochemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  area2: "medic\xEDna"
+  area2url: medicina
+  positionurl: docentka
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: zena
 - name: Ivan Kuric
   last: Kuric
   year: 1964
@@ -12677,45 +12716,6 @@
   affiliationurl: Goethe_University_Frankfurt
   cityurl: Frankfurt
   sexurl: muz
-- name: "Jana Kordul\xE1kov\xE1"
-  last: Kordulakova
-  year: 1977
-  sex: "\u017Eena"
-  position: docentka
-  field: "bioch\xE9mia"
-  pribeh: "Mykobakteri\xE1lne lipidy na UK: stena tuberkul\xF3zy u nej prest\xE1va\
-    \ by\u0165 tajn\xFDm opevnen\xEDm."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 33
-  scholar: https://scholar.google.sk/citations?user=Mf9iWOEAAAAJ&hl=sk
-  last_update: '2026-11-28'
-  links:
-  - - "Denn\xEDk N"
-    - https://dennikn.sk/429735/slovenski-vedci-pomahaju-boji-proti-tuberkuloze/
-  - - loop
-    - https://loop.frontiersin.org/people/1015202/overview
-  - - orcid
-    - https://orcid.org/0000-0003-2834-0165
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jana-Kordulakova
-  - - web
-    - https://fns.uniba.sk/en/departments/chemistry/kbi/staff/?tx_unibausers_pi1%5Bperson%5D=kordulakova1
-  - - "\u017Eivotopis"
-    - https://fns.uniba.sk/fileadmin/prif/veda/Podklady/VUPCH/VUPCH_2021_Kordulakova.pdf
-  img: Jana_Kordulakova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: biochemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  area2: "medic\xEDna"
-  area2url: medicina
-  positionurl: docentka
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
-  sexurl: zena
 - name: "Mari\xE1n Kraj\u010D\xED"
   last: Krajci
   year: ''
