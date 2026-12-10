@@ -1903,6 +1903,45 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: muz
+- name: Ivan Rektor
+  last: Rektor
+  year: 1948-2026
+  sex: "mu\u017E"
+  position: profesor
+  field: "neurol\xF3gia"
+  pribeh: "V Brne po\u010D\xFAval, ako mozog vn\xEDma hudbu a epilepsiu: neurol\xF3\
+    gia s partit\xFArou aj EEG."
+  affiliation: Masarykova univerzita
+  city: Brno
+  country: "\u010Cesko"
+  hindex: 64
+  scholar: https://scholar.google.com/citations?hl=en&user=DUYrlx0AAAAJ
+  last_update: '2026-12-10'
+  links:
+  - - brno.sk
+    - https://www.brno.cz/w/prof-mudr-ivan-rektor-csc-fana-fcma
+  - - orcid
+    - https://orcid.org/0000-0002-9635-7404
+  - - research.com
+    - https://research.com/u/ivan-rektor
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Ivan-Rektor
+  - - web
+    - https://www.muni.cz/en/people/1073-ivan-rektor
+  - - "wikip\xE9dia"
+    - https://cs.wikipedia.org/wiki/Ivan_Rektor
+  - - "\u017Eivotopis"
+    - https://web.archive.org/web/20220122201731/https://www.muni.cz/lide/1073-ivan-rektor/zivotopis
+  img: Ivan_Rektor_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Cesko
+  fieldurl: neurologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: Masarykova_univerzita
+  cityurl: Brno
+  sexurl: muz
 - name: "Vladim\xEDr \u010Cern\xFD"
   last: Cerny
   year: 1952
@@ -1957,45 +1996,6 @@
   positionurl: profesor
   affiliationurl: Semmelweisova_univerzita
   cityurl: Budapest
-  sexurl: muz
-- name: Ivan Rektor
-  last: Rektor
-  year: 1948-2026
-  sex: "mu\u017E"
-  position: profesor
-  field: "neurol\xF3gia"
-  pribeh: "V Brne po\u010D\xFAval, ako mozog vn\xEDma hudbu a epilepsiu: neurol\xF3\
-    gia s partit\xFArou aj EEG."
-  affiliation: Masarykova univerzita
-  city: Brno
-  country: "\u010Cesko"
-  hindex: 63
-  scholar: https://scholar.google.com/citations?hl=en&user=DUYrlx0AAAAJ
-  last_update: '2026-10-30'
-  links:
-  - - brno.sk
-    - https://www.brno.cz/w/prof-mudr-ivan-rektor-csc-fana-fcma
-  - - orcid
-    - https://orcid.org/0000-0002-9635-7404
-  - - research.com
-    - https://research.com/u/ivan-rektor
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Ivan-Rektor
-  - - web
-    - https://www.muni.cz/en/people/1073-ivan-rektor
-  - - "wikip\xE9dia"
-    - https://cs.wikipedia.org/wiki/Ivan_Rektor
-  - - "\u017Eivotopis"
-    - https://web.archive.org/web/20220122201731/https://www.muni.cz/lide/1073-ivan-rektor/zivotopis
-  img: Ivan_Rektor_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Cesko
-  fieldurl: neurologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesor
-  affiliationurl: Masarykova_univerzita
-  cityurl: Brno
   sexurl: muz
 - name: Philipp Kukura
   last: Kukura
@@ -5586,6 +5586,39 @@
   affiliationurl: McMaster_University
   cityurl: Hamilton
   sexurl: muz
+- name: Michal Zeman
+  last: Zeman
+  year: 1952
+  sex: "mu\u017E"
+  position: profesor
+  field: "fyziol\xF3gia \u017Eivo\u010D\xEDchov"
+  pribeh: "Biorytmy zvierat na UK: hodiny v tele u\u0148ho tikaj\xFA melaton\xEDnom,\
+    \ nielen bud\xEDkom."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 47
+  scholar: https://scholar.google.com/citations?user=dWhSd2wAAAAJ&amp;hl=en&amp;oi=sra
+  last_update: '2026-12-10'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-2712-6805
+  - - web
+    - https://fns.uniba.sk/kontakt/zamestnanci-prif-uk/?tx_unibausers_pi1[person]=zeman1
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/S-4175-2017
+  - - "\u017Eivotopis"
+    - files/cv_Michal_Zeman_2025.pdf
+  img: Michal_Zeman_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: fyziologia_zivocichov
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesor
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: muz
 - name: Miroslav Grmela
   last: Grmela
   year: 1939
@@ -5929,39 +5962,6 @@
   positionurl: docent
   affiliationurl: University_of_Natural_Resources_and_Life_Sciences
   cityurl: Vieden
-  sexurl: muz
-- name: Michal Zeman
-  last: Zeman
-  year: 1952
-  sex: "mu\u017E"
-  position: profesor
-  field: "fyziol\xF3gia \u017Eivo\u010D\xEDchov"
-  pribeh: "Biorytmy zvierat na UK: hodiny v tele u\u0148ho tikaj\xFA melaton\xEDnom,\
-    \ nielen bud\xEDkom."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 46
-  scholar: https://scholar.google.com/citations?user=dWhSd2wAAAAJ&amp;hl=en&amp;oi=sra
-  last_update: '2026-10-11'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-2712-6805
-  - - web
-    - https://fns.uniba.sk/kontakt/zamestnanci-prif-uk/?tx_unibausers_pi1[person]=zeman1
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/S-4175-2017
-  - - "\u017Eivotopis"
-    - files/cv_Michal_Zeman_2025.pdf
-  img: Michal_Zeman_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: fyziologia_zivocichov
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: profesor
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
   sexurl: muz
 - name: Pavel Ciaian
   last: Ciaian
@@ -12159,6 +12159,34 @@
   affiliationurl: University_of_Rochester
   cityurl: Rochester
   sexurl: muz
+- name: "Peter Surov\xFD"
+  last: Surovy
+  year: 1977
+  sex: "mu\u017E"
+  position: docent
+  field: "lesn\xEDctvo"
+  pribeh: "Narodil sa v roku 1977 v Pie\u0161\u0165anoch. Na \u010Ceskej zem\u011B\
+    d\u011Blskej univerzite v Prahe vedie Katedru hospod\xE1rskej \xFApravy lesov\
+    \ a dia\u013Ekov\xE9ho prieskumu Zeme a venuje sa dia\u013Ekov\xE9mu prieskumu\
+    \ lesov."
+  affiliation: "\u010Cesk\xE1 zem\u011Bd\u011Blsk\xE1 univerzita v Praze"
+  city: Praha
+  country: "\u010Cesko"
+  hindex: 34
+  scholar: https://scholar.google.com/citations?user=gi5CO2QAAAAJ
+  last_update: '2026-12-10'
+  links:
+  - - web
+    - https://katedry.czu.cz/khul/vedeni
+  img: Peter_Surovy_size_280px.jpg
+  countryurl: Cesko
+  fieldurl: lesnictvo
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: docent
+  affiliationurl: Ceska_zemedelska_univerzita_v_Praze
+  cityurl: Praha
+  sexurl: muz
 - name: "\u013Dubom\xEDr Tom\xE1\u0161ka"
   last: Tomaska
   year: 1966
@@ -13023,34 +13051,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
-- name: "Peter Surov\xFD"
-  last: Surovy
-  year: 1977
-  sex: "mu\u017E"
-  position: docent
-  field: "lesn\xEDctvo"
-  pribeh: "Narodil sa v roku 1977 v Pie\u0161\u0165anoch. Na \u010Ceskej zem\u011B\
-    d\u011Blskej univerzite v Prahe vedie Katedru hospod\xE1rskej \xFApravy lesov\
-    \ a dia\u013Ekov\xE9ho prieskumu Zeme a venuje sa dia\u013Ekov\xE9mu prieskumu\
-    \ lesov."
-  affiliation: "\u010Cesk\xE1 zem\u011Bd\u011Blsk\xE1 univerzita v Praze"
-  city: Praha
-  country: "\u010Cesko"
-  hindex: 33
-  scholar: https://scholar.google.com/citations?user=gi5CO2QAAAAJ
-  last_update: '2026-11-16'
-  links:
-  - - web
-    - https://katedry.czu.cz/khul/vedeni
-  img: Peter_Surovy_size_280px.jpg
-  countryurl: Cesko
-  fieldurl: lesnictvo
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: docent
-  affiliationurl: Ceska_zemedelska_univerzita_v_Praze
-  cityurl: Praha
-  sexurl: muz
 - name: Peter Tatarko
   last: Tatarko
   year: ''
