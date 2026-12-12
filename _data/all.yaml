@@ -677,9 +677,9 @@
   affiliation: KAUST
   city: Thuwal
   country: "Saudsk\xE1 Ar\xE1bia"
-  hindex: 81
+  hindex: 82
   scholar: https://scholar.google.com/citations?user=pGh242UAAAAJ&hl=en
-  last_update: '2026-10-30'
+  last_update: '2026-12-12'
   links:
   - - dblp
     - https://dblp.org/pid/62/8001.html
@@ -2366,6 +2366,39 @@
   affiliationurl: University_of_Technology_Sydney
   cityurl: Sydney
   sexurl: muz
+- name: "Be\xE1ta Gavurov\xE1"
+  last: Gavurova
+  year: 1972
+  sex: "\u017Eena"
+  position: profesorka
+  field: "mana\u017Ement"
+  pribeh: "Zdravotn\xEDctvo a verejn\xFD mana\u017Ement meria v Ko\u0161iciach tak,\
+    \ aby efektivita nebolela pacienta."
+  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 58
+  scholar: https://scholar.google.com/citations?user=J72JyYYAAAAJ
+  last_update: '2026-12-11'
+  links:
+  - - loop
+    - https://loop.frontiersin.org/people/1042453/network
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Beata-Gavurova
+  - - web
+    - https://buraniemytov.sk/author/beata-gavurova/
+  - - "\u017Eivotopis"
+    - https://www.ef.umb.sk/print.asp?uid=747&aid=0&zid=0&pid=0&tid=0&sid=0&zahr=0&vkid=0&hkid=25&projektid=0
+  img: Beata_Gavurova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: manazment
+  area: "ekon\xF3mia a mana\u017Ement"
+  areaurl: ekonomia_a_manazment
+  positionurl: profesorka
+  affiliationurl: Technicka_univerzita_v_Kosiciach
+  cityurl: Kosice
+  sexurl: zena
 - name: Michal Hammel
   last: Hammel
   year: ''
@@ -2474,6 +2507,37 @@
   affiliationurl: Vysoke_uceni_technicke_v_Brne
   cityurl: Brno
   sexurl: muz
+- name: "Martin Mar\u0161ala"
+  last: Marsala
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: neuroveda
+  pribeh: "V San Diegu h\u013Ead\xE1, ako miechu po \xFAraze vr\xE1ti\u0165 do hry\
+    \ \u2014 neuroveda s pokojom chirurga aj molekul\xE1rneho taktika."
+  affiliation: University of California, San Diego
+  city: San Diego
+  country: USA
+  hindex: 58
+  scholar: https://scholar.google.com/citations?user=_2_U-MAAAAAJ
+  last_update: '2026-12-12'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-5048-6422
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Martin_Marsala
+  - - web
+    - http://www.marsala-lab.com/team/
+  img: Martin_Marsala_size_280px.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: neuroveda
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: University_of_California__San_Diego
+  cityurl: San_Diego
+  sexurl: muz
 - name: "Michal Mokr\xFD"
   last: Mokry
   year: 1982
@@ -2534,39 +2598,6 @@
   affiliationurl: Slovenska_polnohospodarska_univerzita
   cityurl: Nitra
   sexurl: muz
-- name: "Be\xE1ta Gavurov\xE1"
-  last: Gavurova
-  year: 1972
-  sex: "\u017Eena"
-  position: profesorka
-  field: "mana\u017Ement"
-  pribeh: "Zdravotn\xEDctvo a verejn\xFD mana\u017Ement meria v Ko\u0161iciach tak,\
-    \ aby efektivita nebolela pacienta."
-  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
-  city: "Ko\u0161ice"
-  country: Slovensko
-  hindex: 57
-  scholar: https://scholar.google.com/citations?user=J72JyYYAAAAJ
-  last_update: '2026-11-27'
-  links:
-  - - loop
-    - https://loop.frontiersin.org/people/1042453/network
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Beata-Gavurova
-  - - web
-    - https://buraniemytov.sk/author/beata-gavurova/
-  - - "\u017Eivotopis"
-    - https://www.ef.umb.sk/print.asp?uid=747&aid=0&zid=0&pid=0&tid=0&sid=0&zahr=0&vkid=0&hkid=25&projektid=0
-  img: Beata_Gavurova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: manazment
-  area: "ekon\xF3mia a mana\u017Ement"
-  areaurl: ekonomia_a_manazment
-  positionurl: profesorka
-  affiliationurl: Technicka_univerzita_v_Kosiciach
-  cityurl: Kosice
-  sexurl: zena
 - name: "Martin Hol\u010D\xEDk"
   last: Holcik
   year: null
@@ -2665,37 +2696,6 @@
   positionurl: docent
   affiliationurl: Medical_University_of_Vienna
   cityurl: Vieden
-  sexurl: muz
-- name: "Martin Mar\u0161ala"
-  last: Marsala
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: neuroveda
-  pribeh: "V San Diegu h\u013Ead\xE1, ako miechu po \xFAraze vr\xE1ti\u0165 do hry\
-    \ \u2014 neuroveda s pokojom chirurga aj molekul\xE1rneho taktika."
-  affiliation: University of California, San Diego
-  city: San Diego
-  country: USA
-  hindex: 57
-  scholar: https://scholar.google.com/citations?user=_2_U-MAAAAAJ
-  last_update: '2026-08-30'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0001-5048-6422
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Martin_Marsala
-  - - web
-    - http://www.marsala-lab.com/team/
-  img: Martin_Marsala_size_280px.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: neuroveda
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesor
-  affiliationurl: University_of_California__San_Diego
-  cityurl: San_Diego
   sexurl: muz
 - name: Juraj Parajka
   last: Parajka
@@ -3499,6 +3499,37 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
+- name: "Mari\xE1n Valko"
+  last: Valko
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "bioanorganick\xE1 ch\xE9mia"
+  pribeh: "Kovy a vo\u013En\xE9 radik\xE1ly na STU: vie, kedy \u017Eelezo lie\u010D\
+    i a kedy v bunke podpa\u013Euje."
+  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
+  city: Bratislava
+  country: Slovensko
+  hindex: 54
+  scholar: https://scholar.google.sk/citations?user=Csnoq7QAAAAJ&amp;hl=en
+  last_update: '2026-12-12'
+  links:
+  - - loop
+    - https://loop.frontiersin.org/people/127211/overview
+  - - web
+    - http://edisk.cvt.stuba.sk/~valkom/Homepage.html
+  img: Marian_Valko_size_280px.jpeg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: bioanorganicka_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  area2: "medic\xEDna"
+  area2url: medicina
+  positionurl: profesor
+  affiliationurl: Slovenska_technicka_univerzita
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Lenka Be\u0148ov\xE1"
   last: Benova
   year: ''
@@ -3906,37 +3937,6 @@
   affiliationurl: Trinity_College_Dublin
   cityurl: Dublin
   sexurl: muz
-- name: "Mari\xE1n Valko"
-  last: Valko
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "bioanorganick\xE1 ch\xE9mia"
-  pribeh: "Kovy a vo\u013En\xE9 radik\xE1ly na STU: vie, kedy \u017Eelezo lie\u010D\
-    i a kedy v bunke podpa\u013Euje."
-  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
-  city: Bratislava
-  country: Slovensko
-  hindex: 53
-  scholar: https://scholar.google.sk/citations?user=Csnoq7QAAAAJ&amp;hl=en
-  last_update: '2026-09-27'
-  links:
-  - - loop
-    - https://loop.frontiersin.org/people/127211/overview
-  - - web
-    - http://edisk.cvt.stuba.sk/~valkom/Homepage.html
-  img: Marian_Valko_size_280px.jpeg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: bioanorganicka_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  area2: "medic\xEDna"
-  area2url: medicina
-  positionurl: profesor
-  affiliationurl: Slovenska_technicka_univerzita
-  cityurl: Bratislava
-  sexurl: muz
 - name: "Anna Zajacov\xE1"
   last: Zajacova
   year: null
@@ -4193,6 +4193,37 @@
   affiliationurl: Medical_University_of_Vienna
   cityurl: Vieden
   sexurl: muz
+- name: Branislav Vrana
+  last: Vrana
+  year: ''
+  sex: "mu\u017E"
+  position: docent
+  field: "environment\xE1lna ch\xE9mia"
+  pribeh: "V Brne meria, \u010Do z rieky chytia pas\xEDvne vzorkova\u010De \u2014\
+    \ ch\xE9mia s trpezlivos\u0165ou ryb\xE1ra a presnos\u0165ou laborat\xF3ria."
+  affiliation: Masarykova univerzita
+  city: Brno
+  country: "\u010Cesko"
+  hindex: 52
+  scholar: https://scholar.google.com/citations?user=50d9fJAAAAAJ&amp;hl=sk
+  last_update: '2026-12-11'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0003-4221-5774
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Branislav_Vrana
+  - - web
+    - https://www.recetox.muni.cz/en/research/principal-investigators/dr-branislav-vrana
+  img: Branislav_Vrana_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Cesko
+  fieldurl: environmentalna_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: docent
+  affiliationurl: Masarykova_univerzita
+  cityurl: Brno
+  sexurl: muz
 - name: Peter Komadel
   last: Komadel
   year: 1955-2021
@@ -4329,37 +4360,6 @@
   positionurl: profesor
   affiliationurl: University_of_Edinburgh
   cityurl: Edinburgh
-  sexurl: muz
-- name: Branislav Vrana
-  last: Vrana
-  year: ''
-  sex: "mu\u017E"
-  position: docent
-  field: "environment\xE1lna ch\xE9mia"
-  pribeh: "V Brne meria, \u010Do z rieky chytia pas\xEDvne vzorkova\u010De \u2014\
-    \ ch\xE9mia s trpezlivos\u0165ou ryb\xE1ra a presnos\u0165ou laborat\xF3ria."
-  affiliation: Masarykova univerzita
-  city: Brno
-  country: "\u010Cesko"
-  hindex: 51
-  scholar: https://scholar.google.com/citations?user=50d9fJAAAAAJ&amp;hl=sk
-  last_update: '2026-08-25'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0003-4221-5774
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Branislav_Vrana
-  - - web
-    - https://www.recetox.muni.cz/en/research/principal-investigators/dr-branislav-vrana
-  img: Branislav_Vrana_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Cesko
-  fieldurl: environmentalna_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: docent
-  affiliationurl: Masarykova_univerzita
-  cityurl: Brno
   sexurl: muz
 - name: "Igor Koz\xE1k"
   last: Kozak
@@ -4752,6 +4752,45 @@
   positionurl: docent
   affiliationurl: Technical_University_of_Denmark
   cityurl: Kongens_Lyngby
+  sexurl: muz
+- name: "Martin Dani\u0161\xEDk"
+  last: Danisik
+  year: ''
+  sex: "mu\u017E"
+  position: docent
+  field: "geochronol\xF3gia"
+  pribeh: "V Perthe datuje horniny a vulkanick\xE9 hist\xF3rie tak, \u017Ee geochronol\xF3\
+    gia dostane \u010Ditate\u013En\xFD rodokme\u0148."
+  affiliation: Curtin University
+  city: Perth
+  country: "Austr\xE1lia"
+  hindex: 48
+  scholar: https://scholar.google.com.au/citations?user=bLoHCS8AAAAJ&hl=en
+  last_update: '2026-12-12'
+  links:
+  - - "Denn\xEDk N"
+    - https://science.dennikn.sk/clanky-a-rozhovory/neziva-priroda/vesmir-a-zem/6569-slovensky-geolog-skuma-dosledky-erupcie-super-vulkanu
+  - - orcid
+    - https://orcid.org/0000-0002-0885-4938
+  - - scopus
+    - https://www.scopus.com/authid/detail.uri?authorId=12239479000
+  - - sme.sk
+    - https://tech.sme.sk/c/20489874/geolog-napiseme-do-nasa-aby-nam-zaslali-vzorky-z-meteoritov-alebo-z-mesiaca.html
+  - - web
+    - https://staffportal.curtin.edu.au/staff/profile/view/martin-danisik-b20e9bfb/
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/E-9512-2013
+  img: Martin_Danisik_size_280px.jpg
+  photos_alt:
+  - alt/Martin_Danisik_alt1.jpg
+  update_status: UPDATED
+  countryurl: Australia
+  fieldurl: geochronologia
+  area: geovedy
+  areaurl: geovedy
+  positionurl: docent
+  affiliationurl: Curtin_University
+  cityurl: Perth
   sexurl: muz
 - name: Marek Hatala
   last: Hatala
@@ -5150,45 +5189,6 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
-- name: "Martin Dani\u0161\xEDk"
-  last: Danisik
-  year: ''
-  sex: "mu\u017E"
-  position: docent
-  field: "geochronol\xF3gia"
-  pribeh: "V Perthe datuje horniny a vulkanick\xE9 hist\xF3rie tak, \u017Ee geochronol\xF3\
-    gia dostane \u010Ditate\u013En\xFD rodokme\u0148."
-  affiliation: Curtin University
-  city: Perth
-  country: "Austr\xE1lia"
-  hindex: 47
-  scholar: https://scholar.google.com.au/citations?user=bLoHCS8AAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - "Denn\xEDk N"
-    - https://science.dennikn.sk/clanky-a-rozhovory/neziva-priroda/vesmir-a-zem/6569-slovensky-geolog-skuma-dosledky-erupcie-super-vulkanu
-  - - orcid
-    - https://orcid.org/0000-0002-0885-4938
-  - - scopus
-    - https://www.scopus.com/authid/detail.uri?authorId=12239479000
-  - - sme.sk
-    - https://tech.sme.sk/c/20489874/geolog-napiseme-do-nasa-aby-nam-zaslali-vzorky-z-meteoritov-alebo-z-mesiaca.html
-  - - web
-    - https://staffportal.curtin.edu.au/staff/profile/view/martin-danisik-b20e9bfb/
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/E-9512-2013
-  img: Martin_Danisik_size_280px.jpg
-  photos_alt:
-  - alt/Martin_Danisik_alt1.jpg
-  update_status: UPDATED
-  countryurl: Australia
-  fieldurl: geochronologia
-  area: geovedy
-  areaurl: geovedy
-  positionurl: docent
-  affiliationurl: Curtin_University
-  cityurl: Perth
-  sexurl: muz
 - name: Peter Ertl
   last: Ertl
   year: ''
@@ -5586,6 +5586,41 @@
   affiliationurl: McMaster_University
   cityurl: Hamilton
   sexurl: muz
+- name: "J\xE1n \u0160ef\u010D\xEDk"
+  last: Sefcik
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "chemick\xE9 in\u017Einierstvo"
+  pribeh: "V Glasgowe u\u010D\xED \u010Dastice, aby sa zhlukovali slu\u0161ne: chemick\xE9\
+    \ in\u017Einierstvo s citom pre koloidn\xFA etiketu."
+  affiliation: University of Strathclyde
+  city: Glasgow
+  country: "Ve\u013Ek\xE1 Brit\xE1nia"
+  hindex: 47
+  scholar: https://scholar.google.com/citations?hl=en&amp;user=5akXP_8AAAAJ
+  last_update: '2026-12-12'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-7181-5122
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jan_Sefcik
+  - - Strathclyde
+    - https://www.strath.ac.uk/staff/sefcikjanprof/
+  - - "Strathclyde \u2013 v\xFDskumn\xFD profil"
+    - https://pureportal.strath.ac.uk/en/persons/jan-sefcik
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/B-8657-2009
+  img: Jan_Sefcik_size_280px.jpeg
+  update_status: UPDATED
+  countryurl: Velka_Britania
+  fieldurl: chemicke_inzinierstvo
+  area: "in\u017Einierstvo"
+  areaurl: inzinierstvo
+  positionurl: profesor
+  affiliationurl: University_of_Strathclyde
+  cityurl: Glasgow
+  sexurl: muz
 - name: Michal Zeman
   last: Zeman
   year: 1952
@@ -5827,41 +5862,6 @@
   positionurl: profesor
   affiliationurl: Univerzita_Pavla_Jozefa_Safarika
   cityurl: Kosice
-  sexurl: muz
-- name: "J\xE1n \u0160ef\u010D\xEDk"
-  last: Sefcik
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "chemick\xE9 in\u017Einierstvo"
-  pribeh: "V Glasgowe u\u010D\xED \u010Dastice, aby sa zhlukovali slu\u0161ne: chemick\xE9\
-    \ in\u017Einierstvo s citom pre koloidn\xFA etiketu."
-  affiliation: University of Strathclyde
-  city: Glasgow
-  country: "Ve\u013Ek\xE1 Brit\xE1nia"
-  hindex: 46
-  scholar: https://scholar.google.com/citations?hl=en&amp;user=5akXP_8AAAAJ
-  last_update: '2026-10-04'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-7181-5122
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jan_Sefcik
-  - - Strathclyde
-    - https://www.strath.ac.uk/staff/sefcikjanprof/
-  - - "Strathclyde \u2013 v\xFDskumn\xFD profil"
-    - https://pureportal.strath.ac.uk/en/persons/jan-sefcik
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/B-8657-2009
-  img: Jan_Sefcik_size_280px.jpeg
-  update_status: UPDATED
-  countryurl: Velka_Britania
-  fieldurl: chemicke_inzinierstvo
-  area: "in\u017Einierstvo"
-  areaurl: inzinierstvo
-  positionurl: profesor
-  affiliationurl: University_of_Strathclyde
-  cityurl: Glasgow
   sexurl: muz
 - name: Alexander V. Sirotkin
   last: Sirotkin
@@ -6673,6 +6673,49 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "Zdenko \u0160pit\xE1lsky"
+  last: Spitalsky
+  year: null
+  sex: "mu\u017E"
+  position: vedec
+  field: "nanomateri\xE1ly"
+  pribeh: "Graf\xE9n a polym\xE9rne kompozity na SAV: uhl\xEDk u\u0148ho spev\u0148\
+    uje, vedie a e\u0161te aj slu\u0161ne vyzer\xE1 pod mikroskopom."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 43
+  scholar: https://scholar.google.sk/citations?user=4ZghBr8AAAAJ&hl=sk
+  last_update: '2026-12-12'
+  links:
+  - - academia.edu
+    - https://sav-sk.academia.edu/ZdenkoSpitalsky
+  - - facebook
+    - https://www.facebook.com/RadioSlovensko/photos/a.191685380912495/3633075276773471/?type=3
+  - - LinkedIn
+    - https://www.linkedin.com/in/zdeno-spitalsky-80193310
+  - - orcid
+    - https://orcid.org/0000-0003-2589-9035
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Zdenko_Spitalsky
+  - - web
+    - https://www.sav.sk/?lang=sk&doc=user-org-user&user_no=2396
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/O-4968-2018
+  - - youtube
+    - https://www.youtube.com/watch?v=Bl5cSD8RUA8
+  - - "\u017Eivotopis"
+    - https://www.sav.sk/uploads/users_cv/20210827143439_887_CurVit-Spitalsky2021.pdf
+  img: Zdenko_Spitalsky_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: nanomaterialy
+  area: "materi\xE1ly"
+  areaurl: materialy
+  positionurl: vedec
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: muz
 - name: "\u013Dubom\xEDr \u0160vorc"
   last: Svorc
   year: 1983
@@ -7105,49 +7148,6 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: zena
-- name: "Zdenko \u0160pit\xE1lsky"
-  last: Spitalsky
-  year: null
-  sex: "mu\u017E"
-  position: vedec
-  field: "nanomateri\xE1ly"
-  pribeh: "Graf\xE9n a polym\xE9rne kompozity na SAV: uhl\xEDk u\u0148ho spev\u0148\
-    uje, vedie a e\u0161te aj slu\u0161ne vyzer\xE1 pod mikroskopom."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 42
-  scholar: https://scholar.google.sk/citations?user=4ZghBr8AAAAJ&hl=sk
-  last_update: '2026-10-23'
-  links:
-  - - academia.edu
-    - https://sav-sk.academia.edu/ZdenkoSpitalsky
-  - - facebook
-    - https://www.facebook.com/RadioSlovensko/photos/a.191685380912495/3633075276773471/?type=3
-  - - LinkedIn
-    - https://www.linkedin.com/in/zdeno-spitalsky-80193310
-  - - orcid
-    - https://orcid.org/0000-0003-2589-9035
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Zdenko_Spitalsky
-  - - web
-    - https://www.sav.sk/?lang=sk&doc=user-org-user&user_no=2396
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/O-4968-2018
-  - - youtube
-    - https://www.youtube.com/watch?v=Bl5cSD8RUA8
-  - - "\u017Eivotopis"
-    - https://www.sav.sk/uploads/users_cv/20210827143439_887_CurVit-Spitalsky2021.pdf
-  img: Zdenko_Spitalsky_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: nanomaterialy
-  area: "materi\xE1ly"
-  areaurl: materialy
-  positionurl: vedec
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
-  sexurl: muz
 - name: "Martin Tak\xE1\u010D"
   last: Takac
   year: '1986'
@@ -8355,6 +8355,51 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
+- name: "M\xE1ria Bielikov\xE1"
+  last: Bielikova
+  year: 1966
+  sex: "\u017Eena"
+  position: profesorka
+  field: "odpor\xFA\u010Dacie syst\xE9my"
+  pribeh: "V KInIT-e u\u010D\xED odpor\xFA\u010Dacie syst\xE9my, aby n\xE1m nen\xFA\
+    kali chaos, ale zmysel \u2014 umel\xE1 inteligencia s bielym klob\xFAkom."
+  affiliation: Kempelen Institute of Intelligent Technologies
+  city: Bratislava
+  country: Slovensko
+  hindex: 39
+  scholar: https://scholar.google.com/citations?hl=en&user=wGB6dnEAAAAJ
+  last_update: '2026-12-12'
+  links:
+  - - ACM
+    - https://dl.acm.org/profile/81336487737
+  - - dblp
+    - https://dblp.uni-trier.de/pid/b/MariaBielikova.html
+  - - IEEE Xplore
+    - https://ieeexplore.ieee.org/author/37372111500
+  - - KInIT
+    - https://kinit.sk/member/maria-bielikova/
+  - - LinkedIn
+    - https://www.linkedin.com/in/mariabielik/
+  - - orcid
+    - https://orcid.org/0000-0003-4105-3494
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Maria-Bielikova
+  - - scopus
+    - https://www.scopus.com/authid/detail.uri?authorId=6603891237
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/E-5787-2013
+  - - "wikip\xE9dia"
+    - "https://sk.wikipedia.org/wiki/M\xE1ria_Bielikov\xE1_(informati\u010Dka)"
+  img: Maria_Bielikova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: odporucacie_systemy
+  area: "umel\xE1 inteligencia"
+  areaurl: umela_inteligencia
+  positionurl: profesorka
+  affiliationurl: Kempelen_Institute_of_Intelligent_Technologies
+  cityurl: Bratislava
+  sexurl: zena
 - name: "Zdenka \u010Eura\u010Dkov\xE1"
   last: Durackova
   year: ''
@@ -8829,51 +8874,6 @@
   affiliationurl: Univerzita_Pavla_Jozefa_Safarika
   cityurl: Kosice
   sexurl: muz
-- name: "M\xE1ria Bielikov\xE1"
-  last: Bielikova
-  year: 1966
-  sex: "\u017Eena"
-  position: profesorka
-  field: "odpor\xFA\u010Dacie syst\xE9my"
-  pribeh: "V KInIT-e u\u010D\xED odpor\xFA\u010Dacie syst\xE9my, aby n\xE1m nen\xFA\
-    kali chaos, ale zmysel \u2014 umel\xE1 inteligencia s bielym klob\xFAkom."
-  affiliation: Kempelen Institute of Intelligent Technologies
-  city: Bratislava
-  country: Slovensko
-  hindex: 38
-  scholar: https://scholar.google.com/citations?hl=en&user=wGB6dnEAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - ACM
-    - https://dl.acm.org/profile/81336487737
-  - - dblp
-    - https://dblp.uni-trier.de/pid/b/MariaBielikova.html
-  - - IEEE Xplore
-    - https://ieeexplore.ieee.org/author/37372111500
-  - - KInIT
-    - https://kinit.sk/member/maria-bielikova/
-  - - LinkedIn
-    - https://www.linkedin.com/in/mariabielik/
-  - - orcid
-    - https://orcid.org/0000-0003-4105-3494
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Maria-Bielikova
-  - - scopus
-    - https://www.scopus.com/authid/detail.uri?authorId=6603891237
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/E-5787-2013
-  - - "wikip\xE9dia"
-    - "https://sk.wikipedia.org/wiki/M\xE1ria_Bielikov\xE1_(informati\u010Dka)"
-  img: Maria_Bielikova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: odporucacie_systemy
-  area: "umel\xE1 inteligencia"
-  areaurl: umela_inteligencia
-  positionurl: profesorka
-  affiliationurl: Kempelen_Institute_of_Intelligent_Technologies
-  cityurl: Bratislava
-  sexurl: zena
 - name: "Marek Chmel\xEDk"
   last: Chmelik
   year: 1980
@@ -11028,6 +11028,34 @@
   affiliationurl: Zilinska_univerzita
   cityurl: Zilina
   sexurl: zena
+- name: "Jarom\xEDr Mike\u0161"
+  last: Mikes
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "imunol\xF3gia"
+  pribeh: "Na Karolinskej po\u010D\xFAva imunitn\xE9 bunky: rakovina u\u0148ho prest\xE1\
+    va by\u0165 nevidite\u013En\xE1 pre str\xE1\u017Ecov tela."
+  affiliation: Karolinska Institutet
+  city: Stockholm
+  country: "\u0160v\xE9dsko"
+  hindex: 35
+  scholar: https://scholar.google.com/citations?hl=sk&user=frDz7fwAAAAJ
+  last_update: '2026-12-12'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-9941-7855
+  - - web
+    - https://ki.se/en/people/jaromir-mikes
+  img: Jaromir_Mikes_size_280px.jpg
+  countryurl: Svedsko
+  fieldurl: imunologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: vedec
+  affiliationurl: Karolinska_Institutet
+  cityurl: Stockholm
+  sexurl: muz
 - name: Karol Mikula
   last: Mikula
   year: 1963
@@ -11802,33 +11830,35 @@
   affiliationurl: The_Wistar_Institute
   cityurl: Filadelfia
   sexurl: muz
-- name: "Jarom\xEDr Mike\u0161"
-  last: Mikes
-  year: ''
+- name: "Franti\u0161ek M\xE1li\u0161"
+  last: Malis
+  year: 1979
   sex: "mu\u017E"
-  position: vedec
-  field: "imunol\xF3gia"
-  pribeh: "Na Karolinskej po\u010D\xFAva imunitn\xE9 bunky: rakovina u\u0148ho prest\xE1\
-    va by\u0165 nevidite\u013En\xE1 pre str\xE1\u017Ecov tela."
-  affiliation: Karolinska Institutet
-  city: Stockholm
-  country: "\u0160v\xE9dsko"
+  position: docent
+  field: "ekol\xF3gia lesnej veget\xE1cie"
+  pribeh: "Lesn\xFA veget\xE1ciu vo Zvolene mapuje ako tich\xFA politiku druhov: kto\
+    \ ostane, ke\u010F sa zmen\xED kl\xEDma."
+  affiliation: "Technick\xE1 univerzita vo Zvolene"
+  city: Zvolen
+  country: Slovensko
   hindex: 34
-  scholar: https://scholar.google.com/citations?hl=sk&user=frDz7fwAAAAJ
-  last_update: '2026-08-27'
+  scholar: https://scholar.google.com/citations?hl=sk&user=jlfY3-EAAAAJ
+  last_update: '2026-12-12'
   links:
   - - orcid
-    - https://orcid.org/0000-0002-9941-7855
+    - https://orcid.org/0000-0003-2760-6988
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Frantisek_Malis2
   - - web
-    - https://ki.se/en/people/jaromir-mikes
-  img: Jaromir_Mikes_size_280px.jpg
-  countryurl: Svedsko
-  fieldurl: imunologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: vedec
-  affiliationurl: Karolinska_Institutet
-  cityurl: Stockholm
+    - https://kf.tuzvo.sk/sk/frantisek-malis-homepage-sk
+  img: Frantisek_Malis_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: ekologia_lesnej_vegetacie
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: docent
+  affiliationurl: Technicka_univerzita_vo_Zvolene
+  cityurl: Zvolen
   sexurl: muz
 - name: "Vieroslav Moln\xE1r"
   last: Molnar
@@ -12378,6 +12408,38 @@
   affiliationurl: Univerzita_Konstantina_Filozofa
   cityurl: Nitra
   sexurl: muz
+- name: "Tom\xE1\u0161 Bert\xF3k"
+  last: Bertok
+  year: 1986
+  sex: "mu\u017E"
+  position: vedec
+  field: biosenzory
+  pribeh: "Biosenzory na SAV lad\xED tak, aby choroba zavolala sk\xF4r, ne\u017E zaklope\
+    \ klinicky."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 33
+  scholar: https://scholar.google.com/citations?hl=sk&user=HeZwAlsAAAAJ
+  last_update: '2026-12-12'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-7075-2687
+  - - web
+    - https://www.sav.sk/?doc=user-org-user&lang=sk&user_no=7920
+  - - "\u017Eivotopis"
+    - https://www.sav.sk/?doc=user-org-user&lang=en&user_no=7920&action=cv
+  img: Tomas_Bertok_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: biosenzory
+  area: "biol\xF3gia"
+  areaurl: biologia
+  area2: "ch\xE9mia"
+  area2url: chemia
+  positionurl: vedec
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Radovan Bure\u0161"
   last: Bures
   year: ''
@@ -12613,44 +12675,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: Milan Hronec
-  last: Hronec
-  year: ''
-  sex: "mu\u017E"
-  position: "emeritn\xFD profesor"
-  field: "organick\xE1 technol\xF3gia"
-  pribeh: "Na STU men\xED organick\xE9 suroviny na u\u017Eito\u010Dn\xE9 l\xE1tky:\
-    \ technol\xF3gia, ktor\xE1 re\u0165azcu uhl\xEDka h\u013Ead\xE1 slu\u0161n\xE9\
-    \ zamestnanie."
-  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
-  city: Bratislava
-  country: Slovensko
-  hindex: 33
-  scholar: https://scholar.google.com/citations?user=2ZVSiB8AAAAJ&hl=en
-  last_update: '2026-11-28'
-  links:
-  - - AMiner
-    - https://www.aminer.cn/profile/milan-hronec/5405d945dabfae91d3014404
-  - - LinkedIn
-    - https://www.linkedin.com/in/milan-hronec-80624b75/?originalSubdomain=sk
-  - - orcid
-    - https://orcid.org/0000-0002-6958-1638
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Milan-Hronec
-  - - web
-    - https://www.fchpt.stuba.sk/english/institutes-and-departments/institute-of-organic-chemistry-catalysis-and-petrochemistry/department-of-organic-technology/staff.html?page_id=3974
-  img: Milan_Hronec_size_280px.gif
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: organicka_technologia
-  area: "in\u017Einierstvo"
-  areaurl: inzinierstvo
-  area2: "ch\xE9mia"
-  area2url: chemia
-  positionurl: emeritny_profesor
-  affiliationurl: Slovenska_technicka_univerzita
-  cityurl: Bratislava
-  sexurl: muz
 - name: "Jana Jakub\xEDkov\xE1"
   last: Jakubikova
   year: ''
@@ -12831,36 +12855,6 @@
   affiliationurl: Johannes_Gutenberg-Universitat_Mainz
   cityurl: Mainz
   sexurl: zena
-- name: "Franti\u0161ek M\xE1li\u0161"
-  last: Malis
-  year: 1979
-  sex: "mu\u017E"
-  position: docent
-  field: "ekol\xF3gia lesnej veget\xE1cie"
-  pribeh: "Lesn\xFA veget\xE1ciu vo Zvolene mapuje ako tich\xFA politiku druhov: kto\
-    \ ostane, ke\u010F sa zmen\xED kl\xEDma."
-  affiliation: "Technick\xE1 univerzita vo Zvolene"
-  city: Zvolen
-  country: Slovensko
-  hindex: 33
-  scholar: https://scholar.google.com/citations?hl=sk&user=jlfY3-EAAAAJ
-  last_update: '2026-09-02'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0003-2760-6988
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Frantisek_Malis2
-  - - web
-    - https://kf.tuzvo.sk/sk/frantisek-malis-homepage-sk
-  img: Frantisek_Malis_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: ekologia_lesnej_vegetacie
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: docent
-  affiliationurl: Technicka_univerzita_vo_Zvolene
-  cityurl: Zvolen
-  sexurl: muz
 - name: "Ondrej Mita\u0161"
   last: Mitas
   year: 1982
@@ -13225,38 +13219,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: "Tom\xE1\u0161 Bert\xF3k"
-  last: Bertok
-  year: 1986
-  sex: "mu\u017E"
-  position: vedec
-  field: biosenzory
-  pribeh: "Biosenzory na SAV lad\xED tak, aby choroba zavolala sk\xF4r, ne\u017E zaklope\
-    \ klinicky."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 32
-  scholar: https://scholar.google.com/citations?hl=sk&user=HeZwAlsAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0001-7075-2687
-  - - web
-    - https://www.sav.sk/?doc=user-org-user&lang=sk&user_no=7920
-  - - "\u017Eivotopis"
-    - https://www.sav.sk/?doc=user-org-user&lang=en&user_no=7920&action=cv
-  img: Tomas_Bertok_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: biosenzory
-  area: "biol\xF3gia"
-  areaurl: biologia
-  area2: "ch\xE9mia"
-  area2url: chemia
-  positionurl: vedec
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
-  sexurl: muz
 - name: "Eva \u010Cell\xE1rov\xE1"
   last: Cellarova
   year: ''
@@ -13451,6 +13413,44 @@
   affiliationurl: Cultech_Ltd.
   cityurl: Port_Talbot
   sexurl: zena
+- name: Milan Hronec
+  last: Hronec
+  year: ''
+  sex: "mu\u017E"
+  position: "emeritn\xFD profesor"
+  field: "organick\xE1 technol\xF3gia"
+  pribeh: "Na STU men\xED organick\xE9 suroviny na u\u017Eito\u010Dn\xE9 l\xE1tky:\
+    \ technol\xF3gia, ktor\xE1 re\u0165azcu uhl\xEDka h\u013Ead\xE1 slu\u0161n\xE9\
+    \ zamestnanie."
+  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
+  city: Bratislava
+  country: Slovensko
+  hindex: 32
+  scholar: https://scholar.google.com/citations?user=2ZVSiB8AAAAJ&hl=en
+  last_update: '2026-12-12'
+  links:
+  - - AMiner
+    - https://www.aminer.cn/profile/milan-hronec/5405d945dabfae91d3014404
+  - - LinkedIn
+    - https://www.linkedin.com/in/milan-hronec-80624b75/?originalSubdomain=sk
+  - - orcid
+    - https://orcid.org/0000-0002-6958-1638
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Milan-Hronec
+  - - web
+    - https://www.fchpt.stuba.sk/english/institutes-and-departments/institute-of-organic-chemistry-catalysis-and-petrochemistry/department-of-organic-technology/staff.html?page_id=3974
+  img: Milan_Hronec_size_280px.gif
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: organicka_technologia
+  area: "in\u017Einierstvo"
+  areaurl: inzinierstvo
+  area2: "ch\xE9mia"
+  area2url: chemia
+  positionurl: emeritny_profesor
+  affiliationurl: Slovenska_technicka_univerzita
+  cityurl: Bratislava
+  sexurl: muz
 - name: Marian Jandel
   last: Jandel
   year: ''
