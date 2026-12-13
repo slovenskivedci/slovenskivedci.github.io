@@ -10,9 +10,9 @@
   affiliation: "Univerzita Komensk\xE9ho"
   city: Bratislava
   country: Slovensko
-  hindex: 279
+  hindex: 280
   scholar: https://scholar.google.com/citations?user=2HzXQEkAAAAJ
-  last_update: '2026-11-15'
+  last_update: '2026-12-13'
   links:
   - - "Denn\xEDk N"
     - https://dennikn.sk/2910675/fyzik-tokar-higgsov-bozon-je-bozskou-casticou-bez-neho-by-mal-tento-svet-inu-formu/?ref=list
@@ -54,9 +54,9 @@
   affiliation: "\u010Cesk\xE1 akad\xE9mia vied"
   city: Praha
   country: "\u010Cesko"
-  hindex: 264
+  hindex: 265
   scholar: https://scholar.google.com/citations?user=jkguv3UAAAAJ
-  last_update: '2026-11-16'
+  last_update: '2026-12-13'
   links:
   - - orcid
     - https://www.fzu.cz/en/people/rndr-roman-lysak-phd
@@ -2260,6 +2260,41 @@
   affiliationurl: Adolphe_Merkle_Institute
   cityurl: Fribourg
   sexurl: muz
+- name: Jozef Kaiser
+  last: Kaiser
+  year: 1974
+  sex: "mu\u017E"
+  position: profesor
+  field: "laserov\xE1 spektroskopia a po\u010D\xEDta\u010Dov\xE1 tomografia"
+  pribeh: "Narodil sa v roku 1974 v Bratislave. Ing. aj PhD. z\xEDskal na Vysokom\
+    \ u\u010Den\xED technickom v Brne, kde je od roku 2013 profesorom. Vo v\xFDskumnom\
+    \ centre CEITEC vedie skupinu pokro\u010Dilej in\u0161trument\xE1cie a met\xF3\
+    d charakteriz\xE1cie materi\xE1lov a venuje sa laserovej spektroskopii LIBS a\
+    \ r\xF6ntgenovej po\u010D\xEDta\u010Dovej tomografii."
+  affiliation: "Vysok\xE9 u\u010Den\xED technick\xE9 v Brn\u011B"
+  city: Brno
+  country: "\u010Cesko"
+  hindex: 59
+  scholar: https://scholar.google.com/citations?user=cxsIqT8AAAAJ
+  last_update: '2026-12-13'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-7397-125X
+  - - web
+    - https://www.vut.cz/en/people/jozef-kaiser-2596
+  - - "\u017Eivotopis"
+    - https://www.vut.cz/en/people/jozef-kaiser-2596/zivotopis
+  img: Jozef_Kaiser_size_280px.jpg
+  countryurl: Cesko
+  fieldurl: laserova_spektroskopia_a_pocitacova_tomografia
+  area: fyzika
+  areaurl: fyzika
+  area2: "materi\xE1ly"
+  area2url: materialy
+  positionurl: profesor
+  affiliationurl: Vysoke_uceni_technicke_v_Brne
+  cityurl: Brno
+  sexurl: muz
 - name: "Jozef Ke\u010Dk\xE9\u0161"
   last: Keckes
   year: ''
@@ -2471,41 +2506,6 @@
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
-  sexurl: muz
-- name: Jozef Kaiser
-  last: Kaiser
-  year: 1974
-  sex: "mu\u017E"
-  position: profesor
-  field: "laserov\xE1 spektroskopia a po\u010D\xEDta\u010Dov\xE1 tomografia"
-  pribeh: "Narodil sa v roku 1974 v Bratislave. Ing. aj PhD. z\xEDskal na Vysokom\
-    \ u\u010Den\xED technickom v Brne, kde je od roku 2013 profesorom. Vo v\xFDskumnom\
-    \ centre CEITEC vedie skupinu pokro\u010Dilej in\u0161trument\xE1cie a met\xF3\
-    d charakteriz\xE1cie materi\xE1lov a venuje sa laserovej spektroskopii LIBS a\
-    \ r\xF6ntgenovej po\u010D\xEDta\u010Dovej tomografii."
-  affiliation: "Vysok\xE9 u\u010Den\xED technick\xE9 v Brn\u011B"
-  city: Brno
-  country: "\u010Cesko"
-  hindex: 58
-  scholar: https://scholar.google.com/citations?user=cxsIqT8AAAAJ
-  last_update: '2026-11-16'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-7397-125X
-  - - web
-    - https://www.vut.cz/en/people/jozef-kaiser-2596
-  - - "\u017Eivotopis"
-    - https://www.vut.cz/en/people/jozef-kaiser-2596/zivotopis
-  img: Jozef_Kaiser_size_280px.jpg
-  countryurl: Cesko
-  fieldurl: laserova_spektroskopia_a_pocitacova_tomografia
-  area: fyzika
-  areaurl: fyzika
-  area2: "materi\xE1ly"
-  area2url: materialy
-  positionurl: profesor
-  affiliationurl: Vysoke_uceni_technicke_v_Brne
-  cityurl: Brno
   sexurl: muz
 - name: "Martin Mar\u0161ala"
   last: Marsala
@@ -2865,6 +2865,84 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
+- name: "Miroslava Ka\u010D\xE1niov\xE1"
+  last: Kacaniova
+  year: 1971
+  sex: "\u017Eena"
+  position: profesorka
+  field: "mikrobiol\xF3gia"
+  pribeh: "Mikr\xF3by v potravin\xE1ch aj v \xFAli: v Nitre vie, ktor\xE9 bakt\xE9\
+    rie s\xFDtia a ktor\xE9 kazia sl\xE1vnostn\xFD st\xF4l."
+  affiliation: "Slovensk\xE1 po\u013Enohospod\xE1rska univerzita"
+  city: Nitra
+  country: Slovensko
+  hindex: 56
+  scholar: https://scholar.google.sk/citations?user=1st0ejAAAAAJ&hl=en
+  last_update: '2026-12-13'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/miroslava-kacaniova-681bb6b3/?originalSubdomain=sk
+  - - orcid
+    - https://orcid.org/0000-0002-4460-0222
+  - - ResearchGate
+    - https://www.researchgate.net/lab/Miroslava-Kacaniova-Lab
+  - - SPU
+    - https://www.agrobiotech.sk/en/prof-ing-miroslava-kacaniova-phd-was-part-of-a-short-documentary-film-slovak-scientists/
+  - - veda na dosah
+    - https://vedanadosah.cvtisr.sk/priroda/biologia/profesorka-kacaniova-ziskala-ocenenie-osobnost-vedy-a-techniky/
+  - - "veda na dosah \u2013 antibiotik\xE1"
+    - https://vedanadosah.cvtisr.sk/zdravie/farmacia/video-antibiotika-verzus-prirodne-antimikrobialne-latky/
+  - - "veda na dosah \u2013 Slovensk\xED vedci"
+    - https://vedanadosah.cvtisr.sk/priroda/biologia/video-slovenski-vedci-miroslava-kacaniova-vyskum-antibiotik/
+  - - web
+    - https://www.uniag.sk/en/faculty-of-biotechnology-and-food-sciences/?page=5
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/AAD-5933-2019
+  - - "\u017Eivotopis"
+    - files/cv_Miroslava_Kacaniova_2022.pdf
+  img: Miroslava_Kacaniova_400_size_280px.png
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: mikrobiologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesorka
+  affiliationurl: Slovenska_polnohospodarska_univerzita
+  cityurl: Nitra
+  sexurl: zena
+- name: "Tom\xE1\u0161 Kalin\u010D\xEDk"
+  last: Kalincik
+  year: 1982
+  sex: "mu\u017E"
+  position: profesor
+  field: "neurol\xF3gia"
+  pribeh: "Rozt\xFA\u017Een\xE1 skler\xF3za v d\xE1tach registrov: neurol\xF3gia,\
+    \ ktor\xE1 lie\u010Dbu meria nad r\xE1mec dojmu."
+  affiliation: The University of Melbourne
+  city: Melbourne
+  country: "Austr\xE1lia"
+  hindex: 56
+  scholar: https://scholar.google.com/citations?hl=en&amp;user=uoit0TEAAAAJ
+  last_update: '2026-12-13'
+  links:
+  - - CORe Melbourne
+    - https://core.melbourne
+  - - orcid
+    - https://orcid.org/0000-0003-3778-1376
+  - - scopus
+    - https://www.scopus.com/authid/detail.uri?authorId=8365701900
+  - - University of Melbourne
+    - https://findanexpert.unimelb.edu.au/profile/458758-tomas-kalincik
+  img: Tomas_Kalincik_size_280px.png
+  update_status: UPDATED
+  countryurl: Australia
+  fieldurl: neurologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: The_University_of_Melbourne
+  cityurl: Melbourne
+  sexurl: muz
 - name: Igor Krupa
   last: Krupa
   year: 1968
@@ -3150,84 +3228,6 @@
   affiliationurl: University_of_Toronto
   cityurl: Toronto
   sexurl: zena
-- name: "Miroslava Ka\u010D\xE1niov\xE1"
-  last: Kacaniova
-  year: 1971
-  sex: "\u017Eena"
-  position: profesorka
-  field: "mikrobiol\xF3gia"
-  pribeh: "Mikr\xF3by v potravin\xE1ch aj v \xFAli: v Nitre vie, ktor\xE9 bakt\xE9\
-    rie s\xFDtia a ktor\xE9 kazia sl\xE1vnostn\xFD st\xF4l."
-  affiliation: "Slovensk\xE1 po\u013Enohospod\xE1rska univerzita"
-  city: Nitra
-  country: Slovensko
-  hindex: 55
-  scholar: https://scholar.google.sk/citations?user=1st0ejAAAAAJ&hl=en
-  last_update: '2026-10-04'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/miroslava-kacaniova-681bb6b3/?originalSubdomain=sk
-  - - orcid
-    - https://orcid.org/0000-0002-4460-0222
-  - - ResearchGate
-    - https://www.researchgate.net/lab/Miroslava-Kacaniova-Lab
-  - - SPU
-    - https://www.agrobiotech.sk/en/prof-ing-miroslava-kacaniova-phd-was-part-of-a-short-documentary-film-slovak-scientists/
-  - - veda na dosah
-    - https://vedanadosah.cvtisr.sk/priroda/biologia/profesorka-kacaniova-ziskala-ocenenie-osobnost-vedy-a-techniky/
-  - - "veda na dosah \u2013 antibiotik\xE1"
-    - https://vedanadosah.cvtisr.sk/zdravie/farmacia/video-antibiotika-verzus-prirodne-antimikrobialne-latky/
-  - - "veda na dosah \u2013 Slovensk\xED vedci"
-    - https://vedanadosah.cvtisr.sk/priroda/biologia/video-slovenski-vedci-miroslava-kacaniova-vyskum-antibiotik/
-  - - web
-    - https://www.uniag.sk/en/faculty-of-biotechnology-and-food-sciences/?page=5
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/AAD-5933-2019
-  - - "\u017Eivotopis"
-    - files/cv_Miroslava_Kacaniova_2022.pdf
-  img: Miroslava_Kacaniova_400_size_280px.png
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: mikrobiologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesorka
-  affiliationurl: Slovenska_polnohospodarska_univerzita
-  cityurl: Nitra
-  sexurl: zena
-- name: "Tom\xE1\u0161 Kalin\u010D\xEDk"
-  last: Kalincik
-  year: 1982
-  sex: "mu\u017E"
-  position: profesor
-  field: "neurol\xF3gia"
-  pribeh: "Rozt\xFA\u017Een\xE1 skler\xF3za v d\xE1tach registrov: neurol\xF3gia,\
-    \ ktor\xE1 lie\u010Dbu meria nad r\xE1mec dojmu."
-  affiliation: The University of Melbourne
-  city: Melbourne
-  country: "Austr\xE1lia"
-  hindex: 55
-  scholar: https://scholar.google.com/citations?hl=en&amp;user=uoit0TEAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - CORe Melbourne
-    - https://core.melbourne
-  - - orcid
-    - https://orcid.org/0000-0003-3778-1376
-  - - scopus
-    - https://www.scopus.com/authid/detail.uri?authorId=8365701900
-  - - University of Melbourne
-    - https://findanexpert.unimelb.edu.au/profile/458758-tomas-kalincik
-  img: Tomas_Kalincik_size_280px.png
-  update_status: UPDATED
-  countryurl: Australia
-  fieldurl: neurologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesor
-  affiliationurl: The_University_of_Melbourne
-  cityurl: Melbourne
-  sexurl: muz
 - name: "Jana Madejov\xE1"
   last: Madejova
   year: '1956'
@@ -4696,6 +4696,51 @@
   affiliationurl: Semmelweisova_univerzita
   cityurl: Budapest
   sexurl: muz
+- name: Michal Bajdich
+  last: Bajdich
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "v\xFDpo\u010Dtov\xE1 katal\xFDza"
+  pribeh: "V Standforde po\u010D\xEDta katalyz\xE1tory, k\xFDm sa z elektr\xF3dy nestane\
+    \ slu\u0161n\xFD robotn\xEDk energetiky."
+  affiliation: Stanford University
+  city: Menlo Park
+  country: USA
+  hindex: 48
+  scholar: https://scholar.google.com/citations?hl=en&user=x9sZ1Q4AAAAJ
+  last_update: '2026-12-13'
+  links:
+  - - Catalysis-Hub
+    - https://www.catalysis-hub.org
+  - - facebook
+    - https://www.facebook.com/michal.bajdich.37
+  - - LinkedIn
+    - https://www.linkedin.com/in/michal-bajdich-1a1b3426
+  - - loop
+    - https://loop.frontiersin.org/people/1122602/overview
+  - - orcid
+    - https://orcid.org/0000-0003-1168-8616
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Michal-Bajdich
+  - - Stanford
+    - https://profiles.stanford.edu/michal-bajdich
+  - - SUNCAT Stanford
+    - https://suncat.stanford.edu/people/michal-bajdich
+  - - "\u017Eivotopis"
+    - https://suncat.stanford.edu/sites/default/files/MBajdich_CV_late_2020_0.pdf
+  img: Michal_Bajdich_size_280px.jpg
+  photos_alt:
+  - alt/Michal_Bajdich_alt1.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: vypoctova_katalyza
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: vedec
+  affiliationurl: Stanford_University
+  cityurl: Menlo_Park
+  sexurl: muz
 - name: "Juraj Balkovi\u010D"
   last: Balkovic
   year: ''
@@ -4791,6 +4836,39 @@
   positionurl: docent
   affiliationurl: Curtin_University
   cityurl: Perth
+  sexurl: muz
+- name: Peter Gemeiner
+  last: Gemeiner
+  year: 1946
+  sex: "mu\u017E"
+  position: vedec
+  field: "biotechnol\xF3gia"
+  pribeh: "Imobilizovan\xE9 enz\xFDmy a biotechnol\xF3gia SAV: katal\xFDza, ktor\xE1\
+    \ ostane v kol\xF3ne a neurob\xED sc\xE9nu v produkte."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 48
+  scholar: https://scholar.google.sk/citations?user=SojnMuAAAAAJ&amp;hl=sk
+  last_update: '2026-12-13'
+  links:
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Peter_Gemeiner
+  - - web
+    - http://www.chem.sk/people/gemeinerpeter/
+  - - "\u017Eivotopis"
+    - https://prabook.com/web/peter.gemeiner/337833
+  img: Peter_Gemeiner_size_280px.png
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: biotechnologia
+  area: "biol\xF3gia"
+  areaurl: biologia
+  area2: "ch\xE9mia"
+  area2url: chemia
+  positionurl: vedec
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
   sexurl: muz
 - name: Marek Hatala
   last: Hatala
@@ -5113,51 +5191,6 @@
   affiliationurl: Univerzita_Pavla_Jozefa_Safarika
   cityurl: Kosice
   sexurl: muz
-- name: Michal Bajdich
-  last: Bajdich
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "v\xFDpo\u010Dtov\xE1 katal\xFDza"
-  pribeh: "V Standforde po\u010D\xEDta katalyz\xE1tory, k\xFDm sa z elektr\xF3dy nestane\
-    \ slu\u0161n\xFD robotn\xEDk energetiky."
-  affiliation: Stanford University
-  city: Menlo Park
-  country: USA
-  hindex: 47
-  scholar: https://scholar.google.com/citations?hl=en&user=x9sZ1Q4AAAAJ
-  last_update: '2026-09-06'
-  links:
-  - - Catalysis-Hub
-    - https://www.catalysis-hub.org
-  - - facebook
-    - https://www.facebook.com/michal.bajdich.37
-  - - LinkedIn
-    - https://www.linkedin.com/in/michal-bajdich-1a1b3426
-  - - loop
-    - https://loop.frontiersin.org/people/1122602/overview
-  - - orcid
-    - https://orcid.org/0000-0003-1168-8616
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Michal-Bajdich
-  - - Stanford
-    - https://profiles.stanford.edu/michal-bajdich
-  - - SUNCAT Stanford
-    - https://suncat.stanford.edu/people/michal-bajdich
-  - - "\u017Eivotopis"
-    - https://suncat.stanford.edu/sites/default/files/MBajdich_CV_late_2020_0.pdf
-  img: Michal_Bajdich_size_280px.jpg
-  photos_alt:
-  - alt/Michal_Bajdich_alt1.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: vypoctova_katalyza
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: vedec
-  affiliationurl: Stanford_University
-  cityurl: Menlo_Park
-  sexurl: muz
 - name: "Tom\xE1\u0161 Bu\u010Dko"
   last: Bucko
   year: ''
@@ -5218,39 +5251,6 @@
   positionurl: vedec
   affiliationurl: Ertl_Molecular
   cityurl: Basel
-  sexurl: muz
-- name: Peter Gemeiner
-  last: Gemeiner
-  year: 1946
-  sex: "mu\u017E"
-  position: vedec
-  field: "biotechnol\xF3gia"
-  pribeh: "Imobilizovan\xE9 enz\xFDmy a biotechnol\xF3gia SAV: katal\xFDza, ktor\xE1\
-    \ ostane v kol\xF3ne a neurob\xED sc\xE9nu v produkte."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 47
-  scholar: https://scholar.google.sk/citations?user=SojnMuAAAAAJ&amp;hl=sk
-  last_update: '2026-08-25'
-  links:
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Peter_Gemeiner
-  - - web
-    - http://www.chem.sk/people/gemeinerpeter/
-  - - "\u017Eivotopis"
-    - https://prabook.com/web/peter.gemeiner/337833
-  img: Peter_Gemeiner_size_280px.png
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: biotechnologia
-  area: "biol\xF3gia"
-  areaurl: biologia
-  area2: "ch\xE9mia"
-  area2url: chemia
-  positionurl: vedec
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
   sexurl: muz
 - name: Martin Gmitra
   last: Gmitra
@@ -11083,6 +11083,38 @@
   affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
   sexurl: muz
+- name: "Ondrej Mur\xE1nsky"
+  last: Muransky
+  year: ''
+  sex: "mu\u017E"
+  position: "ved\xFAci v\xFDskumn\xE9ho programu"
+  field: "materi\xE1lov\xE9 in\u017Einierstvo"
+  pribeh: "In\u017Einierske \u0161t\xFAdium materi\xE1lov\xE9ho in\u017Einierstva\
+    \ a metalurgie absolvoval v roku 2003 na Technickej univerzite v Ko\u0161iciach.\
+    \ PhD. z\xEDskal na Matematicko-fyzik\xE1lnej fakulte Karlovej univerzity. V ANSTO\
+    \ v Sydney p\xF4sob\xED ako ved\xFAci v\xFDskumn\xE9ho programu a venuje sa vysokoteplotnej\
+    \ a so\u013Enej kor\xF3zii materi\xE1lov a neutr\xF3nov\xFDm a synchrotronov\xFD\
+    m met\xF3dam."
+  affiliation: ANSTO
+  city: Sydney
+  country: "Austr\xE1lia"
+  hindex: 35
+  scholar: https://scholar.google.com/citations?user=QRXD7HwAAAAJ
+  last_update: '2026-12-13'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-9374-0099
+  - - web
+    - https://profiles.ansto.gov.au/ondrej.muransky
+  img: Ondrej_Muransky_size_280px.jpg
+  countryurl: Australia
+  fieldurl: materialove_inzinierstvo
+  area: "materi\xE1ly"
+  areaurl: materialy
+  positionurl: veduci_vyskumneho_programu
+  affiliationurl: ANSTO
+  cityurl: Sydney
+  sexurl: muz
 - name: "Michal Nem\u010Dok"
   last: Nemcok
   year: ''
@@ -11918,38 +11950,6 @@
   affiliationurl: Ekonomicka_univerzita_v_Bratislave
   cityurl: Bratislava
   sexurl: muz
-- name: "Ondrej Mur\xE1nsky"
-  last: Muransky
-  year: ''
-  sex: "mu\u017E"
-  position: "ved\xFAci v\xFDskumn\xE9ho programu"
-  field: "materi\xE1lov\xE9 in\u017Einierstvo"
-  pribeh: "In\u017Einierske \u0161t\xFAdium materi\xE1lov\xE9ho in\u017Einierstva\
-    \ a metalurgie absolvoval v roku 2003 na Technickej univerzite v Ko\u0161iciach.\
-    \ PhD. z\xEDskal na Matematicko-fyzik\xE1lnej fakulte Karlovej univerzity. V ANSTO\
-    \ v Sydney p\xF4sob\xED ako ved\xFAci v\xFDskumn\xE9ho programu a venuje sa vysokoteplotnej\
-    \ a so\u013Enej kor\xF3zii materi\xE1lov a neutr\xF3nov\xFDm a synchrotronov\xFD\
-    m met\xF3dam."
-  affiliation: ANSTO
-  city: Sydney
-  country: "Austr\xE1lia"
-  hindex: 34
-  scholar: https://scholar.google.com/citations?user=QRXD7HwAAAAJ
-  last_update: '2026-11-17'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0001-9374-0099
-  - - web
-    - https://profiles.ansto.gov.au/ondrej.muransky
-  img: Ondrej_Muransky_size_280px.jpg
-  countryurl: Australia
-  fieldurl: materialove_inzinierstvo
-  area: "materi\xE1ly"
-  areaurl: materialy
-  positionurl: veduci_vyskumneho_programu
-  affiliationurl: ANSTO
-  cityurl: Sydney
-  sexurl: muz
 - name: "Igor Nov\xE1k"
   last: Novak
   year: 1951
@@ -12501,6 +12501,32 @@
   positionurl: docent
   affiliationurl: Aalborg_Universitet
   cityurl: Aalborg
+  sexurl: muz
+- name: "Martin Dov\u010Diak"
+  last: Dovciak
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "lesn\xEDcka ekol\xF3gia"
+  pribeh: "Lesn\xFA ekol\xF3giu svetla a podrastu meria v New Yorku aj v Karpatoch:\
+    \ tie\u0148 u\u0148ho nie je absencia, ale zdroj."
+  affiliation: SUNY ESF
+  city: Syracuse
+  country: USA
+  hindex: 33
+  scholar: https://scholar.google.com/citations?hl=sk&user=VWKAu9EAAAAJ
+  last_update: '2026-12-13'
+  links:
+  - - web
+    - https://www.esf.edu/faculty/dovciak/index.php
+  img: Martin_Dovciak_size_280px.jpg
+  countryurl: USA
+  fieldurl: lesnicka_ekologia
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesor
+  affiliationurl: SUNY_ESF
+  cityurl: Syracuse
   sexurl: muz
 - name: "Du\u0161an Dr\xE1bik"
   last: Drabik
@@ -13332,32 +13358,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
-- name: "Martin Dov\u010Diak"
-  last: Dovciak
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "lesn\xEDcka ekol\xF3gia"
-  pribeh: "Lesn\xFA ekol\xF3giu svetla a podrastu meria v New Yorku aj v Karpatoch:\
-    \ tie\u0148 u\u0148ho nie je absencia, ale zdroj."
-  affiliation: SUNY ESF
-  city: Syracuse
-  country: USA
-  hindex: 32
-  scholar: https://scholar.google.com/citations?hl=sk&user=VWKAu9EAAAAJ
-  last_update: '2026-08-29'
-  links:
-  - - web
-    - https://www.esf.edu/faculty/dovciak/index.php
-  img: Martin_Dovciak_size_280px.jpg
-  countryurl: USA
-  fieldurl: lesnicka_ekologia
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: profesor
-  affiliationurl: SUNY_ESF
-  cityurl: Syracuse
-  sexurl: muz
 - name: "Juraj Farka\u0161"
   last: Farkas
   year: '1977'
@@ -13784,6 +13784,40 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Kosice
   sexurl: zena
+- name: "Patrik Mr\xE1z"
+  last: Mraz
+  year: 1971
+  sex: "mu\u017E"
+  position: docent
+  field: "evolu\u010Dn\xE1 biol\xF3gia rastl\xEDn"
+  pribeh: "Narodil sa v roku 1971. Magistersk\xE9 \u0161t\xFAdium fyziol\xF3gie a\
+    \ genetiky rastl\xEDn absolvoval v roku 1995 na Univerzite Pavla Jozefa \u0160\
+    af\xE1rika v Ko\u0161iciach. PhD. v botanike z\xEDskal v roku 2003 v \xDAstave\
+    \ botaniky v Bratislave. Na Karlovej univerzite v Prahe p\xF4sob\xED ako docent\
+    \ a ved\xFAci kur\xE1tor herb\xE1rov\xFDch zbierok a venuje sa evolu\u010Dnej\
+    \ biol\xF3gii rastl\xEDn, najm\xE4 polyploidii a apomixii."
+  affiliation: Univerzita Karlova
+  city: Praha
+  country: "\u010Cesko"
+  hindex: 32
+  scholar: https://scholar.google.com/citations?user=sKtNMnoAAAAJ
+  last_update: '2026-12-13'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-1415-070X
+  - - web
+    - https://botany.natur.cuni.cz/mraz/
+  - - "\u017Eivotopis"
+    - https://botany.natur.cuni.cz/mraz/#cv
+  img: Patrik_Mraz_size_280px.jpg
+  countryurl: Cesko
+  fieldurl: evolucna_biologia_rastlin
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: docent
+  affiliationurl: Univerzita_Karlova
+  cityurl: Praha
+  sexurl: muz
 - name: "Daniela Reh\xE1kov\xE1"
   last: Rehakova
   year: 1955
@@ -14446,6 +14480,39 @@
   affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
   sexurl: zena
+- name: Milan Kubiatko
+  last: Kubiatko
+  year: 1981
+  sex: "mu\u017E"
+  position: docent
+  field: "didaktika biol\xF3gie"
+  pribeh: "Rod\xE1k z \u010Cadce, biol\xF3giu a jej didaktiku vy\u0161tudoval na PriF\
+    \ UK. V Opave sk\xFAma, pre\u010Do si \u017Eiaci o zvierat\xE1ch pam\xE4taj\xFA\
+    \ m\xFDty dlh\u0161ie ne\u017E fakty."
+  affiliation: "Slezsk\xE1 univerzita v Opave"
+  city: Opava
+  country: "\u010Cesko"
+  hindex: 31
+  scholar: https://scholar.google.com/citations?user=i4A0dEcAAAAJ
+  last_update: '2026-12-13'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-4343-9609
+  - - web
+    - http://www.kubiatko.eu/
+  - - "\u017Eivotopis"
+    - files/cv_Milan_Kubiatko.pdf
+  img: Milan_Kubiatko_size_280px.jpg
+  countryurl: Cesko
+  fieldurl: didaktika_biologie
+  area: "spolo\u010Densk\xE9 vedy"
+  areaurl: spolocenske_vedy
+  area2: "biol\xF3gia"
+  area2url: biologia
+  positionurl: docent
+  affiliationurl: Slezska_univerzita_v_Opave
+  cityurl: Opava
+  sexurl: muz
 - name: "\u013Dubom\xEDr Lichner"
   last: Lichner
   year: 1949
@@ -14558,40 +14625,6 @@
   positionurl: odborny_asistent
   affiliationurl: University_of_Fribourg
   cityurl: Fribourg
-  sexurl: muz
-- name: "Patrik Mr\xE1z"
-  last: Mraz
-  year: 1971
-  sex: "mu\u017E"
-  position: docent
-  field: "evolu\u010Dn\xE1 biol\xF3gia rastl\xEDn"
-  pribeh: "Narodil sa v roku 1971. Magistersk\xE9 \u0161t\xFAdium fyziol\xF3gie a\
-    \ genetiky rastl\xEDn absolvoval v roku 1995 na Univerzite Pavla Jozefa \u0160\
-    af\xE1rika v Ko\u0161iciach. PhD. v botanike z\xEDskal v roku 2003 v \xDAstave\
-    \ botaniky v Bratislave. Na Karlovej univerzite v Prahe p\xF4sob\xED ako docent\
-    \ a ved\xFAci kur\xE1tor herb\xE1rov\xFDch zbierok a venuje sa evolu\u010Dnej\
-    \ biol\xF3gii rastl\xEDn, najm\xE4 polyploidii a apomixii."
-  affiliation: Univerzita Karlova
-  city: Praha
-  country: "\u010Cesko"
-  hindex: 31
-  scholar: https://scholar.google.com/citations?user=sKtNMnoAAAAJ
-  last_update: '2026-11-17'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-1415-070X
-  - - web
-    - https://botany.natur.cuni.cz/mraz/
-  - - "\u017Eivotopis"
-    - https://botany.natur.cuni.cz/mraz/#cv
-  img: Patrik_Mraz_size_280px.jpg
-  countryurl: Cesko
-  fieldurl: evolucna_biologia_rastlin
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: docent
-  affiliationurl: Univerzita_Karlova
-  cityurl: Praha
   sexurl: muz
 - name: Marek Petrik
   last: Petrik
@@ -15328,39 +15361,6 @@
   positionurl: profesor
   affiliationurl: Lepage_Research_Institute
   cityurl: Presov
-  sexurl: muz
-- name: Milan Kubiatko
-  last: Kubiatko
-  year: 1981
-  sex: "mu\u017E"
-  position: docent
-  field: "didaktika biol\xF3gie"
-  pribeh: "Rod\xE1k z \u010Cadce, biol\xF3giu a jej didaktiku vy\u0161tudoval na PriF\
-    \ UK. V Opave sk\xFAma, pre\u010Do si \u017Eiaci o zvierat\xE1ch pam\xE4taj\xFA\
-    \ m\xFDty dlh\u0161ie ne\u017E fakty."
-  affiliation: "Slezsk\xE1 univerzita v Opave"
-  city: Opava
-  country: "\u010Cesko"
-  hindex: 30
-  scholar: https://scholar.google.com/citations?user=i4A0dEcAAAAJ
-  last_update: '2026-10-13'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-4343-9609
-  - - web
-    - http://www.kubiatko.eu/
-  - - "\u017Eivotopis"
-    - files/cv_Milan_Kubiatko.pdf
-  img: Milan_Kubiatko_size_280px.jpg
-  countryurl: Cesko
-  fieldurl: didaktika_biologie
-  area: "spolo\u010Densk\xE9 vedy"
-  areaurl: spolocenske_vedy
-  area2: "biol\xF3gia"
-  area2url: biologia
-  positionurl: docent
-  affiliationurl: Slezska_univerzita_v_Opave
-  cityurl: Opava
   sexurl: muz
 - name: Peter Lichard
   last: Lichard
