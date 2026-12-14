@@ -14480,6 +14480,37 @@
   affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
   sexurl: zena
+- name: "Michal Koz\xE1nek"
+  last: Kozanek
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "ortop\xE9dia chodidla a \u010Dlenka"
+  pribeh: "Rod\xE1k zo Slovenska, medic\xEDnu aj PhD. vy\u0161tudoval na Univerzite\
+    \ Komensk\xE9ho v Bratislave. V Bostone absolvoval postdoktorandsk\xFA v\xFDskumn\xFA\
+    \ st\xE1\u017E z biomechaniky na Harvard Medical School, kde ukon\u010Dil aj rezident\xFA\
+    ru z ortopedickej chirurgie, a bol hlavn\xFDm rezidentom ortopedickej chirurgie\
+    \ v Massachusetts General Hospital. P\xF4sob\xED v ThedaCare Orthopedic Care v\
+    \ Appletone v americkom \u0161t\xE1te Wisconsin a \u0161pecializuje sa na ochorenia\
+    \ a \xFArazy chodidla a \u010Dlenka."
+  affiliation: ThedaCare Orthopedic Care
+  city: Appleton
+  country: USA
+  hindex: 31
+  scholar: https://scholar.google.com/citations?user=gO90GHkAAAAJ
+  last_update: '2026-12-14'
+  links:
+  - - web
+    - https://directory.thedacare.org/provider/michal-kozanek-md-phd
+  img: Michal_Kozanek_size_280px.jpg
+  countryurl: USA
+  fieldurl: ortopedia_chodidla_a_clenka
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: vedec
+  affiliationurl: ThedaCare_Orthopedic_Care
+  cityurl: Appleton
+  sexurl: muz
 - name: Milan Kubiatko
   last: Kubiatko
   year: 1981
