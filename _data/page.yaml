@@ -54,7 +54,7 @@ hindex:
 - 54
 - 50
 - 30
-- 74
+- 75
 - 48
 - 36
 - 35
@@ -176,7 +176,7 @@ hindex:
 - 34
 - 33
 - 56
-- 53
+- 54
 - 56
 - 39
 - 59
@@ -824,7 +824,7 @@ fields:
   - 37
   - 47
   - 30
-  - 74
+  - 75
   - 35
   - 31
   - 30
@@ -839,7 +839,7 @@ fields:
   - 46
   - 69
   - 56
-  - 53
+  - 54
   - 56
   - 59
   - 33
@@ -1096,9 +1096,9 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \ fyzika',area:'fyzika'},{x:1962,y:76,name:'Pavol Bauer',id:'Bauer:Holandsko:Delft_University_of_Technology:Delft:profesor:elektronika:muz',field:'elektronika',area:'in\u017E\
   inierstvo'},{x:1980,y:76,name:'Marek Majdan',id:'Majdan:Slovensko:Trnavska_univerzita:Trnava:docent:epidemiologia:muz',field:'epidemiol\xF3\
   gia',area:'medic\xEDna'},{x:1961,y:76,name:'Silvia Pastorekov\xE1',id:'Pastorekova:Slovensko:Slovenska_akademia_vied:Bratislava:profesorka:onkologia:zena',field:'onkol\xF3\
-  gia',area:'medic\xEDna'},{x:1938,y:74,name:'Vladim\xEDr Bencko',id:'Bencko:Cesko:Univerzita_Karlova:Praha:profesor:hygiena_a_epidemiologia:muz',field:'hygiena\
-  \ a epidemiol\xF3gia',area:'medic\xEDna'},{x:1967,y:74,name:'Jaroslav Fabi\xE1n',id:'Fabian:Nemecko:University_of_Regensburg:Regensburg:profesor:kvantova_fyzika:muz',field:'kvantov\xE1\
-  \ fyzika',area:'fyzika'},{x:1993,y:74,name:'Peter \u0160vihra',id:'Svihra:Svajciarsko:CERN:Zeneva:vedec:subjadrova_fyzika:muz',field:'subjadrov\xE1\
+  gia',area:'medic\xEDna'},{x:1967,y:75,name:'Jaroslav Fabi\xE1n',id:'Fabian:Nemecko:University_of_Regensburg:Regensburg:profesor:kvantova_fyzika:muz',field:'kvantov\xE1\
+  \ fyzika',area:'fyzika'},{x:1938,y:74,name:'Vladim\xEDr Bencko',id:'Bencko:Cesko:Univerzita_Karlova:Praha:profesor:hygiena_a_epidemiologia:muz',field:'hygiena\
+  \ a epidemiol\xF3gia',area:'medic\xEDna'},{x:1993,y:74,name:'Peter \u0160vihra',id:'Svihra:Svajciarsko:CERN:Zeneva:vedec:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1967,y:73,name:'Pavel Cheben',id:'Cheben:Kanada:National_Research_Council:Ottawa:principal_research_officer:optika_a_fotonika:muz',field:'optika\
   \ a fotonika',area:'fyzika'},{x:1965,y:72,name:'Ervin Fodor',id:'Fodor:Velka_Britania:University_of_Oxford:Oxford:profesor:virologia:muz',field:'virol\xF3\
   gia',area:'medic\xEDna'},{x:1949,y:71,name:'Imrich Chlamt\xE1\u010D',id:'Chlamtac:Belgicko:European_Alliance_for_Innovation:Gent:prezident:telekomunikacie:muz',field:'telekomunik\xE1\
@@ -1145,14 +1145,14 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \ jazyky',area:'informatika'},{x:1956,y:55,name:'Jana Madejov\xE1',id:'Madejova:Slovensko:Slovenska_akademia_vied:Bratislava:vedkyna:ilove_mineraly:zena',field:'\xED\
   lov\xE9 miner\xE1ly',area:'ch\xE9mia'},{x:1950,y:54,name:'Roman Bo\u010Da',id:'Boca:Slovensko:Univerzita_svateho_Cyrila_a_Metoda_v_Trnave:Trnava:profesor:anorganicka_chemia:muz',field:'anorganick\xE1\
   \ ch\xE9mia',area:'ch\xE9mia'},{x:1952,y:54,name:'J\xE1n Dusza',id:'Dusza:Slovensko:Slovenska_akademia_vied:Kosice:profesor:nanomaterialy:muz',field:'nanomateri\xE1\
-  ly',area:'materi\xE1ly'},{x:1972,y:54,name:'J\xE1n Tk\xE1\u010D',id:'Tkac:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:biosenzory:muz',field:'biosenzory',area:'biol\xF3\
+  ly',area:'materi\xE1ly'},{x:1975,y:54,name:'J\xE1n Min\xE1r',id:'Minar:Cesko:Zapadoceska_univerzita_v_Plzni:Plzen:profesor:fyzika_pevnych_latok:muz',field:'fyzika\
+  \ pevn\xFDch l\xE1tok',area:'fyzika'},{x:1972,y:54,name:'J\xE1n Tk\xE1\u010D',id:'Tkac:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:biosenzory:muz',field:'biosenzory',area:'biol\xF3\
   gia'},{x:1969,y:53,name:'Bibiana Bielekov\xE1',id:'Bielekova:USA:National_Institutes_of_Health:Bethesda:vedkyna:neuroimunologia:zena',field:'neuroimunol\xF3\
   gia',area:'medic\xEDna'},{x:1976,y:53,name:'Boris Klempa',id:'Klempa:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:virologia:muz',field:'virol\xF3\
   gia',area:'medic\xEDna'},{x:1972,y:53,name:'Tom\xE1\u0161 Klie\u0161tik',id:'Kliestik:Slovensko:Zilinska_univerzita:Zilina:profesor:financny_manazment:muz',field:'finan\u010D\
   n\xFD mana\u017Ement',area:'ekon\xF3mia a mana\u017Ement'},{x:1959,y:53,name:'Karol\
   \ Marhold',id:'Marhold:Slovensko:Slovenska_akademia_vied:Bratislava:profesor:botanika:muz',field:'botanika',area:'biol\xF3\
-  gia'},{x:1975,y:53,name:'J\xE1n Min\xE1r',id:'Minar:Cesko:Zapadoceska_univerzita_v_Plzni:Plzen:profesor:fyzika_pevnych_latok:muz',field:'fyzika\
-  \ pevn\xFDch l\xE1tok',area:'fyzika'},{x:1961,y:53,name:'Imre P\xE1pai',id:'Papai:Madarsko:HUN-REN_Research_Centre_for_Natural_Sciences:Budapest:veduci_skupiny:teoreticka_chemia:muz',field:'teoretick\xE1\
+  gia'},{x:1961,y:53,name:'Imre P\xE1pai',id:'Papai:Madarsko:HUN-REN_Research_Centre_for_Natural_Sciences:Budapest:veduci_skupiny:teoreticka_chemia:muz',field:'teoretick\xE1\
   \ ch\xE9mia',area:'ch\xE9mia'},{x:1971,y:53,name:'Ladislav Timu\u013E\xE1k',id:'Timulak:Irsko:Trinity_College_Dublin:Dublin:profesor:psychologia:muz',field:'psychol\xF3\
   gia',area:'spolo\u010Densk\xE9 vedy'},{x:1958,y:52,name:'Vlasta Brezov\xE1',id:'Brezova:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesorka:fyzikalna_chemia:zena',field:'fyzik\xE1\
   lna ch\xE9mia',area:'ch\xE9mia'},{x:1946,y:52,name:'Pavol Hell',id:'Hell:Kanada:Simon_Fraser_University:Burnaby:profesor:grafove_algoritmy:muz',field:'grafov\xE9\
@@ -3718,7 +3718,7 @@ conn_areas:
   - &id428
     name: "Jaroslav Fabi\xE1n"
     last: Fabian
-    hindex: 74
+    hindex: 75
     field: "kvantov\xE1 fyzika"
     area: fyzika
     affiliation: University of Regensburg
@@ -3958,7 +3958,7 @@ conn_areas:
   - &id418
     name: "J\xE1n Min\xE1r"
     last: Minar
-    hindex: 53
+    hindex: 54
     field: "fyzika pevn\xFDch l\xE1tok"
     area: fyzika
     affiliation: "Z\xE1pado\u010Desk\xE1 univerzita v Plzni"

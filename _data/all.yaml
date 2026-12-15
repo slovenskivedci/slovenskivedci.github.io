@@ -1050,6 +1050,35 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
+- name: "Jaroslav Fabi\xE1n"
+  last: Fabian
+  year: 1967
+  sex: "mu\u017E"
+  position: profesor
+  field: "kvantov\xE1 fyzika"
+  pribeh: "Kvantov\xE9 spiny v materi\xE1loch po\u010D\xEDta tak, aby sa z te\xF3\
+    rie stala mapa pre experiment v Regensburgu."
+  affiliation: University of Regensburg
+  city: Regensburg
+  country: Nemecko
+  hindex: 75
+  scholar: https://scholar.google.de/citations?user=bNu69CcAAAAJ&amp;hl=en
+  last_update: '2026-12-14'
+  links:
+  - - web
+    - http://www.physik.uni-regensburg.de/forschung/fabian/
+  - - "\u017Eivotopis"
+    - http://www.physik.uni-regensburg.de/forschung/fabian/pages/mainframes/people/JaroslavFabian/resume.pdf
+  img: Jaroslav_Fabian_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Nemecko
+  fieldurl: kvantova_fyzika
+  area: fyzika
+  areaurl: fyzika
+  positionurl: profesor
+  affiliationurl: University_of_Regensburg
+  cityurl: Regensburg
+  sexurl: muz
 - name: "Vladim\xEDr Bencko"
   last: Bencko
   year: '1938'
@@ -1088,35 +1117,6 @@
   positionurl: profesor
   affiliationurl: Univerzita_Karlova
   cityurl: Praha
-  sexurl: muz
-- name: "Jaroslav Fabi\xE1n"
-  last: Fabian
-  year: 1967
-  sex: "mu\u017E"
-  position: profesor
-  field: "kvantov\xE1 fyzika"
-  pribeh: "Kvantov\xE9 spiny v materi\xE1loch po\u010D\xEDta tak, aby sa z te\xF3\
-    rie stala mapa pre experiment v Regensburgu."
-  affiliation: University of Regensburg
-  city: Regensburg
-  country: Nemecko
-  hindex: 74
-  scholar: https://scholar.google.de/citations?user=bNu69CcAAAAJ&amp;hl=en
-  last_update: '2026-11-12'
-  links:
-  - - web
-    - http://www.physik.uni-regensburg.de/forschung/fabian/
-  - - "\u017Eivotopis"
-    - http://www.physik.uni-regensburg.de/forschung/fabian/pages/mainframes/people/JaroslavFabian/resume.pdf
-  img: Jaroslav_Fabian_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Nemecko
-  fieldurl: kvantova_fyzika
-  area: fyzika
-  areaurl: fyzika
-  positionurl: profesor
-  affiliationurl: University_of_Regensburg
-  cityurl: Regensburg
   sexurl: muz
 - name: "Jarom\xEDr Pastorek"
   last: Pastorek
@@ -3465,6 +3465,37 @@
   affiliationurl: Research_and_Development_Services
   cityurl: Brno
   sexurl: muz
+- name: "J\xE1n Min\xE1r"
+  last: Minar
+  year: 1975
+  sex: "mu\u017E"
+  position: profesor
+  field: "fyzika pevn\xFDch l\xE1tok"
+  pribeh: "V Plzni po\u010D\xEDta fotoemisiu: elektr\xF3n, ktor\xFD od\xEDde z povrchu,\
+    \ zanech\xE1 vizitku p\xE1sovej \u0161trukt\xFAry."
+  affiliation: "Z\xE1pado\u010Desk\xE1 univerzita v Plzni"
+  city: "Plze\u0148"
+  country: "\u010Cesko"
+  hindex: 54
+  scholar: https://scholar.google.com/citations?user=EZ8YetQAAAAJ&amp;hl=en
+  last_update: '2026-12-14'
+  links:
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jan-Minar
+  - - web
+    - https://cedam.ntc.zcu.cz/cz/kontakt.html
+  - - "\u017Eivotopis"
+    - files/cv_Jan_Minar_2022.pdf
+  img: Jan_Minar_size_280px.jpeg
+  update_status: UPDATED
+  countryurl: Cesko
+  fieldurl: fyzika_pevnych_latok
+  area: fyzika
+  areaurl: fyzika
+  positionurl: profesor
+  affiliationurl: Zapadoceska_univerzita_v_Plzni
+  cityurl: Plzen
+  sexurl: muz
 - name: "J\xE1n Tk\xE1\u010D"
   last: Tkac
   year: 1972
@@ -3803,37 +3834,6 @@
   positionurl: profesor
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
-  sexurl: muz
-- name: "J\xE1n Min\xE1r"
-  last: Minar
-  year: 1975
-  sex: "mu\u017E"
-  position: profesor
-  field: "fyzika pevn\xFDch l\xE1tok"
-  pribeh: "V Plzni po\u010D\xEDta fotoemisiu: elektr\xF3n, ktor\xFD od\xEDde z povrchu,\
-    \ zanech\xE1 vizitku p\xE1sovej \u0161trukt\xFAry."
-  affiliation: "Z\xE1pado\u010Desk\xE1 univerzita v Plzni"
-  city: "Plze\u0148"
-  country: "\u010Cesko"
-  hindex: 53
-  scholar: https://scholar.google.com/citations?user=EZ8YetQAAAAJ&amp;hl=en
-  last_update: '2026-08-25'
-  links:
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jan-Minar
-  - - web
-    - https://cedam.ntc.zcu.cz/cz/kontakt.html
-  - - "\u017Eivotopis"
-    - files/cv_Jan_Minar_2022.pdf
-  img: Jan_Minar_size_280px.jpeg
-  update_status: UPDATED
-  countryurl: Cesko
-  fieldurl: fyzika_pevnych_latok
-  area: fyzika
-  areaurl: fyzika
-  positionurl: profesor
-  affiliationurl: Zapadoceska_univerzita_v_Plzni
-  cityurl: Plzen
   sexurl: muz
 - name: "Imre P\xE1pai"
   last: Papai
