@@ -324,9 +324,9 @@
   affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
   city: "Pre\u0161ov"
   country: Slovensko
-  hindex: 107
+  hindex: 108
   scholar: https://scholar.google.com/citations?user=23BQNfIAAAAJ
-  last_update: '2026-11-16'
+  last_update: '2026-12-16'
   links:
   - - web
     - https://kyb.fei.tuke.sk/laboratoria/ludia/jadlovsk2.php
@@ -1567,6 +1567,47 @@
   affiliationurl: Medical_University_of_Vienna
   cityurl: Vieden
   sexurl: muz
+- name: Pavel Povinec
+  last: Povinec
+  year: 1942
+  sex: "mu\u017E"
+  position: profesor
+  field: "jadrov\xE1 fyzika"
+  pribeh: "R\xE1dionuklidy v oce\xE1ne, vzduchu aj po hav\xE1ri\xE1ch meria tak, \u017E\
+    e aj stopa c\xE9zia dostane pas, d\xE1tum a pokojn\xFD v\xFDklad."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 69
+  scholar: https://scholar.google.com/citations?hl=en&amp;user=o8DYjGMAAAAJ
+  last_update: '2026-12-16'
+  links:
+  - - academia.edu
+    - https://comeniusuniversity.academia.edu/PavelPovinec
+  - - ESET Science Award
+    - https://www.esetscienceaward.sk/sk/finalisti/pavel-povinec
+  - - LinkedIn
+    - https://www.linkedin.com/in/pavel-povinec-81809227/?originalSubdomain=sk
+  - - orcid
+    - https://orcid.org/0000-0003-0275-794X
+  - - prabook
+    - https://prabook.com/web/pavel_peter.povinec/184236
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Pavel_Povinec
+  - - "\u017Eivotopis"
+    - https://uniba.sk/fileadmin/ruk/ovv/2014/141112_Profesorska_prednaska_o_Fukusime-CV_Povinec.pdf
+  img: Pavel_Povinec_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: jadrova_fyzika
+  area: fyzika
+  areaurl: fyzika
+  area2: geovedy
+  area2url: geovedy
+  positionurl: profesor
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: muz
 - name: Peter Kubatka
   last: Kubatka
   year: 1973
@@ -1601,47 +1642,6 @@
   fieldurl: onkologia
   area: "medic\xEDna"
   areaurl: medicina
-  positionurl: profesor
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
-  sexurl: muz
-- name: Pavel Povinec
-  last: Povinec
-  year: 1942
-  sex: "mu\u017E"
-  position: profesor
-  field: "jadrov\xE1 fyzika"
-  pribeh: "R\xE1dionuklidy v oce\xE1ne, vzduchu aj po hav\xE1ri\xE1ch meria tak, \u017E\
-    e aj stopa c\xE9zia dostane pas, d\xE1tum a pokojn\xFD v\xFDklad."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 68
-  scholar: https://scholar.google.com/citations?hl=en&amp;user=o8DYjGMAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - academia.edu
-    - https://comeniusuniversity.academia.edu/PavelPovinec
-  - - ESET Science Award
-    - https://www.esetscienceaward.sk/sk/finalisti/pavel-povinec
-  - - LinkedIn
-    - https://www.linkedin.com/in/pavel-povinec-81809227/?originalSubdomain=sk
-  - - orcid
-    - https://orcid.org/0000-0003-0275-794X
-  - - prabook
-    - https://prabook.com/web/pavel_peter.povinec/184236
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Pavel_Povinec
-  - - "\u017Eivotopis"
-    - https://uniba.sk/fileadmin/ruk/ovv/2014/141112_Profesorska_prednaska_o_Fukusime-CV_Povinec.pdf
-  img: Pavel_Povinec_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: jadrova_fyzika
-  area: fyzika
-  areaurl: fyzika
-  area2: geovedy
-  area2url: geovedy
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
@@ -2224,6 +2224,46 @@
   affiliationurl: University_of_Minnesota
   cityurl: Minneapolis
   sexurl: zena
+- name: "Milo\u0161 T\xF3th"
+  last: Toth
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: nanooptika
+  pribeh: "V Sydney kresl\xED nanooptiku elektr\xF3nov\xFDm l\xFA\u010Dom: svetlo\
+    \ u\u0148ho posl\xFAcha \u0161abl\xF3ny men\u0161ie, ne\u017E si vie predstavi\u0165\
+    \ oko."
+  affiliation: University of Technology Sydney
+  city: Sydney
+  country: "Austr\xE1lia"
+  hindex: 60
+  scholar: https://scholar.google.com/citations?hl=en&user=OMBz3bIAAAAJ
+  last_update: '2026-12-16'
+  links:
+  - - omicsonline
+    - https://biography.omicsonline.org/australia/university-of-technology-sydney/milos-toth-974580
+  - - orcid
+    - https://orcid.org/0000-0003-1564-4899
+  - - ResearchGate
+    - https://www.researchgate.net/scientific-contributions/Milos-Toth-10585893
+  - - TMOS
+    - https://tmos.org.au/team/cis/
+  - - UTS
+    - https://profiles.uts.edu.au/Milos.Toth
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/B-5917-2013
+  img: Milos_Toth_size_280px.png
+  update_status: UPDATED
+  countryurl: Australia
+  fieldurl: nanooptika
+  area: fyzika
+  areaurl: fyzika
+  area2: "materi\xE1ly"
+  area2url: materialy
+  positionurl: profesor
+  affiliationurl: University_of_Technology_Sydney
+  cityurl: Sydney
+  sexurl: muz
 - name: "Jozef Adam\u010D\xEDk"
   last: Adamcik
   year: null
@@ -2357,46 +2397,6 @@
   positionurl: profesor
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
-  sexurl: muz
-- name: "Milo\u0161 T\xF3th"
-  last: Toth
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: nanooptika
-  pribeh: "V Sydney kresl\xED nanooptiku elektr\xF3nov\xFDm l\xFA\u010Dom: svetlo\
-    \ u\u0148ho posl\xFAcha \u0161abl\xF3ny men\u0161ie, ne\u017E si vie predstavi\u0165\
-    \ oko."
-  affiliation: University of Technology Sydney
-  city: Sydney
-  country: "Austr\xE1lia"
-  hindex: 59
-  scholar: https://scholar.google.com/citations?hl=en&user=OMBz3bIAAAAJ
-  last_update: '2026-10-18'
-  links:
-  - - omicsonline
-    - https://biography.omicsonline.org/australia/university-of-technology-sydney/milos-toth-974580
-  - - orcid
-    - https://orcid.org/0000-0003-1564-4899
-  - - ResearchGate
-    - https://www.researchgate.net/scientific-contributions/Milos-Toth-10585893
-  - - TMOS
-    - https://tmos.org.au/team/cis/
-  - - UTS
-    - https://profiles.uts.edu.au/Milos.Toth
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/B-5917-2013
-  img: Milos_Toth_size_280px.png
-  update_status: UPDATED
-  countryurl: Australia
-  fieldurl: nanooptika
-  area: fyzika
-  areaurl: fyzika
-  area2: "materi\xE1ly"
-  area2url: materialy
-  positionurl: profesor
-  affiliationurl: University_of_Technology_Sydney
-  cityurl: Sydney
   sexurl: muz
 - name: "Be\xE1ta Gavurov\xE1"
   last: Gavurova
@@ -3667,6 +3667,46 @@
   affiliationurl: University_of_Zurich
   cityurl: Zurich
   sexurl: muz
+- name: "Vlasta Brezov\xE1"
+  last: Brezova
+  year: 1958
+  sex: "\u017Eena"
+  position: profesorka
+  field: "fyzik\xE1lna ch\xE9mia"
+  pribeh: "Vo\u013En\xE9 radik\xE1ly chyt\xE1 do siete elektr\xF3novej paramagnetickej\
+    \ rezonancie: fyzik\xE1lna ch\xE9mia s detekt\xEDvnou lampou na nesp\xE1ren\xFD\
+    \ elektr\xF3n."
+  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
+  city: Bratislava
+  country: Slovensko
+  hindex: 53
+  scholar: https://scholar.google.co.uk/citations?user=kKciUuQAAAAJ&hl=en&oi=ao
+  last_update: '2026-12-16'
+  links:
+  - - learned.sk
+    - https://www.learned.sk/prof-ing-vlasta-brezova-drsc/
+  - - orcid
+    - https://orcid.org/0000-0002-5368-0498
+  - - ResearchGate
+    - https://www.researchgate.net/scientific-contributions/Vlasta-Brezova-9796750/publications/2
+  - - Semantic Scholar
+    - https://www.semanticscholar.org/author/V.-Brezov%C3%A1/3575770
+  - - STU
+    - https://www.fchpt.stuba.sk/english/institutes-and-departments/institute-of-physical-chemistry-and-chemical-physics/department-of-physical-chemistry/staff.html?page_id=3970
+  - - "STU \u2013 oddelenie"
+    - https://ufchchf.fchpt.stuba.sk/en/people/academics/7-vlasta-brezova
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/AAD-1928-2019
+  img: Vlasta_Brezova_400_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: fyzikalna_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: profesorka
+  affiliationurl: Slovenska_technicka_univerzita
+  cityurl: Bratislava
+  sexurl: zena
 - name: "Du\u0161an Hesek"
   last: Hesek
   year: ''
@@ -3974,46 +4014,6 @@
   positionurl: docentka
   affiliationurl: University_of_Western_Ontario
   cityurl: London
-  sexurl: zena
-- name: "Vlasta Brezov\xE1"
-  last: Brezova
-  year: 1958
-  sex: "\u017Eena"
-  position: profesorka
-  field: "fyzik\xE1lna ch\xE9mia"
-  pribeh: "Vo\u013En\xE9 radik\xE1ly chyt\xE1 do siete elektr\xF3novej paramagnetickej\
-    \ rezonancie: fyzik\xE1lna ch\xE9mia s detekt\xEDvnou lampou na nesp\xE1ren\xFD\
-    \ elektr\xF3n."
-  affiliation: "Slovensk\xE1 technick\xE1 univerzita"
-  city: Bratislava
-  country: Slovensko
-  hindex: 52
-  scholar: https://scholar.google.co.uk/citations?user=kKciUuQAAAAJ&hl=en&oi=ao
-  last_update: '2026-08-25'
-  links:
-  - - learned.sk
-    - https://www.learned.sk/prof-ing-vlasta-brezova-drsc/
-  - - orcid
-    - https://orcid.org/0000-0002-5368-0498
-  - - ResearchGate
-    - https://www.researchgate.net/scientific-contributions/Vlasta-Brezova-9796750/publications/2
-  - - Semantic Scholar
-    - https://www.semanticscholar.org/author/V.-Brezov%C3%A1/3575770
-  - - STU
-    - https://www.fchpt.stuba.sk/english/institutes-and-departments/institute-of-physical-chemistry-and-chemical-physics/department-of-physical-chemistry/staff.html?page_id=3970
-  - - "STU \u2013 oddelenie"
-    - https://ufchchf.fchpt.stuba.sk/en/people/academics/7-vlasta-brezova
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/AAD-1928-2019
-  img: Vlasta_Brezova_400_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: fyzikalna_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: profesorka
-  affiliationurl: Slovenska_technicka_univerzita
-  cityurl: Bratislava
   sexurl: zena
 - name: Pavol Hell
   last: Hell
@@ -5651,6 +5651,41 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: Pavel Ciaian
+  last: Ciaian
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "po\u013Enohospod\xE1rska ekon\xF3mia"
+  pribeh: "Po\u013Enohospod\xE1rsku politiku E\xDA preklad\xE1 do rovn\xEDc, aby dot\xE1\
+    cia prestala by\u0165 zahmlen\xE1 folkl\xF3rom."
+  affiliation: "Eur\xF3pska komisia"
+  city: Sevilla
+  country: "\u0160panielsko"
+  hindex: 46
+  scholar: https://scholar.google.sk/citations?user=s_AVnN0AAAAJ&hl=en
+  last_update: '2026-12-16'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0003-2405-5850
+  - - RePEc
+    - https://ideas.repec.org/e/pci158.html
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Pavel_Ciaian
+  - - web
+    - https://ciaian.szm.sk/
+  - - "\u017Eivotopis"
+    - https://ciaian.szm.sk/EXP.html
+  img: Pavel_Ciaian_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Spanielsko
+  fieldurl: polnohospodarska_ekonomia
+  area: "ekon\xF3mia a mana\u017Ement"
+  areaurl: ekonomia_a_manazment
+  positionurl: vedec
+  affiliationurl: Europska_komisia
+  cityurl: Sevilla
+  sexurl: muz
 - name: Miroslav Grmela
   last: Grmela
   year: 1939
@@ -5960,41 +5995,6 @@
   affiliationurl: University_of_Natural_Resources_and_Life_Sciences
   cityurl: Vieden
   sexurl: muz
-- name: Pavel Ciaian
-  last: Ciaian
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "po\u013Enohospod\xE1rska ekon\xF3mia"
-  pribeh: "Po\u013Enohospod\xE1rsku politiku E\xDA preklad\xE1 do rovn\xEDc, aby dot\xE1\
-    cia prestala by\u0165 zahmlen\xE1 folkl\xF3rom."
-  affiliation: "Eur\xF3pska komisia"
-  city: Sevilla
-  country: "\u0160panielsko"
-  hindex: 45
-  scholar: https://scholar.google.sk/citations?user=s_AVnN0AAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0003-2405-5850
-  - - RePEc
-    - https://ideas.repec.org/e/pci158.html
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Pavel_Ciaian
-  - - web
-    - https://ciaian.szm.sk/
-  - - "\u017Eivotopis"
-    - https://ciaian.szm.sk/EXP.html
-  img: Pavel_Ciaian_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Spanielsko
-  fieldurl: polnohospodarska_ekonomia
-  area: "ekon\xF3mia a mana\u017Ement"
-  areaurl: ekonomia_a_manazment
-  positionurl: vedec
-  affiliationurl: Europska_komisia
-  cityurl: Sevilla
-  sexurl: muz
 - name: "Radovan Derm\xED\u0161ek"
   last: Dermisek
   year: ''
@@ -6065,6 +6065,38 @@
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
+  sexurl: muz
+- name: "Pavol Juh\xE1s"
+  last: Juhas
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "fyzika nano\u0161trukt\xFAr"
+  pribeh: "Fyzik z FMFI UK a autor programov PDFgui a PDFgetX3, ktor\xE9 z r\xF6ntgenov\xE9\
+    ho rozptylu vy\u010D\xEDtaj\xFA, kde v nano\u010Dasticiach sedia at\xF3my. Dnes\
+    \ v Google Quantum AI u\u010D\xED kvantov\xE9 bity opravova\u0165 si vlastn\xE9\
+    \ chyby."
+  affiliation: Google
+  city: Mountain View
+  country: USA
+  hindex: 45
+  scholar: https://scholar.google.com/citations?user=4OkEb0kAAAAJ
+  last_update: '2026-12-16'
+  links:
+  - - github
+    - https://github.com/pavoljuhas
+  - - orcid
+    - https://orcid.org/0000-0001-8751-4458
+  - - web
+    - https://thebillingegroup.com/pavol-juhas/
+  img: Pavol_Juhas_size_280px.jpg
+  countryurl: USA
+  fieldurl: fyzika_nanostruktur
+  area: fyzika
+  areaurl: fyzika
+  positionurl: vedec
+  affiliationurl: Google
+  cityurl: Mountain_View
   sexurl: muz
 - name: "Peter Kas\xE1k"
   last: Kasak
@@ -6200,6 +6232,37 @@
   affiliationurl: Apple
   cityurl: Seattle
   sexurl: muz
+- name: "\u013Dubica Rauov\xE1"
+  last: Rauova
+  year: ''
+  sex: "\u017Eena"
+  position: docentka
+  field: "hematol\xF3gia"
+  pribeh: "V Philadelphii rozpleta zr\xE1\u017Eanie krvi: hepar\xEDn a protil\xE1\
+    tky u nej prest\xE1vaj\xFA by\u0165 z\xE1hadou urgentn\xE9ho pr\xEDjmu."
+  affiliation: University of Pennsylvania
+  city: Filadelfia
+  country: USA
+  hindex: 45
+  scholar: https://scholar.google.com/citations?user=u4WoWNcAAAAJ&amp;hl=en
+  last_update: '2026-12-16'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0003-1990-3077
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Lubica_Rauova
+  - - web
+    - https://www.med.upenn.edu/apps/faculty/index.php/g275/p6616233
+  img: Lubica_Rauova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: hematologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docentka
+  affiliationurl: University_of_Pennsylvania
+  cityurl: Filadelfia
+  sexurl: zena
 - name: "Vladim\xEDr Zachar"
   last: Zachar
   year: ''
@@ -6324,38 +6387,6 @@
   affiliationurl: Univerzita_Karlova
   cityurl: Praha
   sexurl: muz
-- name: "Pavol Juh\xE1s"
-  last: Juhas
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "fyzika nano\u0161trukt\xFAr"
-  pribeh: "Fyzik z FMFI UK a autor programov PDFgui a PDFgetX3, ktor\xE9 z r\xF6ntgenov\xE9\
-    ho rozptylu vy\u010D\xEDtaj\xFA, kde v nano\u010Dasticiach sedia at\xF3my. Dnes\
-    \ v Google Quantum AI u\u010D\xED kvantov\xE9 bity opravova\u0165 si vlastn\xE9\
-    \ chyby."
-  affiliation: Google
-  city: Mountain View
-  country: USA
-  hindex: 44
-  scholar: https://scholar.google.com/citations?user=4OkEb0kAAAAJ
-  last_update: '2026-10-18'
-  links:
-  - - github
-    - https://github.com/pavoljuhas
-  - - orcid
-    - https://orcid.org/0000-0001-8751-4458
-  - - web
-    - https://thebillingegroup.com/pavol-juhas/
-  img: Pavol_Juhas_size_280px.jpg
-  countryurl: USA
-  fieldurl: fyzika_nanostruktur
-  area: fyzika
-  areaurl: fyzika
-  positionurl: vedec
-  affiliationurl: Google
-  cityurl: Mountain_View
-  sexurl: muz
 - name: "Juraj Kab\xE1t"
   last: Kabat
   year: ''
@@ -6418,37 +6449,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: "\u013Dubica Rauov\xE1"
-  last: Rauova
-  year: ''
-  sex: "\u017Eena"
-  position: docentka
-  field: "hematol\xF3gia"
-  pribeh: "V Philadelphii rozpleta zr\xE1\u017Eanie krvi: hepar\xEDn a protil\xE1\
-    tky u nej prest\xE1vaj\xFA by\u0165 z\xE1hadou urgentn\xE9ho pr\xEDjmu."
-  affiliation: University of Pennsylvania
-  city: Filadelfia
-  country: USA
-  hindex: 44
-  scholar: https://scholar.google.com/citations?user=u4WoWNcAAAAJ&amp;hl=en
-  last_update: '2026-09-13'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0003-1990-3077
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Lubica_Rauova
-  - - web
-    - https://www.med.upenn.edu/apps/faculty/index.php/g275/p6616233
-  img: Lubica_Rauova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: hematologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docentka
-  affiliationurl: University_of_Pennsylvania
-  cityurl: Filadelfia
-  sexurl: zena
 - name: "Pavol Szomol\xE1nyi"
   last: Szomolanyi
   year: 1966
@@ -6599,6 +6599,41 @@
   positionurl: profesor
   affiliationurl: Trencianska_univerzita_Alexandra_Dubceka
   cityurl: Trencin
+  sexurl: muz
+- name: Radovan Herchel
+  last: Herchel
+  year: ''
+  sex: "mu\u017E"
+  position: docent
+  field: "anorganick\xE1 ch\xE9mia"
+  pribeh: "V Olomouci lad\xED polynukle\xE1rne komplexy, k\xFDm sa z magnetizmu nestane\
+    \ dizajn, nie n\xE1hoda."
+  affiliation: "Univerzita Palack\xE9ho v Olomouci"
+  city: Olomouc
+  country: "\u010Cesko"
+  hindex: 43
+  scholar: https://scholar.google.com/citations?user=t_V_OnwAAAAJ
+  last_update: '2026-12-16'
+  links:
+  - - loop
+    - https://loop.frontiersin.org/people/61544/overview
+  - - orcid
+    - https://orcid.org/0000-0001-8262-4666
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Radovan-Herchel
+  - - web
+    - https://www.prf.upol.cz/nc/afc/kontakty/vizitka/empid/22158/
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/B-4339-2008
+  img: Radovan_Herchel_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Cesko
+  fieldurl: anorganicka_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: docent
+  affiliationurl: Univerzita_Palackeho_v_Olomouci
+  cityurl: Olomouc
   sexurl: muz
 - name: "Martin Luk\xE1\u010D"
   last: Lukac
@@ -6847,41 +6882,6 @@
   positionurl: profesor
   affiliationurl: Technicka_univerzita_vo_Zvolene
   cityurl: Zvolen
-  sexurl: muz
-- name: Radovan Herchel
-  last: Herchel
-  year: ''
-  sex: "mu\u017E"
-  position: docent
-  field: "anorganick\xE1 ch\xE9mia"
-  pribeh: "V Olomouci lad\xED polynukle\xE1rne komplexy, k\xFDm sa z magnetizmu nestane\
-    \ dizajn, nie n\xE1hoda."
-  affiliation: "Univerzita Palack\xE9ho v Olomouci"
-  city: Olomouc
-  country: "\u010Cesko"
-  hindex: 42
-  scholar: https://scholar.google.com/citations?user=t_V_OnwAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - loop
-    - https://loop.frontiersin.org/people/61544/overview
-  - - orcid
-    - https://orcid.org/0000-0001-8262-4666
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Radovan-Herchel
-  - - web
-    - https://www.prf.upol.cz/nc/afc/kontakty/vizitka/empid/22158/
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/B-4339-2008
-  img: Radovan_Herchel_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Cesko
-  fieldurl: anorganicka_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: docent
-  affiliationurl: Univerzita_Palackeho_v_Olomouci
-  cityurl: Olomouc
   sexurl: muz
 - name: "Tom\xE1\u0161 Hl\xE1sny"
   last: Hlasny
@@ -11392,6 +11392,34 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: zena
+- name: "Michal Zaja\u010Dek"
+  last: Zajacek
+  year: 1988
+  sex: "mu\u017E"
+  position: docent
+  field: "astrofyzika galaktick\xFDch jadier a \u010Diernych dier"
+  pribeh: "V Brne po\u010D\xEDta, \u010Do robia \u010Dierne diery v jadr\xE1ch galaxi\xED\
+    , ke\u010F si myslia, \u017Ee ich nikto nevid\xED."
+  affiliation: Masarykova univerzita
+  city: Brno
+  country: "\u010Cesko"
+  hindex: 35
+  scholar: https://scholar.google.com/citations?hl=sk&user=z3JOfd0AAAAJ
+  last_update: '2026-12-16'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-6450-1187
+  - - web
+    - https://hea.physics.muni.cz/team/michal_zajacek
+  img: Michal_Zajacek_size_280px.jpg
+  countryurl: Cesko
+  fieldurl: astrofyzika_galaktickych_jadier_a_ciernych_dier
+  area: fyzika
+  areaurl: fyzika
+  positionurl: docent
+  affiliationurl: Masarykova_univerzita
+  cityurl: Brno
+  sexurl: muz
 - name: "Marcel Z\xE1mock\xFD"
   last: Zamocky
   year: ''
@@ -12337,34 +12365,6 @@
   positionurl: docent
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
-  sexurl: muz
-- name: "Michal Zaja\u010Dek"
-  last: Zajacek
-  year: 1988
-  sex: "mu\u017E"
-  position: docent
-  field: "astrofyzika galaktick\xFDch jadier a \u010Diernych dier"
-  pribeh: "V Brne po\u010D\xEDta, \u010Do robia \u010Dierne diery v jadr\xE1ch galaxi\xED\
-    , ke\u010F si myslia, \u017Ee ich nikto nevid\xED."
-  affiliation: Masarykova univerzita
-  city: Brno
-  country: "\u010Cesko"
-  hindex: 34
-  scholar: https://scholar.google.com/citations?hl=sk&user=z3JOfd0AAAAJ
-  last_update: '2026-10-18'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0001-6450-1187
-  - - web
-    - https://hea.physics.muni.cz/team/michal_zajacek
-  img: Michal_Zajacek_size_280px.jpg
-  countryurl: Cesko
-  fieldurl: astrofyzika_galaktickych_jadier_a_ciernych_dier
-  area: fyzika
-  areaurl: fyzika
-  positionurl: docent
-  affiliationurl: Masarykova_univerzita
-  cityurl: Brno
   sexurl: muz
 - name: "\u0160tefan Be\u0148u\u0161"
   last: Benus
@@ -14598,6 +14598,35 @@
   affiliationurl: Slovenska_polnohospodarska_univerzita_v_Nitre
   cityurl: Nitra
   sexurl: muz
+- name: Ivan Luptak
+  last: Luptak
+  year: ''
+  sex: "mu\u017E"
+  position: docent
+  field: "kardiol\xF3gia"
+  pribeh: "Narodil sa na Slovensku. MUDr. aj PhD. z\xEDskal na Univerzite Komensk\xE9\
+    ho v Bratislave. Na Bostonskej univerzite p\xF4sob\xED ako docent medic\xEDny\
+    \ a sk\xFAma energetiku srdcov\xE9ho svalu a mitochondrie."
+  affiliation: Boston University
+  city: Boston
+  country: USA
+  hindex: 31
+  scholar: https://scholar.google.com/citations?user=Z7dFhv8AAAAJ
+  last_update: '2026-12-16'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-7498-7694
+  - - web
+    - https://www.bumc.bu.edu/medicine/profile/ivan-luptak/
+  img: Ivan_Luptak_size_280px.jpg
+  countryurl: USA
+  fieldurl: kardiologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docent
+  affiliationurl: Boston_University
+  cityurl: Boston
+  sexurl: muz
 - name: "Eva Majkov\xE1"
   last: Majkova
   year: 1950
@@ -14653,6 +14682,35 @@
   positionurl: odborny_asistent
   affiliationurl: University_of_Fribourg
   cityurl: Fribourg
+  sexurl: muz
+- name: "Miroslav Medve\u010F"
+  last: Medved
+  year: ''
+  sex: "mu\u017E"
+  position: docent
+  field: "v\xFDpo\u010Dtov\xE1 ch\xE9mia"
+  pribeh: "Fyzik\xE1lnu ch\xE9miu vy\u0161tudoval na PriF UK. V Banskej Bystrici po\u010D\
+    \xEDta, ako molekuly reaguj\xFA na svetlo a ako z nich postavi\u0165 molekulov\xE9\
+    \ prep\xEDna\u010De."
+  affiliation: Univerzita Mateja Bela
+  city: "Bansk\xE1 Bystrica"
+  country: Slovensko
+  hindex: 31
+  scholar: https://scholar.google.com/citations?user=3cVTBqYAAAAJ
+  last_update: '2026-12-16'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0001-8599-1031
+  - - web
+    - https://www.fpv.umb.sk/mmedved/
+  img: Miroslav_Medved_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: vypoctova_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: docent
+  affiliationurl: Univerzita_Mateja_Bela
+  cityurl: Banska_Bystrica
   sexurl: muz
 - name: Marek Petrik
   last: Petrik
@@ -15418,35 +15476,6 @@
   affiliationurl: Slezska_univerzita_v_Opave
   cityurl: Opava
   sexurl: muz
-- name: Ivan Luptak
-  last: Luptak
-  year: ''
-  sex: "mu\u017E"
-  position: docent
-  field: "kardiol\xF3gia"
-  pribeh: "Narodil sa na Slovensku. MUDr. aj PhD. z\xEDskal na Univerzite Komensk\xE9\
-    ho v Bratislave. Na Bostonskej univerzite p\xF4sob\xED ako docent medic\xEDny\
-    \ a sk\xFAma energetiku srdcov\xE9ho svalu a mitochondrie."
-  affiliation: Boston University
-  city: Boston
-  country: USA
-  hindex: 30
-  scholar: https://scholar.google.com/citations?user=Z7dFhv8AAAAJ
-  last_update: '2026-11-11'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0001-7498-7694
-  - - web
-    - https://www.bumc.bu.edu/medicine/profile/ivan-luptak/
-  img: Ivan_Luptak_size_280px.jpg
-  countryurl: USA
-  fieldurl: kardiologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docent
-  affiliationurl: Boston_University
-  cityurl: Boston
-  sexurl: muz
 - name: "\u0160tefan Ly\xF3csa"
   last: Lyocsa
   year: 1982
@@ -15532,35 +15561,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: zena
-- name: "Miroslav Medve\u010F"
-  last: Medved
-  year: ''
-  sex: "mu\u017E"
-  position: docent
-  field: "v\xFDpo\u010Dtov\xE1 ch\xE9mia"
-  pribeh: "Fyzik\xE1lnu ch\xE9miu vy\u0161tudoval na PriF UK. V Banskej Bystrici po\u010D\
-    \xEDta, ako molekuly reaguj\xFA na svetlo a ako z nich postavi\u0165 molekulov\xE9\
-    \ prep\xEDna\u010De."
-  affiliation: Univerzita Mateja Bela
-  city: "Bansk\xE1 Bystrica"
-  country: Slovensko
-  hindex: 30
-  scholar: https://scholar.google.com/citations?user=3cVTBqYAAAAJ
-  last_update: '2026-10-20'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0001-8599-1031
-  - - web
-    - https://www.fpv.umb.sk/mmedved/
-  img: Miroslav_Medved_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: vypoctova_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: docent
-  affiliationurl: Univerzita_Mateja_Bela
-  cityurl: Banska_Bystrica
-  sexurl: muz
 - name: "Jozef Min\xE1r"
   last: Minar
   year: 1962
