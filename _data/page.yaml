@@ -165,7 +165,7 @@ hindex:
 - 30
 - 31
 - 69
-- 36
+- 37
 - 183
 - 40
 - 50
@@ -661,7 +661,7 @@ fields:
   - 39
   - 64
   - 30
-  - 36
+  - 37
   - 183
   - 40
   - 50
@@ -1261,7 +1261,9 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   gia',area:'medic\xEDna'},{x:1988,y:37,name:'Matej Bal\xE1\u017E',id:'Balaz:Slovensko:Slovenska_akademia_vied:Kosice:vedec:mechanochemia:muz',field:'mechanoch\xE9\
   mia',area:'ch\xE9mia'},{x:1982,y:37,name:'Csaba B\xF6d\xF6r',id:'Bodor:Madarsko:Semmelweisova_univerzita:Budapest:profesor:onkohematologia:muz',field:'onkohematol\xF3\
   gia',area:'medic\xEDna'},{x:1962,y:37,name:'Milan \u010Cert\xEDk',id:'Certik:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:biotechnologia:muz',field:'biotechnol\xF3\
-  gia',area:'biol\xF3gia'},{x:1952,y:37,name:'Fedor G\xF6m\xF6ry',id:'Gomory:Slovensko:Slovenska_akademia_vied:Bratislava:docent:supravodice:muz',field:'supravodi\u010D\
+  gia',area:'biol\xF3gia'},{x:1968,y:37,name:'Daniela Ga\u0161per\xEDkov\xE1',id:'Gasperikova:Slovensko:Slovenska_akademia_vied:Bratislava:riaditelka:genetika_monogenovej_cukrovky:zena',field:'genetika\
+  \ monog\xE9novej cukrovky',area:'medic\xEDna'},{x:1952,y:37,name:'Fedor G\xF6m\xF6\
+  ry',id:'Gomory:Slovensko:Slovenska_akademia_vied:Bratislava:docent:supravodice:muz',field:'supravodi\u010D\
   e',area:'fyzika'},{x:1975,y:37,name:'Michal Javorka',id:'Javorka:Slovensko:Univerzita_Komenskeho:Martin:profesor:fyziologia_srdcovocievneho_systemu:muz',field:'fyziol\xF3\
   gia srdcovocievneho syst\xE9mu',area:'medic\xEDna'},{x:1977,y:37,name:'Martin Kahanec',id:'Kahanec:Rakusko:Central_European_University:Vieden:profesor:ekonomia:muz',field:'ekon\xF3\
   mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1957,y:37,name:'M\xE1ria Kazim\xED\
@@ -1278,9 +1280,7 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \ fyzika',area:'fyzika'},{x:1961,y:36,name:'Imrich Bar\xE1k',id:'Barak:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:molekularna_biologia:muz',field:'molekul\xE1\
   rna biol\xF3gia',area:'biol\xF3gia'},{x:1964,y:36,name:'Da\u0161a \u010C\xED\u017E\
   kov\xE1',id:'Cizkova:Slovensko:Slovenska_akademia_vied:Bratislava:profesorka:neuroimunologia:zena',field:'neuroimunol\xF3\
-  gia',area:'medic\xEDna'},{x:1968,y:36,name:'Daniela Ga\u0161per\xEDkov\xE1',id:'Gasperikova:Slovensko:Slovenska_akademia_vied:Bratislava:riaditelka:genetika_monogenovej_cukrovky:zena',field:'genetika\
-  \ monog\xE9novej cukrovky',area:'medic\xEDna'},{x:1981,y:36,name:'Peter Hrob\xE1\
-  rik',id:'Hrobarik:Slovensko:Univerzita_Komenskeho:Bratislava:docent:anorganicka_chemia:muz',field:'anorganick\xE1\
+  gia',area:'medic\xEDna'},{x:1981,y:36,name:'Peter Hrob\xE1rik',id:'Hrobarik:Slovensko:Univerzita_Komenskeho:Bratislava:docent:anorganicka_chemia:muz',field:'anorganick\xE1\
   \ ch\xE9mia',area:'ch\xE9mia'},{x:1971,y:36,name:'Juraj Ko\u0161ka',id:'Koska:USA:Amgen:Phoenix:medicinsky_riaditel:diabetologia:muz',field:'diabetol\xF3\
   gia',area:'medic\xEDna'},{x:1953,y:36,name:'Du\u0161an Pla\u0161ienka',id:'Plasienka:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:geologia:muz',field:'geol\xF3\
   gia',area:'geovedy'},{x:1979,y:36,name:'J\xE1n Titi\u0161',id:'Titis:Slovensko:Univerzita_svateho_Cyrila_a_Metoda_v_Trnave:Trnava:docent:anorganicka_chemia:muz',field:'anorganick\xE1\
@@ -1788,11 +1788,11 @@ sk_institutions: "[{name:'Slovensk\xE1 akad\xE9mia vied',city:'Bratislava',count
   \ Liptaj',h:41},{name:'Igor Tvaro\u0161ka',h:41},{name:'Ivan Chod\xE1k',h:41},{name:'J\xE1\
   n Kormanec',h:41},{name:'Pavol \u0160ajgal\xEDk',h:40},{name:'Iveta Bern\xE1tov\xE1\
   ',h:39},{name:'Ladislav \u0160olt\xE9s',h:39},{name:'O\u013Ega Kri\u017Eanov\xE1\
-  ',h:39},{name:'Vladim\xEDr Farka\u0161',h:39},{name:'Fedor G\xF6m\xF6ry',h:37},{name:'Karol\
-  \ Ondria\u0161',h:37},{name:'\u013Dubica Lacinov\xE1',h:37},{name:'M\xE1ria Kazim\xED\
-  rov\xE1',h:37},{name:'Daniela Ga\u0161per\xEDkov\xE1',h:36},{name:'Da\u0161a \u010C\
-  \xED\u017Ekov\xE1',h:36},{name:'Imrich Bar\xE1k',h:36},{name:'Jaroslav Mosn\xE1\u010D\
-  ek',h:36},{name:'Martin Venhart',h:36},{name:'Anatolij Dvure\u010Denskij',h:35},{name:'Marcel\
+  ',h:39},{name:'Vladim\xEDr Farka\u0161',h:39},{name:'Daniela Ga\u0161per\xEDkov\xE1\
+  ',h:37},{name:'Fedor G\xF6m\xF6ry',h:37},{name:'Karol Ondria\u0161',h:37},{name:'\u013D\
+  ubica Lacinov\xE1',h:37},{name:'M\xE1ria Kazim\xEDrov\xE1',h:37},{name:'Da\u0161\
+  a \u010C\xED\u017Ekov\xE1',h:36},{name:'Imrich Bar\xE1k',h:36},{name:'Jaroslav Mosn\xE1\
+  \u010Dek',h:36},{name:'Martin Venhart',h:36},{name:'Anatolij Dvure\u010Denskij',h:35},{name:'Marcel\
   \ Z\xE1mock\xFD',h:35},{name:'Miroslav Kocifaj',h:35},{name:'Monika Jani\u0161ov\xE1\
   ',h:35},{name:'Richard Imrich',h:35},{name:'Igor Nov\xE1k',h:34},{name:'Jaroslav\
   \ Lexa',h:34},{name:'Eva \u0160pitalsk\xE1',h:33},{name:'Jana Jakub\xEDkov\xE1',h:33},{name:'Mari\xE1\
@@ -3066,6 +3066,21 @@ conn_areas:
     affiliationurl: Centers_for_Disease_Control_and_Prevention
     cityurl: Atlanta
     countryurl: USA
+  - &id039
+    name: "Daniela Ga\u0161per\xEDkov\xE1"
+    last: Gasperikova
+    hindex: 37
+    field: "genetika monog\xE9novej cukrovky"
+    area: "medic\xEDna"
+    affiliation: "Slovensk\xE1 akad\xE9mia vied"
+    city: Bratislava
+    country: Slovensko
+    img: Daniela_Gasperikova_size_280px.jpg
+    card_id: Gasperikova:Slovensko:Slovenska_akademia_vied:Bratislava:riaditelka:genetika_monogenovej_cukrovky:zena
+    areaurl: medicina
+    affiliationurl: Slovenska_akademia_vied
+    cityurl: Bratislava
+    countryurl: Slovensko
   - &id122
     name: Michal Javorka
     last: Javorka
@@ -3126,7 +3141,7 @@ conn_areas:
     affiliationurl: Ruprecht-Karls-Universitat_Heidelberg
     cityurl: Mannheim
     countryurl: Nemecko
-  - &id044
+  - &id045
     name: "Da\u0161a \u010C\xED\u017Ekov\xE1"
     last: Cizkova
     hindex: 36
@@ -3137,21 +3152,6 @@ conn_areas:
     country: Slovensko
     img: Dasa_Cizkova_size_280px.jpg
     card_id: Cizkova:Slovensko:Slovenska_akademia_vied:Bratislava:profesorka:neuroimunologia:zena
-    areaurl: medicina
-    affiliationurl: Slovenska_akademia_vied
-    cityurl: Bratislava
-    countryurl: Slovensko
-  - &id045
-    name: "Daniela Ga\u0161per\xEDkov\xE1"
-    last: Gasperikova
-    hindex: 36
-    field: "genetika monog\xE9novej cukrovky"
-    area: "medic\xEDna"
-    affiliation: "Slovensk\xE1 akad\xE9mia vied"
-    city: Bratislava
-    country: Slovensko
-    img: Daniela_Gasperikova_size_280px.jpg
-    card_id: Gasperikova:Slovensko:Slovenska_akademia_vied:Bratislava:riaditelka:genetika_monogenovej_cukrovky:zena
     areaurl: medicina
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
@@ -4300,7 +4300,7 @@ conn_areas:
     affiliationurl: Presovska_univerzita
     cityurl: Presov
     countryurl: Slovensko
-  - &id039
+  - &id040
     name: "Fedor G\xF6m\xF6ry"
     last: Gomory
     hindex: 37
@@ -4315,7 +4315,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id041
+  - &id042
     name: "\u013Dubica Lacinov\xE1"
     last: Lacinova
     hindex: 37
@@ -4360,7 +4360,7 @@ conn_areas:
     affiliationurl: Brookhaven_National_Laboratory
     cityurl: Upton
     countryurl: USA
-  - &id042
+  - &id043
     name: "Karol Ondria\u0161"
     last: Ondrias
     hindex: 37
@@ -6303,7 +6303,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id040
+  - &id041
     name: "M\xE1ria Kazim\xEDrov\xE1"
     last: Kazimirova
     hindex: 37
@@ -6318,7 +6318,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id043
+  - &id044
     name: "Imrich Bar\xE1k"
     last: Barak
     hindex: 36
@@ -9740,12 +9740,12 @@ conn_cities:
   - *id121
   - *id158
   - *id039
-  - *id335
   - *id040
-  - *id124
+  - *id335
   - *id041
-  - *id125
+  - *id124
   - *id042
+  - *id125
   - *id043
   - *id044
   - *id045
@@ -10358,14 +10358,14 @@ conn_countries:
   - *id038
   - *id158
   - *id039
+  - *id040
   - *id122
   - *id335
-  - *id040
+  - *id041
   - *id123
   - *id124
-  - *id041
-  - *id125
   - *id042
+  - *id125
   - *id043
   - *id044
   - *id045
