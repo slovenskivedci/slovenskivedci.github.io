@@ -52,7 +52,7 @@ hindex:
 - 32
 - 30
 - 54
-- 50
+- 51
 - 30
 - 75
 - 48
@@ -164,7 +164,7 @@ hindex:
 - 32
 - 64
 - 30
-- 31
+- 32
 - 69
 - 37
 - 183
@@ -192,7 +192,7 @@ hindex:
 - 48
 - 48
 - 74
-- 34
+- 35
 - 52
 - 49
 - 31
@@ -580,10 +580,10 @@ affiliation: "['Slovensk\xE1 akad\xE9mia vied','Univerzita Komensk\xE9ho','Slove
 fields:
   informatika:
   - 40
-  - 50
+  - 51
   - 95
   - 55
-  - 34
+  - 35
   - 52
   - 94
   - 48
@@ -1042,7 +1042,7 @@ fields:
   - 32
   - 41
   - 47
-  - 31
+  - 32
   - 53
   - 30
   - 38
@@ -1352,7 +1352,9 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1974,y:32,name:'Mark\xE9ta Derd\xE1\
   kov\xE1',id:'Derdakova:Slovensko:Slovenska_akademia_vied:Bratislava:vedkyna:parazitologia:zena',field:'parazitol\xF3\
   gia',area:'biol\xF3gia'},{x:1977,y:32,name:'Juraj Farka\u0161',id:'Farkas:Australia:Adelaide_University:Adelaide:docent:geochemia:muz',field:'geoch\xE9\
-  mia',area:'geovedy'},{x:1961,y:32,name:'Ctirad Klim\u010D\xEDk',id:'Klimcik:Francuzsko:Universite_Aix-Marseille:Marseille:profesor:matematicka_fyzika:muz',field:'matematick\xE1\
+  mia',area:'geovedy'},{x:1971,y:32,name:'J\xE1n Fidrmuc',id:'Fidrmuc:Francuzsko:Universite_de_Lille:Lille:profesor:ekonomia:muz',field:'ekon\xF3\
+  mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1961,y:32,name:'Ctirad Klim\u010D\xED\
+  k',id:'Klimcik:Francuzsko:Universite_Aix-Marseille:Marseille:profesor:matematicka_fyzika:muz',field:'matematick\xE1\
   \ fyzika',area:'matematika'},{x:1958,y:32,name:'Vladim\xEDr Kov\xE1\u010D',id:'Kovac:Slovensko:AQ-BIOS__s.r.o.:Bratislava:profesor:biologia_ryb:muz',field:'biol\xF3\
   gia r\xFDb',area:'biol\xF3gia'},{x:1963,y:32,name:'\u013Dubom\xEDr Lap\u010D\xED\
   k',id:'Lapcik:Cesko:UTB_Zlin_/_UP_Olomouc:Zlin:profesor:fyzikalna_chemia_polymerov:muz',field:'fyzik\xE1\
@@ -1366,8 +1368,7 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \u0161 Bleha',id:'Bleha:Slovensko:Slovenska_akademia_vied:Bratislava:profesor:fyzikalna_chemia:muz',field:'fyzik\xE1\
   lna ch\xE9mia',area:'ch\xE9mia'},{x:1961,y:31,name:'Igor Bod\xEDk',id:'Bodik:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:environmentalne_inzinierstvo:muz',field:'environment\xE1\
   lne in\u017Einierstvo',area:'in\u017Einierstvo'},{x:1957,y:31,name:'Albert Breier',id:'Breier:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:biochemia:muz',field:'bioch\xE9\
-  mia',area:'ch\xE9mia'},{x:1971,y:31,name:'J\xE1n Fidrmuc',id:'Fidrmuc:Francuzsko:Universite_de_Lille:Lille:profesor:ekonomia:muz',field:'ekon\xF3\
-  mia',area:'ekon\xF3mia a mana\u017Ement'},{x:1952,y:31,name:'Karol Flachbart',id:'Flachbart:Slovensko:Slovenska_akademia_vied:Kosice:docent:fyzika_pevnych_latok:muz',field:'fyzika\
+  mia',area:'ch\xE9mia'},{x:1952,y:31,name:'Karol Flachbart',id:'Flachbart:Slovensko:Slovenska_akademia_vied:Kosice:docent:fyzika_pevnych_latok:muz',field:'fyzika\
   \ pevn\xFDch l\xE1tok',area:'fyzika'},{x:1974,y:31,name:'Miroslav G\xE1l',id:'Gal:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:elektrochemia:muz',field:'elektroch\xE9\
   mia',area:'ch\xE9mia'},{x:1961,y:31,name:'Zuzana Ga\u017Eov\xE1',id:'Gazova:Slovensko:Slovenska_akademia_vied:Kosice:riaditelka:biofyzika:zena',field:'biofyzika',area:'fyzika'},{x:1960,y:31,name:'Silvia\
   \ Kohnov\xE1',id:'Kohnova:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesorka:hydrologia:zena',field:'hydrol\xF3\
@@ -1416,7 +1417,7 @@ odbor: "['medic\xEDna','fyzika','ch\xE9mia','biol\xF3gia','in\u017Einierstvo','g
   ensk\xE9 vedy']"
 odborCount: '[112,78,72,66,28,25,21,19,18,17,12,11]'
 odborMin: '[30,30,30,30,30,30,30,30,30,30,31,31]'
-odborAvg: '[49.4,58.0,41.5,42.5,43.8,41.4,38.7,40.9,38.3,46.8,49.3,41.3]'
+odborAvg: '[49.4,58.0,41.5,42.5,43.8,41.4,38.7,40.9,38.3,46.9,49.3,41.3]'
 odborMax: '[183,280,66,109,108,92,58,59,83,95,82,56]'
 odborMedian: '[44.0,42.0,39.0,35.5,36.0,37.0,37.0,39.0,34.5,40.0,43.5,38.0]'
 odborUrl: '[''medicina'',''fyzika'',''chemia'',''biologia'',''inzinierstvo'',''geovedy'',''ekonomia_a_manazment'',''materialy'',''matematika'',''informatika'',''umela_inteligencia'',''spolocenske_vedy'']'
@@ -5029,7 +5030,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id439
+  - &id440
     name: "Du\u0161an Uhr\xEDn"
     last: Uhrin
     hindex: 51
@@ -7940,10 +7941,10 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id459
+  - &id458
     name: "J\xE1n Fidrmuc"
     last: Fidrmuc
-    hindex: 31
+    hindex: 32
     field: "ekon\xF3mia"
     area: "ekon\xF3mia a mana\u017Ement"
     affiliation: "Universit\xE9 de Lille"
@@ -8458,7 +8459,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id458
+  - &id459
     name: "Ctirad Klim\u010D\xEDk"
     last: Klimcik
     hindex: 32
@@ -8627,10 +8628,10 @@ conn_areas:
     affiliationurl: North_Carolina_State_University
     cityurl: Raleigh
     countryurl: USA
-  - &id440
+  - &id439
     name: "Peter Ti\u0148o"
     last: Tino
-    hindex: 50
+    hindex: 51
     field: "komplexn\xE9 a adapt\xEDvne syst\xE9my"
     area: informatika
     affiliation: University of Birmingham
@@ -8720,7 +8721,7 @@ conn_areas:
   - &id298
     name: "Martin P\xE1l"
     last: Pal
-    hindex: 34
+    hindex: 35
     field: "teoretick\xE1 informatika"
     area: informatika
     affiliation: Google
@@ -10721,8 +10722,8 @@ conn_countries:
   - *id329
   - *id357
   - *id296
-  - *id358
   - *id298
+  - *id358
   - *id330
   - *id359
   - *id382

@@ -4325,6 +4325,39 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "Peter Ti\u0148o"
+  last: Tino
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "komplexn\xE9 a adapt\xEDvne syst\xE9my"
+  pribeh: "V Birminghame u\u010D\xED siete a dynamick\xE9 syst\xE9my, aby sa zlo\u017E\
+    itos\u0165 dala nielen natr\xE9nova\u0165, ale aj pochopi\u0165."
+  affiliation: University of Birmingham
+  city: Birmingham
+  country: "Ve\u013Ek\xE1 Brit\xE1nia"
+  hindex: 51
+  scholar: https://scholar.google.sk/citations?user=jntY1osAAAAJ&hl=en
+  last_update: '2026-12-23'
+  links:
+  - - KInIT
+    - https://kinit.sk/meet-peter-tino-kinit-external-mentor/
+  - - web
+    - https://www.cs.bham.ac.uk/~pxt/
+  - - "\u017Eivotopis"
+    - https://www.cs.bham.ac.uk/~pxt/cv_pt.pdf
+  img: Peter_Tino_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Velka_Britania
+  fieldurl: komplexne_a_adaptivne_systemy
+  area: informatika
+  areaurl: informatika
+  area2: "umel\xE1 inteligencia"
+  area2url: umela_inteligencia
+  positionurl: profesor
+  affiliationurl: University_of_Birmingham
+  cityurl: Birmingham
+  sexurl: muz
 - name: "Du\u0161an Uhr\xEDn"
   last: Uhrin
   year: ''
@@ -4534,39 +4567,6 @@
   positionurl: vedec
   affiliationurl: Karlsruhe_Institute_of_Technology
   cityurl: Karlsruhe
-  sexurl: muz
-- name: "Peter Ti\u0148o"
-  last: Tino
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "komplexn\xE9 a adapt\xEDvne syst\xE9my"
-  pribeh: "V Birminghame u\u010D\xED siete a dynamick\xE9 syst\xE9my, aby sa zlo\u017E\
-    itos\u0165 dala nielen natr\xE9nova\u0165, ale aj pochopi\u0165."
-  affiliation: University of Birmingham
-  city: Birmingham
-  country: "Ve\u013Ek\xE1 Brit\xE1nia"
-  hindex: 50
-  scholar: https://scholar.google.sk/citations?user=jntY1osAAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - KInIT
-    - https://kinit.sk/meet-peter-tino-kinit-external-mentor/
-  - - web
-    - https://www.cs.bham.ac.uk/~pxt/
-  - - "\u017Eivotopis"
-    - https://www.cs.bham.ac.uk/~pxt/cv_pt.pdf
-  img: Peter_Tino_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Velka_Britania
-  fieldurl: komplexne_a_adaptivne_systemy
-  area: informatika
-  areaurl: informatika
-  area2: "umel\xE1 inteligencia"
-  area2url: umela_inteligencia
-  positionurl: profesor
-  affiliationurl: University_of_Birmingham
-  cityurl: Birmingham
   sexurl: muz
 - name: "Tom\xE1\u0161 Trnovec"
   last: Trnovec
@@ -11184,6 +11184,39 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "Martin P\xE1l"
+  last: Pal
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "teoretick\xE1 informatika"
+  pribeh: "V Googli lad\xED algoritmy s teoretick\xFDm svedom\xEDm: zlo\u017Eitos\u0165\
+    \ u\u0148ho nie je v\xFDhovorka, ale s\u013Eub."
+  affiliation: Google
+  city: "Z\xFCrich"
+  country: "\u0160vaj\u010Diarsko"
+  hindex: 35
+  scholar: https://scholar.google.com/citations?&user=NDhlLv0AAAAJ
+  last_update: '2026-12-23'
+  links:
+  - - dblp
+    - https://dblp.org/pid/p/MartinPal.html
+  - - IMO
+    - https://www.imo-official.org/participant_r.aspx?id=3826
+  - - web
+    - https://research.google/people/author20/
+  - - "\u017Eivotopis"
+    - https://martin.palenica.com/cv2.pdf
+  img: Martin_Pal_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Svajciarsko
+  fieldurl: teoreticka_informatika
+  area: informatika
+  areaurl: informatika
+  positionurl: vedec
+  affiliationurl: Google
+  cityurl: Zurich
+  sexurl: muz
 - name: "Michal Repisk\xFD"
   last: Repisky
   year: ''
@@ -12043,39 +12076,6 @@
   positionurl: vedec
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
-  sexurl: muz
-- name: "Martin P\xE1l"
-  last: Pal
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "teoretick\xE1 informatika"
-  pribeh: "V Googli lad\xED algoritmy s teoretick\xFDm svedom\xEDm: zlo\u017Eitos\u0165\
-    \ u\u0148ho nie je v\xFDhovorka, ale s\u013Eub."
-  affiliation: Google
-  city: "Z\xFCrich"
-  country: "\u0160vaj\u010Diarsko"
-  hindex: 34
-  scholar: https://scholar.google.com/citations?&user=NDhlLv0AAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - dblp
-    - https://dblp.org/pid/p/MartinPal.html
-  - - IMO
-    - https://www.imo-official.org/participant_r.aspx?id=3826
-  - - web
-    - https://research.google/people/author20/
-  - - "\u017Eivotopis"
-    - https://martin.palenica.com/cv2.pdf
-  img: Martin_Pal_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Svajciarsko
-  fieldurl: teoreticka_informatika
-  area: informatika
-  areaurl: informatika
-  positionurl: vedec
-  affiliationurl: Google
-  cityurl: Zurich
   sexurl: muz
 - name: Marek Piliarik
   last: Piliarik
@@ -13418,6 +13418,36 @@
   affiliationurl: Adelaide_University
   cityurl: Adelaide
   sexurl: muz
+- name: "J\xE1n Fidrmuc"
+  last: Fidrmuc
+  year: 1971
+  sex: "mu\u017E"
+  position: profesor
+  field: "ekon\xF3mia"
+  pribeh: "V Lille meria, \u010Do s ekonomikou robia in\u0161tit\xFAcie a rozchody\
+    \ \u2014 od transform\xE1cie po Brexit."
+  affiliation: "Universit\xE9 de Lille"
+  city: Lille
+  country: "Franc\xFAzsko"
+  hindex: 32
+  scholar: https://scholar.google.com/citations?hl=sk&user=Sc7jlXwAAAAJ
+  last_update: '2026-12-23'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-3350-7276
+  - - web
+    - http://www.fidrmuc.net/
+  - - "\u017Eivotopis"
+    - files/cv_Jan_Fidrmuc_2021.pdf
+  img: Jan_Fidrmuc_size_280px.jpg
+  countryurl: Francuzsko
+  fieldurl: ekonomia
+  area: "ekon\xF3mia a mana\u017Ement"
+  areaurl: ekonomia_a_manazment
+  positionurl: profesor
+  affiliationurl: Universite_de_Lille
+  cityurl: Lille
+  sexurl: muz
 - name: "Iveta Garaiov\xE1"
   last: Garaiova
   year: ''
@@ -14250,36 +14280,6 @@
   positionurl: profesor
   affiliationurl: Slovenska_technicka_univerzita
   cityurl: Bratislava
-  sexurl: muz
-- name: "J\xE1n Fidrmuc"
-  last: Fidrmuc
-  year: 1971
-  sex: "mu\u017E"
-  position: profesor
-  field: "ekon\xF3mia"
-  pribeh: "V Lille meria, \u010Do s ekonomikou robia in\u0161tit\xFAcie a rozchody\
-    \ \u2014 od transform\xE1cie po Brexit."
-  affiliation: "Universit\xE9 de Lille"
-  city: Lille
-  country: "Franc\xFAzsko"
-  hindex: 31
-  scholar: https://scholar.google.com/citations?hl=sk&user=Sc7jlXwAAAAJ
-  last_update: '2026-08-26'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-3350-7276
-  - - web
-    - http://www.fidrmuc.net/
-  - - "\u017Eivotopis"
-    - files/cv_Jan_Fidrmuc_2021.pdf
-  img: Jan_Fidrmuc_size_280px.jpg
-  countryurl: Francuzsko
-  fieldurl: ekonomia
-  area: "ekon\xF3mia a mana\u017Ement"
-  areaurl: ekonomia_a_manazment
-  positionurl: profesor
-  affiliationurl: Universite_de_Lille
-  cityurl: Lille
   sexurl: muz
 - name: Karol Flachbart
   last: Flachbart
