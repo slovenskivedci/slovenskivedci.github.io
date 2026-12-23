@@ -5721,6 +5721,36 @@
   affiliationurl: Polytechnique_Montreal
   cityurl: Montreal
   sexurl: muz
+- name: "Du\u0161an Hirjak"
+  last: Hirjak
+  year: 1985
+  sex: "mu\u017E"
+  position: profesor
+  field: psychiatria
+  pribeh: "V Mannheime sk\xFAma, ako sa psych\xF3za prejavuje v pohybe tela, a h\u013E\
+    ad\xE1 v mozgu stopy, ktor\xE9 by ju pomohli rozpozna\u0165 sk\xF4r."
+  affiliation: Central Institute of Mental Health (ZI) Mannheim, Heidelberg University
+  city: Mannheim
+  country: Nemecko
+  hindex: 46
+  scholar: https://scholar.google.com/citations?user=T0JQR60AAAAJ
+  last_update: '2026-12-23'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0003-1226-9800
+  - - web
+    - https://www.zi-mannheim.de/en/research/people/person/11488.html
+  - - "\u017Eivotopis"
+    - https://www.zi-mannheim.de/fileadmin/user_upload/downloads/forschung/cv/CV_narrativ/Dusan_Hirjak.pdf
+  img: Dusan_Hirjak_size_280px.jpg
+  countryurl: Nemecko
+  fieldurl: psychiatria
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: Central_Institute_of_Mental_Health__ZI__Mannheim__Heidelberg_University
+  cityurl: Mannheim
+  sexurl: muz
 - name: "Miroslav Koles\xEDk"
   last: Kolesik
   year: ''
