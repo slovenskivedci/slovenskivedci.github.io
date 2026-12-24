@@ -150,7 +150,7 @@ hindex:
 - 242
 - 34
 - 31
-- 180
+- 181
 - 280
 - 40
 - 47
@@ -839,7 +839,7 @@ fields:
   - 36
   - 44
   - 242
-  - 180
+  - 181
   - 280
   - 46
   - 69
@@ -1081,7 +1081,7 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \ fyzika',area:'fyzika'},{x:1979,y:265,name:'Roman Lys\xE1k',id:'Lysak:Cesko:Ceska_akademia_vied:Praha:vedec:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1983,y:242,name:'Pavol Barto\u0161',id:'Bartos:Slovensko:Univerzita_Komenskeho:Bratislava:docent:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1948,y:183,name:'Yehuda Shoenfeld',id:'Shoenfeld:Izrael:Reichman_University:Herzliya:profesor:imunologia:muz',field:'imunol\xF3\
-  gia',area:'medic\xEDna'},{x:1946,y:180,name:'Branislav Sit\xE1r',id:'Sitar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:subjadrova_fyzika:muz',field:'subjadrov\xE1\
+  gia',area:'medic\xEDna'},{x:1946,y:181,name:'Branislav Sit\xE1r',id:'Sitar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1962,y:110,name:'Jozef G\xE9cz',id:'Gecz:Australia:Adelaide_University:Adelaide:profesor:neurogenetika:muz',field:'neurogenetika',area:'medic\xED\
   na'},{x:1959,y:109,name:'Mari\xE1n Bresti\u010D',id:'Brestic:Slovensko:Slovenska_polnohospodarska_univerzita:Nitra:profesor:fyziologia_rastlin:muz',field:'fyziol\xF3\
   gia rastl\xEDn',area:'biol\xF3gia'},{x:1988,y:108,name:'Sl\xE1vka Jadlovsk\xE1',id:'Jadlovska:Slovensko:Technicka_univerzita_v_Kosiciach:Presov:odborna_asistentka:kybernetika:zena',field:'kybernetika',area:'in\u017E\
@@ -1421,7 +1421,7 @@ odbor: "['medic\xEDna','fyzika','ch\xE9mia','biol\xF3gia','in\u017Einierstvo','g
   ensk\xE9 vedy']"
 odborCount: '[113,78,72,66,28,25,21,19,18,17,12,11]'
 odborMin: '[30,30,30,30,30,30,30,30,30,30,31,31]'
-odborAvg: '[49.4,58.0,41.5,42.5,43.8,41.4,38.7,40.9,38.3,46.9,49.3,41.3]'
+odborAvg: '[49.4,58.1,41.5,42.5,43.8,41.4,38.7,40.9,38.3,46.9,49.3,41.3]'
 odborMax: '[183,280,66,109,108,92,58,59,83,95,82,56]'
 odborMedian: '[44.0,42.0,39.0,35.5,36.0,37.0,37.0,39.0,34.5,40.0,43.5,38.0]'
 odborUrl: '[''medicina'',''fyzika'',''chemia'',''biologia'',''inzinierstvo'',''geovedy'',''ekonomia_a_manazment'',''materialy'',''matematika'',''informatika'',''umela_inteligencia'',''spolocenske_vedy'']'
@@ -1816,7 +1816,7 @@ sk_institutions: "[{name:'Slovensk\xE1 akad\xE9mia vied',city:'Bratislava',count
   ubo\u0161 \u010Cip\xE1k',h:30},{name:'Milan \u0164apajna',h:30},{name:'Miroslava\
   \ Mat\xFA\u0161kov\xE1',h:30},{name:'Peter Cifra',h:30}]},{name:'Univerzita Komensk\xE9\
   ho',city:'Bratislava',count:64,lat:48.267,lon:17.109,url:'Univerzita_Komenskeho',names:[{name:'Stanislav\
-  \ Tok\xE1r',h:280},{name:'Pavol Barto\u0161',h:242},{name:'Branislav Sit\xE1r',h:180},{name:'\u0160\
+  \ Tok\xE1r',h:280},{name:'Pavol Barto\u0161',h:242},{name:'Branislav Sit\xE1r',h:181},{name:'\u0160\
   tefan Matej\u010D\xEDk',h:91},{name:'Fedor \u0160imkovic',h:80},{name:'Pavel Povinec',h:69},{name:'Peter\
   \ Kubatka',h:68},{name:'Alexandra Bra\u017Einov\xE1',h:64},{name:'Vladim\xEDr \u010C\
   ern\xFD',h:63},{name:'Pavol Prokop',h:62},{name:'Josef Jamp\xEDlek',h:58},{name:'Peter\
@@ -3699,7 +3699,7 @@ conn_areas:
   - &id088
     name: "Branislav Sit\xE1r"
     last: Sitar
-    hindex: 180
+    hindex: 181
     field: "subjadrov\xE1 fyzika"
     area: fyzika
     affiliation: "Univerzita Komensk\xE9ho"
