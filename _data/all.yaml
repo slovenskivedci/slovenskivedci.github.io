@@ -2297,6 +2297,39 @@
   affiliationurl: Adolphe_Merkle_Institute
   cityurl: Fribourg
   sexurl: muz
+- name: "Be\xE1ta Gavurov\xE1"
+  last: Gavurova
+  year: 1972
+  sex: "\u017Eena"
+  position: profesorka
+  field: "mana\u017Ement"
+  pribeh: "Zdravotn\xEDctvo a verejn\xFD mana\u017Ement meria v Ko\u0161iciach tak,\
+    \ aby efektivita nebolela pacienta."
+  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 59
+  scholar: https://scholar.google.com/citations?user=J72JyYYAAAAJ
+  last_update: '2026-12-25'
+  links:
+  - - loop
+    - https://loop.frontiersin.org/people/1042453/network
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Beata-Gavurova
+  - - web
+    - https://buraniemytov.sk/author/beata-gavurova/
+  - - "\u017Eivotopis"
+    - https://www.ef.umb.sk/print.asp?uid=747&aid=0&zid=0&pid=0&tid=0&sid=0&zahr=0&vkid=0&hkid=25&projektid=0
+  img: Beata_Gavurova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: manazment
+  area: "ekon\xF3mia a mana\u017Ement"
+  areaurl: ekonomia_a_manazment
+  positionurl: profesorka
+  affiliationurl: Technicka_univerzita_v_Kosiciach
+  cityurl: Kosice
+  sexurl: zena
 - name: Jozef Kaiser
   last: Kaiser
   year: 1974
@@ -2398,39 +2431,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: "Be\xE1ta Gavurov\xE1"
-  last: Gavurova
-  year: 1972
-  sex: "\u017Eena"
-  position: profesorka
-  field: "mana\u017Ement"
-  pribeh: "Zdravotn\xEDctvo a verejn\xFD mana\u017Ement meria v Ko\u0161iciach tak,\
-    \ aby efektivita nebolela pacienta."
-  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
-  city: "Ko\u0161ice"
-  country: Slovensko
-  hindex: 58
-  scholar: https://scholar.google.com/citations?user=J72JyYYAAAAJ
-  last_update: '2026-12-11'
-  links:
-  - - loop
-    - https://loop.frontiersin.org/people/1042453/network
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Beata-Gavurova
-  - - web
-    - https://buraniemytov.sk/author/beata-gavurova/
-  - - "\u017Eivotopis"
-    - https://www.ef.umb.sk/print.asp?uid=747&aid=0&zid=0&pid=0&tid=0&sid=0&zahr=0&vkid=0&hkid=25&projektid=0
-  img: Beata_Gavurova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: manazment
-  area: "ekon\xF3mia a mana\u017Ement"
-  areaurl: ekonomia_a_manazment
-  positionurl: profesorka
-  affiliationurl: Technicka_univerzita_v_Kosiciach
-  cityurl: Kosice
-  sexurl: zena
 - name: Michal Hammel
   last: Hammel
   year: ''
@@ -7456,6 +7456,38 @@
   affiliationurl: Vysoke_uceni_technicke_v_Brne
   cityurl: Brno
   sexurl: zena
+- name: "M\xE1ria Kukli\u0161ov\xE1"
+  last: Kuklisova
+  year: ''
+  sex: "\u017Eena"
+  position: docentka
+  field: "medic\xEDnske zobrazovanie"
+  pribeh: "V Lond\xFDne kresl\xED srdce a cievy zobrazen\xEDm, ktor\xE9 klinike \u0161\
+    etr\xED h\xE1danie a pacientovi min\xFAty."
+  affiliation: King's College London
+  city: "Lond\xFDn"
+  country: "Ve\u013Ek\xE1 Brit\xE1nia"
+  hindex: 41
+  scholar: https://scholar.google.com/citations?hl=sk&user=qtojUaIAAAAJ
+  last_update: '2026-12-25'
+  links:
+  - - homepage
+    - https://sites.google.com/site/mariakuklisovamurgasova
+  - - orcid
+    - https://orcid.org/0000-0002-2799-6077
+  - - web
+    - https://www.kcl.ac.uk/people/maria-deprez
+  img: Maria_Kuklisova_size_280px.jpg
+  countryurl: Velka_Britania
+  fieldurl: medicinske_zobrazovanie
+  area: "medic\xEDna"
+  areaurl: medicina
+  area2: informatika
+  area2url: informatika
+  positionurl: docentka
+  affiliationurl: King's_College_London
+  cityurl: Londyn
+  sexurl: zena
 - name: "Erik Lip\u0161ic"
   last: Lipsic
   year: ''
@@ -7955,38 +7987,6 @@
   affiliationurl: ETH_Zurich
   cityurl: Zurich
   sexurl: muz
-- name: "M\xE1ria Kukli\u0161ov\xE1"
-  last: Kuklisova
-  year: ''
-  sex: "\u017Eena"
-  position: docentka
-  field: "medic\xEDnske zobrazovanie"
-  pribeh: "V Lond\xFDne kresl\xED srdce a cievy zobrazen\xEDm, ktor\xE9 klinike \u0161\
-    etr\xED h\xE1danie a pacientovi min\xFAty."
-  affiliation: King's College London
-  city: "Lond\xFDn"
-  country: "Ve\u013Ek\xE1 Brit\xE1nia"
-  hindex: 40
-  scholar: https://scholar.google.com/citations?hl=sk&user=qtojUaIAAAAJ
-  last_update: '2026-10-23'
-  links:
-  - - homepage
-    - https://sites.google.com/site/mariakuklisovamurgasova
-  - - orcid
-    - https://orcid.org/0000-0002-2799-6077
-  - - web
-    - https://www.kcl.ac.uk/people/maria-deprez
-  img: Maria_Kuklisova_size_280px.jpg
-  countryurl: Velka_Britania
-  fieldurl: medicinske_zobrazovanie
-  area: "medic\xEDna"
-  areaurl: medicina
-  area2: informatika
-  area2url: informatika
-  positionurl: docentka
-  affiliationurl: King's_College_London
-  cityurl: Londyn
-  sexurl: zena
 - name: "Branislav Kus\xFD"
   last: Kusy
   year: ''
@@ -8427,6 +8427,36 @@
   affiliationurl: Kempelen_Institute_of_Intelligent_Technologies
   cityurl: Bratislava
   sexurl: zena
+- name: "\u013Dubo\u0161 Dani\u0161ovi\u010D"
+  last: Danisovic
+  year: 1977
+  sex: "mu\u017E"
+  position: profesor
+  field: "tkanivov\xE9 in\u017Einierstvo"
+  pribeh: "Tkanivov\xE9 in\u017Einierstvo na UK: bunky u\u010D\xED, aby si postavili\
+    \ n\xE1hradu, nie len Petriho misku."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 39
+  scholar: https://scholar.google.com/citations?hl=sk&user=HLFu2BgAAAAJ
+  last_update: '2026-12-25'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-5074-9621
+  - - web
+    - https://ais2.uniba.sk/repo2/repository/default/ais/zamestnanec/LF/SK/danisovic1.uniba.sk.html
+  - - "\u017Eivotopis"
+    - files/cv_Lubos_Danisovic.pdf
+  img: Lubos_Danisovic_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: tkanivove_inzinierstvo
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Zdenka \u010Eura\u010Dkov\xE1"
   last: Durackova
   year: ''
@@ -8945,36 +8975,6 @@
   positionurl: vedec
   affiliationurl: Presovska_univerzita
   cityurl: Presov
-  sexurl: muz
-- name: "\u013Dubo\u0161 Dani\u0161ovi\u010D"
-  last: Danisovic
-  year: 1977
-  sex: "mu\u017E"
-  position: profesor
-  field: "tkanivov\xE9 in\u017Einierstvo"
-  pribeh: "Tkanivov\xE9 in\u017Einierstvo na UK: bunky u\u010D\xED, aby si postavili\
-    \ n\xE1hradu, nie len Petriho misku."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 38
-  scholar: https://scholar.google.com/citations?hl=sk&user=HLFu2BgAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-5074-9621
-  - - web
-    - https://ais2.uniba.sk/repo2/repository/default/ais/zamestnanec/LF/SK/danisovic1.uniba.sk.html
-  - - "\u017Eivotopis"
-    - files/cv_Lubos_Danisovic.pdf
-  img: Lubos_Danisovic_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: tkanivove_inzinierstvo
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesor
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
   sexurl: muz
 - name: Jarko Fidrmuc
   last: Fidrmuc
@@ -12432,6 +12432,41 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "Vladim\xEDr Bal\xE1\u017E"
+  last: Balaz
+  year: 1961
+  sex: "mu\u017E"
+  position: docent
+  field: "ekon\xF3mia"
+  pribeh: "Ekon\xF3miu inov\xE1ci\xED a rizika sk\xFAma tak, aby slovensk\xE9 \u010D\
+    \xEDsla prestali by\u0165 plach\xE9."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 33
+  scholar: https://scholar.google.com/citations?hl=en&user=bNAGKuoAAAAJ
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-8132-3789
+  - - pravda.sk
+    - https://spravy.pravda.sk/domace/clanok/315619-balaz-vszp-je-v-neriesitelnej-situacii/
+  - - ResearchGate
+    - https://www.prog.sav.sk/balaz-vladimir/
+  - - web
+    - https://www.sav.sk/?lang=sk&doc=user-org-user&user_no=815&action=cv
+  - - "\u017Eivotopis"
+    - https://www.sav.sk/?lang=sk&doc=user-org-user&user_no=815&action=cv
+  img: Vladimir_Balaz_size_280px.jpg
+  last_update: '2026-12-25'
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: ekonomia
+  area: "ekon\xF3mia a mana\u017Ement"
+  areaurl: ekonomia_a_manazment
+  positionurl: docent
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: muz
 - name: "\u0160tefan Be\u0148u\u0161"
   last: Benus
   year: '1972'
@@ -13103,6 +13138,38 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: zena
+- name: "Peter \u0160iffalovi\u010D"
+  last: Siffalovic
+  year: 1975
+  sex: "mu\u017E"
+  position: "ved\xFAci vedeck\xFD pracovn\xEDk"
+  field: "r\xF6ntgenov\xFD rozptyl"
+  pribeh: "Na Fyzik\xE1lnom \xFAstave SAV svieti na nano\u0161trukt\xFAry r\xF6ntgenom:\
+    \ vrstvy priznaj\xFA poriadok aj neporiadok."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 33
+  scholar: https://scholar.google.com/citations?hl=sk&user=_-KOEeQAAAAJ
+  last_update: '2026-12-25'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-9807-0810
+  - - web
+    - https://www.sav.sk/?doc=user-org-user&lang=sk&user_no=3646
+  - - "\u017Eivotopis"
+    - files/cv_Peter_Siffalovic.pdf
+  img: Peter_Siffalovic_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: rontgenovy_rozptyl
+  area: fyzika
+  areaurl: fyzika
+  area2: "materi\xE1ly"
+  area2url: materialy
+  positionurl: veduci_vedecky_pracovnik
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Eva \u0160pitalsk\xE1"
   last: Spitalska
   year: ''
@@ -13273,41 +13340,6 @@
   affiliationurl: Technicka_univerzita_v_Kosiciach
   cityurl: Kosice
   sexurl: zena
-- name: "Vladim\xEDr Bal\xE1\u017E"
-  last: Balaz
-  year: 1961
-  sex: "mu\u017E"
-  position: docent
-  field: "ekon\xF3mia"
-  pribeh: "Ekon\xF3miu inov\xE1ci\xED a rizika sk\xFAma tak, aby slovensk\xE9 \u010D\
-    \xEDsla prestali by\u0165 plach\xE9."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 32
-  scholar: https://scholar.google.com/citations?hl=en&user=bNAGKuoAAAAJ
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-8132-3789
-  - - pravda.sk
-    - https://spravy.pravda.sk/domace/clanok/315619-balaz-vszp-je-v-neriesitelnej-situacii/
-  - - ResearchGate
-    - https://www.prog.sav.sk/balaz-vladimir/
-  - - web
-    - https://www.sav.sk/?lang=sk&doc=user-org-user&user_no=815&action=cv
-  - - "\u017Eivotopis"
-    - https://www.sav.sk/?lang=sk&doc=user-org-user&user_no=815&action=cv
-  img: Vladimir_Balaz_size_280px.jpg
-  last_update: '2026-08-25'
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: ekonomia
-  area: "ekon\xF3mia a mana\u017Ement"
-  areaurl: ekonomia_a_manazment
-  positionurl: docent
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
-  sexurl: muz
 - name: "Eva \u010Cell\xE1rov\xE1"
   last: Cellarova
   year: ''
@@ -13998,38 +14030,6 @@
   area: "biol\xF3gia"
   areaurl: biologia
   positionurl: vedec
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
-  sexurl: muz
-- name: "Peter \u0160iffalovi\u010D"
-  last: Siffalovic
-  year: 1975
-  sex: "mu\u017E"
-  position: "ved\xFAci vedeck\xFD pracovn\xEDk"
-  field: "r\xF6ntgenov\xFD rozptyl"
-  pribeh: "Na Fyzik\xE1lnom \xFAstave SAV svieti na nano\u0161trukt\xFAry r\xF6ntgenom:\
-    \ vrstvy priznaj\xFA poriadok aj neporiadok."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 32
-  scholar: https://scholar.google.com/citations?hl=sk&user=_-KOEeQAAAAJ
-  last_update: '2026-09-01'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-9807-0810
-  - - web
-    - https://www.sav.sk/?doc=user-org-user&lang=sk&user_no=3646
-  - - "\u017Eivotopis"
-    - files/cv_Peter_Siffalovic.pdf
-  img: Peter_Siffalovic_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: rontgenovy_rozptyl
-  area: fyzika
-  areaurl: fyzika
-  area2: "materi\xE1ly"
-  area2url: materialy
-  positionurl: veduci_vedecky_pracovnik
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
