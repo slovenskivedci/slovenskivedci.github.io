@@ -122,9 +122,9 @@
   affiliation: Technical University Dortmund
   city: Dortmund
   country: Nemecko
-  hindex: 203
+  hindex: 204
   scholar: https://scholar.google.com/citations?hl=sk&user=ySoDoW4AAAAJ
-  last_update: '2026-12-08'
+  last_update: '2026-12-26'
   links:
   - - inspirehep
     - https://inspirehep.net/authors/1346585
@@ -287,9 +287,9 @@
   affiliation: "\u010Cesk\xE9 vysok\xE9 u\u010Den\xED technick\xE9 v Prahe"
   city: Praha
   country: "\u010Cesko"
-  hindex: 108
+  hindex: 109
   scholar: https://scholar.google.com/citations?user=n1zAfusAAAAJ&amp;hl=en
-  last_update: '2026-12-03'
+  last_update: '2026-12-26'
   links:
   - - facebook
     - https://www.facebook.com/katarina.gajdosova.3
@@ -936,6 +936,39 @@
   affiliationurl: Norwegian_Institute_for_Air_Research
   cityurl: Kjeller
   sexurl: zena
+- name: Marek Majdan
+  last: Majdan
+  year: 1980
+  sex: "mu\u017E"
+  position: docent
+  field: "epidemiol\xF3gia"
+  pribeh: "V Trnave po\u010D\xEDta epid\xE9mie tak, aby \u010D\xEDsla mali men\xE1\
+    \ \u2014 a prevencia dostala kalend\xE1r."
+  affiliation: "Trnavsk\xE1 univerzita"
+  city: Trnava
+  country: Slovensko
+  hindex: 77
+  scholar: https://scholar.google.sk/citations?user=xwG1s8YAAAAJ
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/marek-majdan-b7a9907
+  - - orcid
+    - https://orcid.org/0000-0001-8037-742X
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Marek-Majdan-3
+  - - "\u017Eivotopis"
+    - files/cv_Marek_Majdan_2020.pdf
+  img: Marek_Majdan_size_280px.jpg
+  last_update: '2026-12-26'
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: epidemiologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docent
+  affiliationurl: Trnavska_univerzita
+  cityurl: Trnava
+  sexurl: muz
 - name: Pavol Bauer
   last: Bauer
   year: 1962
@@ -968,39 +1001,6 @@
   positionurl: profesor
   affiliationurl: Delft_University_of_Technology
   cityurl: Delft
-  sexurl: muz
-- name: Marek Majdan
-  last: Majdan
-  year: 1980
-  sex: "mu\u017E"
-  position: docent
-  field: "epidemiol\xF3gia"
-  pribeh: "V Trnave po\u010D\xEDta epid\xE9mie tak, aby \u010D\xEDsla mali men\xE1\
-    \ \u2014 a prevencia dostala kalend\xE1r."
-  affiliation: "Trnavsk\xE1 univerzita"
-  city: Trnava
-  country: Slovensko
-  hindex: 76
-  scholar: https://scholar.google.sk/citations?user=xwG1s8YAAAAJ
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/marek-majdan-b7a9907
-  - - orcid
-    - https://orcid.org/0000-0001-8037-742X
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Marek-Majdan-3
-  - - "\u017Eivotopis"
-    - files/cv_Marek_Majdan_2020.pdf
-  img: Marek_Majdan_size_280px.jpg
-  last_update: '2026-10-11'
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: epidemiologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docent
-  affiliationurl: Trnavska_univerzita
-  cityurl: Trnava
   sexurl: muz
 - name: "Silvia Pastorekov\xE1"
   last: Pastorekova
@@ -2064,6 +2064,32 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "Veronika Bachanov\xE1"
+  last: Bachanova
+  year: ''
+  sex: "\u017Eena"
+  position: profesorka
+  field: "hematol\xF3gia a onkol\xF3gia"
+  pribeh: "Medic\xEDnu vy\u0161tudovala na UK v Bratislave. V Minneapolise prestavuje\
+    \ imunitn\xE9 bunky CAR-T a NK na lovcov lymf\xF3mov a leuk\xE9mi\xED."
+  affiliation: University of Minnesota
+  city: Minneapolis
+  country: USA
+  hindex: 61
+  scholar: https://scholar.google.com/citations?user=1hzFH18AAAAJ
+  last_update: '2026-12-26'
+  links:
+  - - web
+    - https://cancer.umn.edu/staff/veronika-bachanova
+  img: Veronika_Bachanova_size_280px.jpg
+  countryurl: USA
+  fieldurl: hematologia_a_onkologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesorka
+  affiliationurl: University_of_Minnesota
+  cityurl: Minneapolis
+  sexurl: zena
 - name: "Andrej Hasil\xEDk"
   last: Hasilik
   year: ''
@@ -2198,32 +2224,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: "Veronika Bachanov\xE1"
-  last: Bachanova
-  year: ''
-  sex: "\u017Eena"
-  position: profesorka
-  field: "hematol\xF3gia a onkol\xF3gia"
-  pribeh: "Medic\xEDnu vy\u0161tudovala na UK v Bratislave. V Minneapolise prestavuje\
-    \ imunitn\xE9 bunky CAR-T a NK na lovcov lymf\xF3mov a leuk\xE9mi\xED."
-  affiliation: University of Minnesota
-  city: Minneapolis
-  country: USA
-  hindex: 60
-  scholar: https://scholar.google.com/citations?user=1hzFH18AAAAJ
-  last_update: '2026-12-08'
-  links:
-  - - web
-    - https://cancer.umn.edu/staff/veronika-bachanova
-  img: Veronika_Bachanova_size_280px.jpg
-  countryurl: USA
-  fieldurl: hematologia_a_onkologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesorka
-  affiliationurl: University_of_Minnesota
-  cityurl: Minneapolis
-  sexurl: zena
 - name: "Milo\u0161 T\xF3th"
   last: Toth
   year: ''
@@ -2504,6 +2504,37 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "Martin Kr\u0161\u0161\xE1k"
+  last: Krssak
+  year: 1969
+  sex: "mu\u017E"
+  position: docent
+  field: "lek\xE1rska fyzika"
+  pribeh: "Vo Viedni meria pe\u010De\u0148 a sval spektroskopiou magnetickej rezonancie:\
+    \ metabolizmus u\u0148ho vidno sk\xF4r, ne\u017E ho uc\xEDti sk\xFAmavka."
+  affiliation: Medical University of Vienna
+  city: "Viede\u0148"
+  country: "Rak\xFAsko"
+  hindex: 58
+  scholar: https://scholar.google.com/citations?hl=en&amp;user=Ynt9VvUAAAAJ
+  last_update: '2026-12-26'
+  links:
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Martin_Krssak2
+  - - web
+    - https://www.meduniwien.ac.at/hp/programs-endocrinology/supervisors-topics/krssak-martin/
+  - - "\u017Eivotopis"
+    - files/cv_Martin_Krssak.pdf
+  img: Martin_Krssak_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Rakusko
+  fieldurl: lekarska_fyzika
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docent
+  affiliationurl: Medical_University_of_Vienna
+  cityurl: Vieden
+  sexurl: muz
 - name: "Martin Mar\u0161ala"
   last: Marsala
   year: ''
@@ -2662,37 +2693,6 @@
   positionurl: vedec
   affiliationurl: Karolinska_Institutet
   cityurl: Stockholm
-  sexurl: muz
-- name: "Martin Kr\u0161\u0161\xE1k"
-  last: Krssak
-  year: 1969
-  sex: "mu\u017E"
-  position: docent
-  field: "lek\xE1rska fyzika"
-  pribeh: "Vo Viedni meria pe\u010De\u0148 a sval spektroskopiou magnetickej rezonancie:\
-    \ metabolizmus u\u0148ho vidno sk\xF4r, ne\u017E ho uc\xEDti sk\xFAmavka."
-  affiliation: Medical University of Vienna
-  city: "Viede\u0148"
-  country: "Rak\xFAsko"
-  hindex: 57
-  scholar: https://scholar.google.com/citations?hl=en&amp;user=Ynt9VvUAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Martin_Krssak2
-  - - web
-    - https://www.meduniwien.ac.at/hp/programs-endocrinology/supervisors-topics/krssak-martin/
-  - - "\u017Eivotopis"
-    - files/cv_Martin_Krssak.pdf
-  img: Martin_Krssak_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Rakusko
-  fieldurl: lekarska_fyzika
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docent
-  affiliationurl: Medical_University_of_Vienna
-  cityurl: Vieden
   sexurl: muz
 - name: Juraj Parajka
   last: Parajka
@@ -6128,6 +6128,35 @@
   affiliationurl: Google
   cityurl: Mountain_View
   sexurl: muz
+- name: "Juraj Kab\xE1t"
+  last: Kabat
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "imunol\xF3gia"
+  pribeh: "Imunol\xF3gia n\xE1dorov: vie, kedy T-bunka n\xE1dor vid\xED a kedy si\
+    \ pred n\xEDm zatvor\xED o\u010Di."
+  affiliation: National Institutes of Health
+  city: Rockville
+  country: USA
+  hindex: 45
+  scholar: https://scholar.google.com/citations?user=tiDMmMYAAAAJ
+  last_update: '2026-12-26'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/kabat-juraj-1a784b5/
+  - - ResearchGate
+    - https://www.researchgate.net/scientific-contributions/Juraj-Kabat-2045003947
+  img: Juraj_Kabat_size_280px.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: imunologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: vedec
+  affiliationurl: National_Institutes_of_Health
+  cityurl: Rockville
+  sexurl: muz
 - name: "Peter Kas\xE1k"
   last: Kasak
   year: ''
@@ -6416,35 +6445,6 @@
   positionurl: profesor
   affiliationurl: Univerzita_Karlova
   cityurl: Praha
-  sexurl: muz
-- name: "Juraj Kab\xE1t"
-  last: Kabat
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "imunol\xF3gia"
-  pribeh: "Imunol\xF3gia n\xE1dorov: vie, kedy T-bunka n\xE1dor vid\xED a kedy si\
-    \ pred n\xEDm zatvor\xED o\u010Di."
-  affiliation: National Institutes of Health
-  city: Rockville
-  country: USA
-  hindex: 44
-  scholar: https://scholar.google.com/citations?user=tiDMmMYAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/kabat-juraj-1a784b5/
-  - - ResearchGate
-    - https://www.researchgate.net/scientific-contributions/Juraj-Kabat-2045003947
-  img: Juraj_Kabat_size_280px.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: imunologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: vedec
-  affiliationurl: National_Institutes_of_Health
-  cityurl: Rockville
   sexurl: muz
 - name: "Iwar Klime\u0161"
   last: Klimes
@@ -7175,6 +7175,41 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: zena
+- name: "Ivan \u0160imko"
+  last: Simko
+  year: null
+  sex: "mu\u017E"
+  position: vedec
+  field: "genetika rastl\xEDn"
+  pribeh: "Na americkom ministerstve po\u013Enohospod\xE1rstva \u0161\u013Eacht\xED\
+    \ \u0161al\xE1t genetikou, aby odolnos\u0165 nebola folkl\xF3r, ale alela."
+  affiliation: U.S. Department of Agriculture
+  city: Salinas
+  country: USA
+  hindex: 42
+  scholar: https://scholar.google.com/citations?user=Ghikz7sAAAAJ&oi=ao
+  last_update: '2026-12-26'
+  links:
+  - - lab
+    - https://www.researchgate.net/lab/Ivan-Simko-Lab
+  - - loop
+    - https://loop.frontiersin.org/people/391173/overview
+  - - orcid
+    - https://orcid.org/0000-0002-8769-8477
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Ivan-Simko-4
+  - - web
+    - https://www.ars.usda.gov/people-locations/person/?person-id=39590
+  img: Ivan_Simko_size_280px.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: genetika_rastlin
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: vedec
+  affiliationurl: U.S._Department_of_Agriculture
+  cityurl: Salinas
+  sexurl: muz
 - name: "Martin Tak\xE1\u010D"
   last: Takac
   year: '1986'
@@ -7694,41 +7729,6 @@
   positionurl: profesor
   affiliationurl: Masarykova_univerzita
   cityurl: Brno
-  sexurl: muz
-- name: "Ivan \u0160imko"
-  last: Simko
-  year: null
-  sex: "mu\u017E"
-  position: vedec
-  field: "genetika rastl\xEDn"
-  pribeh: "Na americkom ministerstve po\u013Enohospod\xE1rstva \u0161\u013Eacht\xED\
-    \ \u0161al\xE1t genetikou, aby odolnos\u0165 nebola folkl\xF3r, ale alela."
-  affiliation: U.S. Department of Agriculture
-  city: Salinas
-  country: USA
-  hindex: 41
-  scholar: https://scholar.google.com/citations?user=Ghikz7sAAAAJ&oi=ao
-  last_update: '2026-09-06'
-  links:
-  - - lab
-    - https://www.researchgate.net/lab/Ivan-Simko-Lab
-  - - loop
-    - https://loop.frontiersin.org/people/391173/overview
-  - - orcid
-    - https://orcid.org/0000-0002-8769-8477
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Ivan-Simko-4
-  - - web
-    - https://www.ars.usda.gov/people-locations/person/?person-id=39590
-  img: Ivan_Simko_size_280px.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: genetika_rastlin
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: vedec
-  affiliationurl: U.S._Department_of_Agriculture
-  cityurl: Salinas
   sexurl: muz
 - name: "Adam Toma\u0161ov\xFDch"
   last: Tomasovych
@@ -8931,6 +8931,38 @@
   affiliationurl: Univerzita_Pavla_Jozefa_Safarika
   cityurl: Kosice
   sexurl: muz
+- name: "Csaba B\xF6d\xF6r"
+  last: Bodor
+  year: 1982
+  sex: "mu\u017E"
+  position: profesor
+  field: "onkohematol\xF3gia"
+  pribeh: "Narodil sa v Nitre a zmaturoval na ma\u010Farskom gymn\xE1ziu na Dunajskej\
+    \ ulici v Bratislave. Na Semmelweisovej univerzite v Budape\u0161ti vedie skupinu\
+    \ molekul\xE1rnej onkohematol\xF3gie a h\u013Ead\xE1 mut\xE1cie, z ktor\xFDch\
+    \ vznikaj\xFA lymf\xF3my."
+  affiliation: Semmelweisova univerzita
+  city: "Budape\u0161\u0165"
+  country: "Ma\u010Farsko"
+  hindex: 38
+  scholar: https://scholar.google.com/citations?user=ZQdm-A0AAAAJ
+  last_update: '2026-12-26'
+  links:
+  - - web
+    - https://scholar.semmelweis.hu/bodorc/cv/
+  - - "wikip\xE9dia"
+    - https://hu.wikipedia.org/wiki/B%C3%B6d%C3%B6r_Csaba
+  img: Csaba_Bodor_size_280px.jpg
+  countryurl: Madarsko
+  fieldurl: onkohematologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  area2: "biol\xF3gia"
+  area2url: biologia
+  positionurl: profesor
+  affiliationurl: Semmelweisova_univerzita
+  cityurl: Budapest
+  sexurl: muz
 - name: "Marek Chmel\xEDk"
   last: Chmelik
   year: 1980
@@ -9363,38 +9395,6 @@
   positionurl: vedec
   affiliationurl: Slovenska_akademia_vied
   cityurl: Kosice
-  sexurl: muz
-- name: "Csaba B\xF6d\xF6r"
-  last: Bodor
-  year: 1982
-  sex: "mu\u017E"
-  position: profesor
-  field: "onkohematol\xF3gia"
-  pribeh: "Narodil sa v Nitre a zmaturoval na ma\u010Farskom gymn\xE1ziu na Dunajskej\
-    \ ulici v Bratislave. Na Semmelweisovej univerzite v Budape\u0161ti vedie skupinu\
-    \ molekul\xE1rnej onkohematol\xF3gie a h\u013Ead\xE1 mut\xE1cie, z ktor\xFDch\
-    \ vznikaj\xFA lymf\xF3my."
-  affiliation: Semmelweisova univerzita
-  city: "Budape\u0161\u0165"
-  country: "Ma\u010Farsko"
-  hindex: 37
-  scholar: https://scholar.google.com/citations?user=ZQdm-A0AAAAJ
-  last_update: '2026-11-09'
-  links:
-  - - web
-    - https://scholar.semmelweis.hu/bodorc/cv/
-  - - "wikip\xE9dia"
-    - https://hu.wikipedia.org/wiki/B%C3%B6d%C3%B6r_Csaba
-  img: Csaba_Bodor_size_280px.jpg
-  countryurl: Madarsko
-  fieldurl: onkohematologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  area2: "biol\xF3gia"
-  area2url: biologia
-  positionurl: profesor
-  affiliationurl: Semmelweisova_univerzita
-  cityurl: Budapest
   sexurl: muz
 - name: "Milan \u010Cert\xEDk"
   last: Certik
@@ -10623,6 +10623,34 @@
   affiliationurl: Univerzita_svateho_Cyrila_a_Metoda_v_Trnave
   cityurl: Trnava
   sexurl: muz
+- name: "Jan Val\xED\u010Dek"
+  last: Valicek
+  year: '1976'
+  sex: "mu\u017E"
+  position: profesor
+  field: "v\xFDrobn\xE9 technol\xF3gie"
+  pribeh: "Vodn\xFDm l\xFA\u010Dom s pieskom re\u017Ee oce\u013E a z drsnosti rezu\
+    \ vy\u010D\xEDta, ak\xE9 nap\xE4tie v materi\xE1li ostalo."
+  affiliation: "Slovensk\xE1 po\u013Enohospod\xE1rska univerzita"
+  city: Nitra
+  country: Slovensko
+  hindex: 36
+  scholar: https://scholar.google.com/citations?user=fLkoaLsAAAAJ
+  last_update: '2026-12-26'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-9522-7974
+  - - web
+    - https://www.portalvs.sk/regzam/detail/27451
+  img: Jan_Valicek_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: vyrobne_technologie
+  area: "in\u017Einierstvo"
+  areaurl: inzinierstvo
+  positionurl: profesor
+  affiliationurl: Slovenska_polnohospodarska_univerzita
+  cityurl: Nitra
+  sexurl: muz
 - name: Martin Venhart
   last: Venhart
   year: 1981
@@ -11387,34 +11415,6 @@
   positionurl: docent
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
-  sexurl: muz
-- name: "Jan Val\xED\u010Dek"
-  last: Valicek
-  year: '1976'
-  sex: "mu\u017E"
-  position: profesor
-  field: "v\xFDrobn\xE9 technol\xF3gie"
-  pribeh: "Vodn\xFDm l\xFA\u010Dom s pieskom re\u017Ee oce\u013E a z drsnosti rezu\
-    \ vy\u010D\xEDta, ak\xE9 nap\xE4tie v materi\xE1li ostalo."
-  affiliation: "Slovensk\xE1 po\u013Enohospod\xE1rska univerzita"
-  city: Nitra
-  country: Slovensko
-  hindex: 35
-  scholar: https://scholar.google.com/citations?user=fLkoaLsAAAAJ
-  last_update: '2026-09-30'
-  links:
-  - - orcid
-    - https://orcid.org/0000-0002-9522-7974
-  - - web
-    - https://www.portalvs.sk/regzam/detail/27451
-  img: Jan_Valicek_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: vyrobne_technologie
-  area: "in\u017Einierstvo"
-  areaurl: inzinierstvo
-  positionurl: profesor
-  affiliationurl: Slovenska_polnohospodarska_univerzita
-  cityurl: Nitra
   sexurl: muz
 - name: "Iveta Waczul\xEDkov\xE1"
   last: Waczulikova
