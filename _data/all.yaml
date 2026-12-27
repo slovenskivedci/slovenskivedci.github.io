@@ -569,6 +569,36 @@
   affiliationurl: University_of_Ottawa
   cityurl: Ottawa
   sexurl: muz
+- name: Peter Boor
+  last: Boor
+  year: 1979
+  sex: "mu\u017E"
+  position: docent
+  field: "patol\xF3gia"
+  pribeh: "V Aachene \u010D\xEDta obli\u010Dkov\xE9 tkanivo ako mapu fibr\xF3zy, a\
+    \ patol\xF3gia u\u0148ho nie je koniec pr\xEDbehu, ale za\u010Diatok lie\u010D\
+    by."
+  affiliation: RWTH Aachen
+  city: Aachen
+  country: Nemecko
+  hindex: 91
+  scholar: https://scholar.google.com/citations?hl=en&amp;user=5d0eNiEAAAAJ
+  last_update: '2026-12-27'
+  links:
+  - - web
+    - https://www.ukaachen.de/kliniken-institute/institut-fuer-pathologie/forschung/labooratory-of-nephropathology/
+  - - "\u017Eivotopis"
+    - https://www.imbm.sk/wp-content/uploads/2018/01/cv-english-pb.pdf
+  img: Peter_Boor_size_280px.jpeg
+  update_status: UPDATED
+  countryurl: Nemecko
+  fieldurl: patologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docent
+  affiliationurl: RWTH_Aachen
+  cityurl: Aachen
+  sexurl: muz
 - name: "\u0160tefan Matej\u010D\xEDk"
   last: Matejcik
   year: 1968
@@ -597,36 +627,6 @@
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
-  sexurl: muz
-- name: Peter Boor
-  last: Boor
-  year: 1979
-  sex: "mu\u017E"
-  position: docent
-  field: "patol\xF3gia"
-  pribeh: "V Aachene \u010D\xEDta obli\u010Dkov\xE9 tkanivo ako mapu fibr\xF3zy, a\
-    \ patol\xF3gia u\u0148ho nie je koniec pr\xEDbehu, ale za\u010Diatok lie\u010D\
-    by."
-  affiliation: RWTH Aachen
-  city: Aachen
-  country: Nemecko
-  hindex: 90
-  scholar: https://scholar.google.com/citations?hl=en&amp;user=5d0eNiEAAAAJ
-  last_update: '2026-12-02'
-  links:
-  - - web
-    - https://www.ukaachen.de/kliniken-institute/institut-fuer-pathologie/forschung/labooratory-of-nephropathology/
-  - - "\u017Eivotopis"
-    - https://www.imbm.sk/wp-content/uploads/2018/01/cv-english-pb.pdf
-  img: Peter_Boor_size_280px.jpeg
-  update_status: UPDATED
-  countryurl: Nemecko
-  fieldurl: patologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docent
-  affiliationurl: RWTH_Aachen
-  cityurl: Aachen
   sexurl: muz
 - name: Radko Mesiar
   last: Mesiar
@@ -2402,6 +2402,37 @@
   affiliationurl: Montanuniversitat_Leoben
   cityurl: Leoben
   sexurl: muz
+- name: "Michal Mokr\xFD"
+  last: Mokry
+  year: 1982
+  sex: "mu\u017E"
+  position: docent
+  field: "kardiol\xF3gia"
+  pribeh: "V Utrechte opravuje srdcia od plodu po dospel\xE9ho: najmen\u0161ia chlop\u0148\
+    a m\xE1 u\u0148ho najv\xE4\u010D\u0161\xED dramatick\xFD obl\xFAk."
+  affiliation: University Medical Center Utrecht
+  city: Utrecht
+  country: Holandsko
+  hindex: 59
+  scholar: https://scholar.google.com/citations?hl=en&amp;user=rX7GiUAAAAAJ
+  last_update: '2026-12-27'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/michalmokry/?originalSubdomain=nl
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Michal_Mokry
+  - - web
+    - https://www.umcutrecht.nl/en/research/researchers/mokry-michal-m
+  img: Michal_Mokry_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Holandsko
+  fieldurl: kardiologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docent
+  affiliationurl: University_Medical_Center_Utrecht
+  cityurl: Utrecht
+  sexurl: muz
 - name: "Vladim\xEDr Sl\xE1dek"
   last: Sladek
   year: 1954
@@ -2566,37 +2597,6 @@
   affiliationurl: University_of_California__San_Diego
   cityurl: San_Diego
   sexurl: muz
-- name: "Michal Mokr\xFD"
-  last: Mokry
-  year: 1982
-  sex: "mu\u017E"
-  position: docent
-  field: "kardiol\xF3gia"
-  pribeh: "V Utrechte opravuje srdcia od plodu po dospel\xE9ho: najmen\u0161ia chlop\u0148\
-    a m\xE1 u\u0148ho najv\xE4\u010D\u0161\xED dramatick\xFD obl\xFAk."
-  affiliation: University Medical Center Utrecht
-  city: Utrecht
-  country: Holandsko
-  hindex: 58
-  scholar: https://scholar.google.com/citations?hl=en&amp;user=rX7GiUAAAAAJ
-  last_update: '2026-11-04'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/michalmokry/?originalSubdomain=nl
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Michal_Mokry
-  - - web
-    - https://www.umcutrecht.nl/en/research/researchers/mokry-michal-m
-  img: Michal_Mokry_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Holandsko
-  fieldurl: kardiologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docent
-  affiliationurl: University_Medical_Center_Utrecht
-  cityurl: Utrecht
-  sexurl: muz
 - name: "Marek \u017Div\u010D\xE1k"
   last: Zivcak
   year: ''
@@ -2694,6 +2694,39 @@
   affiliationurl: Karolinska_Institutet
   cityurl: Stockholm
   sexurl: muz
+- name: "M\xE1ria Omastov\xE1"
+  last: Omastova
+  year: 1962-2024
+  sex: "\u017Eena"
+  position: "vedky\u0148a"
+  field: "materi\xE1lov\xE1 ch\xE9mia"
+  pribeh: "Vodiv\xE9 polym\xE9ry a nanoplniv\xE1: plastu k\xE1zala vies\u0165 pr\xFA\
+    d, nielen ta\u0161ku z obchodu."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 57
+  scholar: https://scholar.google.sk/citations?user=8X3B8LAAAAAJ&hl=en&oi=ao
+  last_update: '2026-12-27'
+  links:
+  - - ESET Science Award
+    - https://www.esetscienceaward.sk/sk/finalisti/maria-omastova
+  - - web
+    - http://www.polymer.sav.sk/OKM
+  - - "\u017Eivotopis"
+    - https://drive.google.com/file/d/1N08kDcSaK0QsIq5_lGpbp-D4Xp1e7xGO/view?usp=sharing
+  img: Maria_Omastova_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: materialova_chemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  area2: "materi\xE1ly"
+  area2url: materialy
+  positionurl: vedkyna
+  affiliationurl: Slovenska_akademia_vied
+  cityurl: Bratislava
+  sexurl: zena
 - name: Juraj Parajka
   last: Parajka
   year: ''
@@ -3039,39 +3072,6 @@
   affiliationurl: ETH_Zurich
   cityurl: Zurich
   sexurl: muz
-- name: "M\xE1ria Omastov\xE1"
-  last: Omastova
-  year: 1962-2024
-  sex: "\u017Eena"
-  position: "vedky\u0148a"
-  field: "materi\xE1lov\xE1 ch\xE9mia"
-  pribeh: "Vodiv\xE9 polym\xE9ry a nanoplniv\xE1: plastu k\xE1zala vies\u0165 pr\xFA\
-    d, nielen ta\u0161ku z obchodu."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 56
-  scholar: https://scholar.google.sk/citations?user=8X3B8LAAAAAJ&hl=en&oi=ao
-  last_update: '2026-10-04'
-  links:
-  - - ESET Science Award
-    - https://www.esetscienceaward.sk/sk/finalisti/maria-omastova
-  - - web
-    - http://www.polymer.sav.sk/OKM
-  - - "\u017Eivotopis"
-    - https://drive.google.com/file/d/1N08kDcSaK0QsIq5_lGpbp-D4Xp1e7xGO/view?usp=sharing
-  img: Maria_Omastova_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: materialova_chemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  area2: "materi\xE1ly"
-  area2url: materialy
-  positionurl: vedkyna
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
-  sexurl: zena
 - name: "Peter \u0160ebo"
   last: Sebo
   year: 1960
@@ -4665,6 +4665,60 @@
   affiliationurl: Ostravska_univerzita
   cityurl: Ostrava
   sexurl: muz
+- name: "Nat\xE1lia Ku\u010D\xEDrkov\xE1"
+  last: Kucirkova
+  year: 1985
+  sex: "\u017Eena"
+  position: profesorka
+  field: "ran\xE9 detstvo a v\xFDvoj det\xED"
+  pribeh: "V Stavangeri sk\xFAma, ako mal\xE9 deti \u010D\xEDtaj\xFA na papieri aj\
+    \ na tablete: dobr\xE1 detsk\xE1 aplik\xE1cia m\xE1 by\u0165 knihou, nie v\xFD\
+    hern\xFDm automatom."
+  affiliation: University of Stavanger
+  city: Stavanger
+  country: "N\xF3rsko"
+  hindex: 49
+  scholar: https://scholar.google.com/citations?user=wOkUZGAAAAAJ&hl=en
+  last_update: '2026-12-27'
+  links:
+  - - blog
+    - https://www.nataliakucirkova.com
+  - - Forbes
+    - https://www.forbes.sk/skuma-vplyv-digitalnych-technologii-na-deti-poradila-si-aj-s-tym-ze-ju-ako-zenu-vo-vede-podcenovali/
+  - - loop
+    - https://loop.frontiersin.org/people/86646/overview
+  - - "na\u0161i a svetov\xED"
+    - https://slovensko.rtvs.sk/rubriky/nasi-a-svetovi/95193/nasi-a-svetovi-natalia-kucirkova
+  - - orcid
+    - https://orcid.org/0000-0002-2805-1745
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Natalia-Kucirkova
+  - - sme.sk
+    - https://tech.sme.sk/c/22808640/vedkyna-kucirkova-knizky-na-mieru-pre-deti-su-popularne-no-casto-zle-spravene.html
+  - - twitter
+    - https://twitter.com/NKucirkova
+  - - University of Stavanger
+    - https://www.uis.no/en/award-uis-professor-strong-international-competition
+  - - web
+    - https://www.uis.no/en/profile/535
+  - - "wikip\xE9dia"
+    - https://en.wikipedia.org/wiki/Natalia_Kucirkova
+  - - youtube
+    - https://www.youtube.com/watch?v=IZ6TdcM1g94
+  img: Natalia_Kucirkova_size_280px.jpg
+  photos_alt:
+  - alt/Natalia_Kucirkova_alt1.jpg
+  - alt/Natalia_Kucirkova_alt2.jpg
+  - alt/Natalia_Kucirkova_alt3.jpg
+  update_status: UPDATED
+  countryurl: Norsko
+  fieldurl: rane_detstvo_a_vyvoj_deti
+  area: "spolo\u010Densk\xE9 vedy"
+  areaurl: spolocenske_vedy
+  positionurl: profesorka
+  affiliationurl: University_of_Stavanger
+  cityurl: Stavanger
+  sexurl: zena
 - name: Tivadar Tulassay
   last: Tulassay
   year: 1949
@@ -4962,60 +5016,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: "Nat\xE1lia Ku\u010D\xEDrkov\xE1"
-  last: Kucirkova
-  year: 1985
-  sex: "\u017Eena"
-  position: profesorka
-  field: "ran\xE9 detstvo a v\xFDvoj det\xED"
-  pribeh: "V Stavangeri sk\xFAma, ako mal\xE9 deti \u010D\xEDtaj\xFA na papieri aj\
-    \ na tablete: dobr\xE1 detsk\xE1 aplik\xE1cia m\xE1 by\u0165 knihou, nie v\xFD\
-    hern\xFDm automatom."
-  affiliation: University of Stavanger
-  city: Stavanger
-  country: "N\xF3rsko"
-  hindex: 48
-  scholar: https://scholar.google.com/citations?user=wOkUZGAAAAAJ&hl=en
-  last_update: '2026-10-30'
-  links:
-  - - blog
-    - https://www.nataliakucirkova.com
-  - - Forbes
-    - https://www.forbes.sk/skuma-vplyv-digitalnych-technologii-na-deti-poradila-si-aj-s-tym-ze-ju-ako-zenu-vo-vede-podcenovali/
-  - - loop
-    - https://loop.frontiersin.org/people/86646/overview
-  - - "na\u0161i a svetov\xED"
-    - https://slovensko.rtvs.sk/rubriky/nasi-a-svetovi/95193/nasi-a-svetovi-natalia-kucirkova
-  - - orcid
-    - https://orcid.org/0000-0002-2805-1745
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Natalia-Kucirkova
-  - - sme.sk
-    - https://tech.sme.sk/c/22808640/vedkyna-kucirkova-knizky-na-mieru-pre-deti-su-popularne-no-casto-zle-spravene.html
-  - - twitter
-    - https://twitter.com/NKucirkova
-  - - University of Stavanger
-    - https://www.uis.no/en/award-uis-professor-strong-international-competition
-  - - web
-    - https://www.uis.no/en/profile/535
-  - - "wikip\xE9dia"
-    - https://en.wikipedia.org/wiki/Natalia_Kucirkova
-  - - youtube
-    - https://www.youtube.com/watch?v=IZ6TdcM1g94
-  img: Natalia_Kucirkova_size_280px.jpg
-  photos_alt:
-  - alt/Natalia_Kucirkova_alt1.jpg
-  - alt/Natalia_Kucirkova_alt2.jpg
-  - alt/Natalia_Kucirkova_alt3.jpg
-  update_status: UPDATED
-  countryurl: Norsko
-  fieldurl: rane_detstvo_a_vyvoj_deti
-  area: "spolo\u010Densk\xE9 vedy"
-  areaurl: spolocenske_vedy
-  positionurl: profesorka
-  affiliationurl: University_of_Stavanger
-  cityurl: Stavanger
-  sexurl: zena
 - name: "Branislav Kveto\u0148"
   last: Kveton
   year: ''
@@ -6479,6 +6479,35 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
+- name: "Martin Luk\xE1\u010D"
+  last: Lukac
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "ekol\xF3gia"
+  pribeh: "Vt\xE1ky, lesy a kl\xEDma v Readingu: ekol\xF3gia, ktor\xE1 s\u010D\xED\
+    tava spev aj ticho po \u0165a\u017Ebe."
+  affiliation: University of Reading
+  city: Reading
+  country: "Ve\u013Ek\xE1 Brit\xE1nia"
+  hindex: 44
+  scholar: https://scholar.google.com/citations?user=K0dUsrwAAAAJ&hl=en
+  last_update: '2026-12-27'
+  links:
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Martin-Lukac-4
+  - - web
+    - https://www.reading.ac.uk/apd/staff/m-lukac.aspx
+  img: Martin_Lukac_size_280px.png
+  update_status: UPDATED
+  countryurl: Velka_Britania
+  fieldurl: ekologia
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: profesor
+  affiliationurl: University_of_Reading
+  cityurl: Reading
+  sexurl: muz
 - name: "Pavol Szomol\xE1nyi"
   last: Szomolanyi
   year: 1966
@@ -6665,35 +6694,6 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: muz
-- name: "Martin Luk\xE1\u010D"
-  last: Lukac
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "ekol\xF3gia"
-  pribeh: "Vt\xE1ky, lesy a kl\xEDma v Readingu: ekol\xF3gia, ktor\xE1 s\u010D\xED\
-    tava spev aj ticho po \u0165a\u017Ebe."
-  affiliation: University of Reading
-  city: Reading
-  country: "Ve\u013Ek\xE1 Brit\xE1nia"
-  hindex: 43
-  scholar: https://scholar.google.com/citations?user=K0dUsrwAAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Martin-Lukac-4
-  - - web
-    - https://www.reading.ac.uk/apd/staff/m-lukac.aspx
-  img: Martin_Lukac_size_280px.png
-  update_status: UPDATED
-  countryurl: Velka_Britania
-  fieldurl: ekologia
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: profesor
-  affiliationurl: University_of_Reading
-  cityurl: Reading
-  sexurl: muz
 - name: Zdenko Machala
   last: Machala
   year: 1974
@@ -6879,6 +6879,43 @@
   positionurl: docent
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
+  sexurl: muz
+- name: "Miroslav Dud\xEDk"
+  last: Dudik
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "strojov\xE9 u\u010Denie"
+  pribeh: "Vo v\xFDskume Microsoftu u\u010D\xED stroje \u0161tatistiku s te\xF3riou:\
+    \ learning, ktor\xFD vie, pre\u010Do sa nem\xFDli \u2014 ke\u010F sa nem\xFDli."
+  affiliation: Microsoft Research
+  city: New York
+  country: USA
+  hindex: 42
+  scholar: https://scholar.google.com/citations?user=wYMTld8AAAAJ&
+  last_update: '2026-12-27'
+  links:
+  - - dblp
+    - https://dblp.org/pid/30/2146.html
+  - - IOI
+    - https://stats.ioinformatics.org/people/1613
+  - - LinkedIn
+    - https://www.linkedin.com/in/mdudik/
+  - - SlidesLive
+    - https://slideslive.at/s/miro-dudik-19100
+  - - web
+    - https://www.microsoft.com/en-us/research/people/mdudik/
+  img: Miro_Dudik_size_280px.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: strojove_ucenie
+  area: "umel\xE1 inteligencia"
+  areaurl: umela_inteligencia
+  area2: "biol\xF3gia"
+  area2url: biologia
+  positionurl: vedec
+  affiliationurl: Microsoft_Research
+  cityurl: New_York
   sexurl: muz
 - name: "Du\u0161an G\xF6m\xF6ry"
   last: Gomory
@@ -7381,43 +7418,6 @@
   positionurl: profesor
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
-  sexurl: muz
-- name: "Miroslav Dud\xEDk"
-  last: Dudik
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "strojov\xE9 u\u010Denie"
-  pribeh: "Vo v\xFDskume Microsoftu u\u010D\xED stroje \u0161tatistiku s te\xF3riou:\
-    \ learning, ktor\xFD vie, pre\u010Do sa nem\xFDli \u2014 ke\u010F sa nem\xFDli."
-  affiliation: Microsoft Research
-  city: New York
-  country: USA
-  hindex: 41
-  scholar: https://scholar.google.com/citations?user=wYMTld8AAAAJ&
-  last_update: '2026-09-27'
-  links:
-  - - dblp
-    - https://dblp.org/pid/30/2146.html
-  - - IOI
-    - https://stats.ioinformatics.org/people/1613
-  - - LinkedIn
-    - https://www.linkedin.com/in/mdudik/
-  - - SlidesLive
-    - https://slideslive.at/s/miro-dudik-19100
-  - - web
-    - https://www.microsoft.com/en-us/research/people/mdudik/
-  img: Miro_Dudik_size_280px.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: strojove_ucenie
-  area: "umel\xE1 inteligencia"
-  areaurl: umela_inteligencia
-  area2: "biol\xF3gia"
-  area2url: biologia
-  positionurl: vedec
-  affiliationurl: Microsoft_Research
-  cityurl: New_York
   sexurl: muz
 - name: "J\xE1n Kormanec"
   last: Kormanec
@@ -12107,6 +12107,41 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
+- name: "Veronika Ostatn\xE1"
+  last: Ostatna
+  year: ''
+  sex: "\u017Eena"
+  position: "vedky\u0148a"
+  field: "bioelektroch\xE9mia"
+  pribeh: "V Brne meria prote\xEDny na elektr\xF3de: biofyzika, ktor\xE1 denatur\xE1\
+    cii d\xE1va voltamp\xE9rov\xFD podpis."
+  affiliation: "\u010Cesk\xE1 akad\xE9mia vied"
+  city: Brno
+  country: "\u010Cesko"
+  hindex: 34
+  scholar: https://scholar.google.com/citations?hl=en&user=ZezlLfEAAAAJ
+  last_update: '2026-12-27'
+  links:
+  - - academia.edu
+    - https://independent.academia.edu/VeronikaOstatna
+  - - orcid
+    - https://orcid.org/0000-0001-5721-1608
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Veronika-Ostatna
+  - - web
+    - https://www.ibp.cz/cs/vyzkum/oddeleni/biofyzikalni-chemie-a-molekularni-onkologie/zamestnanci/129
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/JAC-7003-2023
+  img: Veronika_Ostatna_size_280px.jpeg
+  update_status: UPDATED
+  countryurl: Cesko
+  fieldurl: bioelektrochemia
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: vedkyna
+  affiliationurl: Ceska_akademia_vied
+  cityurl: Brno
+  sexurl: zena
 - name: Marek Piliarik
   last: Piliarik
   year: ''
@@ -13005,41 +13040,6 @@
   affiliationurl: Breda_University_of_Applied_Sciences
   cityurl: Breda
   sexurl: muz
-- name: "Veronika Ostatn\xE1"
-  last: Ostatna
-  year: ''
-  sex: "\u017Eena"
-  position: "vedky\u0148a"
-  field: "bioelektroch\xE9mia"
-  pribeh: "V Brne meria prote\xEDny na elektr\xF3de: biofyzika, ktor\xE1 denatur\xE1\
-    cii d\xE1va voltamp\xE9rov\xFD podpis."
-  affiliation: "\u010Cesk\xE1 akad\xE9mia vied"
-  city: Brno
-  country: "\u010Cesko"
-  hindex: 33
-  scholar: https://scholar.google.com/citations?hl=en&user=ZezlLfEAAAAJ
-  last_update: '2026-08-25'
-  links:
-  - - academia.edu
-    - https://independent.academia.edu/VeronikaOstatna
-  - - orcid
-    - https://orcid.org/0000-0001-5721-1608
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Veronika-Ostatna
-  - - web
-    - https://www.ibp.cz/cs/vyzkum/oddeleni/biofyzikalni-chemie-a-molekularni-onkologie/zamestnanci/129
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/JAC-7003-2023
-  img: Veronika_Ostatna_size_280px.jpeg
-  update_status: UPDATED
-  countryurl: Cesko
-  fieldurl: bioelektrochemia
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: vedkyna
-  affiliationurl: Ceska_akademia_vied
-  cityurl: Brno
-  sexurl: zena
 - name: "Franti\u0161ek Petrovi\u010D"
   last: Petrovic
   year: ''
@@ -13943,6 +13943,37 @@
   affiliationurl: Univerzita_Karlova
   cityurl: Praha
   sexurl: muz
+- name: Marek Petrik
+  last: Petrik
+  year: ''
+  sex: "mu\u017E"
+  position: docent
+  field: "posil\u0148ovan\xE9 u\u010Denie"
+  pribeh: "Informatiku vy\u0161tudoval na UK v Bratislave, dnes je na University of\
+    \ New Hampshire. U\u010D\xED posil\u0148ovan\xE9 u\u010Denie opatrnosti, aby sa\
+    \ rozhodovalo dobre aj vtedy, ke\u010F d\xE1ta nehovoria cel\xFA pravdu."
+  affiliation: University of New Hampshire
+  city: Durham
+  country: USA
+  hindex: 32
+  scholar: https://scholar.google.com/citations?user=yT-xSLoAAAAJ
+  last_update: '2026-12-27'
+  links:
+  - - web
+    - https://ceps.unh.edu/person/marek-petrik
+  - - "\u017Eivotopis"
+    - https://www.cs.unh.edu/~mpetrik/pub/CV.pdf
+  img: Marek_Petrik_size_280px.jpg
+  countryurl: USA
+  fieldurl: posilnovane_ucenie
+  area: "umel\xE1 inteligencia"
+  areaurl: umela_inteligencia
+  area2: informatika
+  area2url: informatika
+  positionurl: docent
+  affiliationurl: University_of_New_Hampshire
+  cityurl: Durham
+  sexurl: muz
 - name: "Daniela Reh\xE1kov\xE1"
   last: Rehakova
   year: 1955
@@ -14777,37 +14808,6 @@
   positionurl: docent
   affiliationurl: Univerzita_Mateja_Bela
   cityurl: Banska_Bystrica
-  sexurl: muz
-- name: Marek Petrik
-  last: Petrik
-  year: ''
-  sex: "mu\u017E"
-  position: docent
-  field: "posil\u0148ovan\xE9 u\u010Denie"
-  pribeh: "Informatiku vy\u0161tudoval na UK v Bratislave, dnes je na University of\
-    \ New Hampshire. U\u010D\xED posil\u0148ovan\xE9 u\u010Denie opatrnosti, aby sa\
-    \ rozhodovalo dobre aj vtedy, ke\u010F d\xE1ta nehovoria cel\xFA pravdu."
-  affiliation: University of New Hampshire
-  city: Durham
-  country: USA
-  hindex: 31
-  scholar: https://scholar.google.com/citations?user=yT-xSLoAAAAJ
-  last_update: '2026-10-12'
-  links:
-  - - web
-    - https://ceps.unh.edu/person/marek-petrik
-  - - "\u017Eivotopis"
-    - https://www.cs.unh.edu/~mpetrik/pub/CV.pdf
-  img: Marek_Petrik_size_280px.jpg
-  countryurl: USA
-  fieldurl: posilnovane_ucenie
-  area: "umel\xE1 inteligencia"
-  areaurl: umela_inteligencia
-  area2: informatika
-  area2url: informatika
-  positionurl: docent
-  affiliationurl: University_of_New_Hampshire
-  cityurl: Durham
   sexurl: muz
 - name: "Gust\xE1v Plesch"
   last: Plesch
