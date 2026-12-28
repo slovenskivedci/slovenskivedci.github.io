@@ -13340,6 +13340,42 @@
   affiliationurl: Technicka_univerzita_v_Kosiciach
   cityurl: Kosice
   sexurl: zena
+- name: "Katalin Bal\xE1zsi"
+  last: Balazsi
+  year: 1978
+  sex: "\u017Eena"
+  position: "vedky\u0148a"
+  field: "materi\xE1lov\xE1 veda"
+  pribeh: "Narodila sa v roku 1978 v \u0160ah\xE1ch. In\u017Einierske \u0161t\xFA\
+    dium materi\xE1lov\xFDch vied ukon\u010Dila v roku 2002 a PhD. v roku 2005 na\
+    \ Fakulte elektrotechniky a informatiky Slovenskej technickej univerzity v Bratislave.\
+    \ Od roku 2006 p\xF4sob\xED v Budape\u0161ti, kde vedie Oddelenie fyziky tenk\xFD\
+    ch vrstiev v HUN-REN Centre for Energy Research. Venuje sa keramick\xFDm materi\xE1\
+    lom, tenk\xFDm vrstv\xE1m a transmisnej elektr\xF3novej mikroskopii."
+  affiliation: HUN-REN Centre for Energy Research
+  city: "Budape\u0161\u0165"
+  country: "Ma\u010Farsko"
+  hindex: 32
+  scholar: https://scholar.google.com/citations?user=D3RV2r4AAAAJ
+  last_update: '2026-12-28'
+  links:
+  - - orcid
+    - https://orcid.org/0000-0002-8929-9672
+  - - web
+    - https://www.ek.hun-ren.hu/en/thin-film-physics-department/
+  - - "\u017Eivotopis"
+    - http://anyagokvilaga.hu/balazsiCV.pdf
+  img: Katalin_Balazsi_size_280px.jpg
+  countryurl: Madarsko
+  fieldurl: materialova_veda
+  area: "materi\xE1ly"
+  areaurl: materialy
+  area2: "ch\xE9mia"
+  area2url: chemia
+  positionurl: vedkyna
+  affiliationurl: HUN-REN_Centre_for_Energy_Research
+  cityurl: Budapest
+  sexurl: zena
 - name: "Eva \u010Cell\xE1rov\xE1"
   last: Cellarova
   year: ''
