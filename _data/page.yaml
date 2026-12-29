@@ -2,8 +2,8 @@ countries:
   "\u0160vaj\u010Diarsko": 12
   "\xCDrsko": 1
   USA: 57
-  Holandsko: 7
-  Slovensko: 248
+  Holandsko: 8
+  Slovensko: 249
   Nemecko: 14
   "N\xF3rsko": 5
   "Ma\u010Farsko": 5
@@ -19,16 +19,16 @@ countries:
   "Saudsk\xE1 Ar\xE1bia": 2
   Izrael: 1
   "D\xE1nsko": 4
+  Katar: 3
   "Est\xF3nsko": 1
-  Katar: 2
   "Rusk\xE1 feder\xE1cia": 1
   "Spojen\xE9 arabsk\xE9 emir\xE1ty": 1
   "\u010C\xEDna": 1
   Japonsko: 1
   "Ju\u017En\xE1 K\xF3rea": 1
   "\u0160panielsko": 1
-man: 396
-woman: 85
+man: 398
+woman: 86
 hindex:
 - 40
 - 53
@@ -107,6 +107,7 @@ hindex:
 - 31
 - 79
 - 64
+- 30
 - 35
 - 46
 - 42
@@ -211,6 +212,7 @@ hindex:
 - 30
 - 32
 - 34
+- 33
 - 42
 - 33
 - 31
@@ -255,6 +257,7 @@ hindex:
 - 53
 - 36
 - 67
+- 35
 - 37
 - 59
 - 40
@@ -519,17 +522,17 @@ affiliation: "['Slovensk\xE1 akad\xE9mia vied','Univerzita Komensk\xE9ho','Slove
   \ University of Vienna','Univerzita Karlova','Univerzita Kon\u0161tant\xEDna Filozofa','Adelaide\
   \ University','\u010Cesk\xE1 zem\u011Bd\u011Blsk\xE1 univerzita v Praze','International\
   \ Institute for Applied Systems Analysis','National Institutes of Health','North\
-  \ Carolina State University','Semmelweisova univerzita','The University of Melbourne','Trnavsk\xE1\
-  \ univerzita','University of Oxford','Univerzita sv\xE4t\xE9ho Cyrila a Metoda v\
-  \ Trnave','\u010Cesk\xE9 vysok\xE9 u\u010Den\xED technick\xE9 v Prahe','Delft University\
-  \ of Technology','ETH Z\xFCrich','Google','KAUST','Karolinska Institutet','Microsoft\
-  \ Research','New York University','Qatar University','Simon Fraser University','Slezsk\xE1\
-  \ univerzita v Opave','Slovensk\xE1 zdravotn\xEDcka univerzita','University of Arizona','University\
-  \ of California, San Diego','University of Minnesota','University of Missouri','University\
-  \ of Stavanger','University of Strathclyde','University of Toronto','University\
-  \ of Zurich','Uppsala University','Vysok\xE9 u\u010Den\xED technick\xE9 v Brn\u011B\
-  ','ANSTO','AQ-BIOS, s.r.o.','Aalborg Universitet','Aalborg University','Adolphe\
-  \ Merkle Institute','Akershus University Hospital','Amazon','Amgen','Apple','Boston\
+  \ Carolina State University','Qatar University','Semmelweisova univerzita','The\
+  \ University of Melbourne','Trnavsk\xE1 univerzita','University of Oxford','Univerzita\
+  \ sv\xE4t\xE9ho Cyrila a Metoda v Trnave','\u010Cesk\xE9 vysok\xE9 u\u010Den\xED\
+  \ technick\xE9 v Prahe','Delft University of Technology','ETH Z\xFCrich','Google','KAUST','Karolinska\
+  \ Institutet','Microsoft Research','New York University','Simon Fraser University','Slezsk\xE1\
+  \ univerzita v Opave','Slovensk\xE1 zdravotn\xEDcka univerzita','University Medical\
+  \ Center Utrecht','University of Arizona','University of California, San Diego','University\
+  \ of Minnesota','University of Missouri','University of Stavanger','University of\
+  \ Strathclyde','University of Toronto','University of Zurich','Uppsala University','Vysok\xE9\
+  \ u\u010Den\xED technick\xE9 v Brn\u011B','ANSTO','AQ-BIOS, s.r.o.','Aalborg Universitet','Aalborg\
+  \ University','Adolphe Merkle Institute','Akershus University Hospital','Amazon','Amgen','Apple','Boston\
   \ University','Breda University of Applied Sciences','Brookhaven National Laboratory','CERN','CSIRO','CY\
   \ Cergy Paris Universit\xE9','Cardiovascular Research Center','Carleton University','Centers\
   \ for Disease Control and Prevention','Central European University','Central Institute\
@@ -562,10 +565,10 @@ affiliation: "['Slovensk\xE1 akad\xE9mia vied','Univerzita Komensk\xE9ho','Slove
   \ College Dublin','U.S. Department of Agriculture','US Food and Drug Administration','UTB\
   \ Zl\xEDn / UP Olomouc','Universit\xE4t Basel','Universit\xE4tsspital Basel','Universit\xE9\
   \ Aix-Marseille','Universit\xE9 Jean Monnet','Universit\xE9 de Lille','University\
-  \ Medical Center Groningen','University Medical Center Utrecht','University of Birmingham','University\
-  \ of Bonn','University of British Columbia','University of California, Berkeley','University\
-  \ of Chicago','University of Colorado Anschutz Medical Campus','University of Edinburgh','University\
-  \ of Essex','University of Fribourg','University of Groningen','University of Hawaii','University\
+  \ Medical Center Groningen','University of Birmingham','University of Bonn','University\
+  \ of British Columbia','University of California, Berkeley','University of Chicago','University\
+  \ of Colorado Anschutz Medical Campus','University of Edinburgh','University of\
+  \ Essex','University of Fribourg','University of Groningen','University of Hawaii','University\
   \ of Illinois Urbana-Champaign','University of Louisville','University of Maryland\
   \ School of Medicine','University of Massachusetts Lowell','University of Natural\
   \ Resources and Life Sciences','University of New Hampshire','University of New\
@@ -693,6 +696,7 @@ fields:
   - 47
   - 44
   - 34
+  - 35
   - 59
   - 40
   - 40
@@ -836,6 +840,7 @@ fields:
   - 30
   - 35
   - 39
+  - 30
   - 42
   - 36
   - 44
@@ -1026,6 +1031,7 @@ fields:
   - 54
   - 43
   - 33
+  - 33
   - 39
   - 45
   - 59
@@ -1075,10 +1081,10 @@ fields:
   - 40
   - 52
 hindex_hist_x: '[''30-39'',''40-49'',''50-59'',''60-69'',''70-79'',''80-89'',''90-99'',''100-109'',''110-119'',''120-129'',''130-139'',''140-149'',''150-159'',''160-169'',''170-179'',''180-189'',''190-199'',''200-209'',''210-219'',''220-229'',''230-239'',''240-249'',''250-259'',''260-269'',''270-279'',''280-280'',]'
-hindex_hist_count: '[242,109,67,22,18,5,7,4,1,0,0,0,0,0,0,2,0,1,0,0,0,1,0,1,0,1]'
+hindex_hist_count: '[245,109,67,22,18,5,7,4,1,0,0,0,0,0,0,2,0,1,0,0,0,1,0,1,0,1]'
 year_hist_x: "['1930-1939','1940-1949','1950-1959','1960-1969','1970-1979','1980-1989','1990-1994','neuveden\xFD\
   ',]"
-year_hist_count: '[8,27,63,70,70,39,4,200]'
+year_hist_count: '[8,27,63,70,70,41,4,201]'
 year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1979,y:265,name:'Roman Lys\xE1k',id:'Lysak:Cesko:Ceska_akademia_vied:Praha:vedec:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1983,y:242,name:'Pavol Barto\u0161',id:'Bartos:Slovensko:Univerzita_Komenskeho:Bratislava:docent:subjadrova_fyzika:muz',field:'subjadrov\xE1\
@@ -1299,7 +1305,8 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \ ch\xE9mia',area:'ch\xE9mia'},{x:1949,y:35,name:'Anatolij Dvure\u010Denskij',id:'Dvurecenskij:Slovensko:Slovenska_akademia_vied:Bratislava:profesor:teoria_pravdepodobnosti:muz',field:'te\xF3\
   ria pravdepodobnosti',area:'matematika'},{x:1989,y:35,name:'Jaroslav Frnda',id:'Frnda:Slovensko:Zilinska_univerzita:Zilina:docent:datova_veda:muz',field:'d\xE1\
   tov\xE1 veda',area:'informatika'},{x:1966,y:35,name:'Miroslav Grajcar',id:'Grajcar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:kvantova_fyzika:muz',field:'kvantov\xE1\
-  \ fyzika',area:'fyzika'},{x:1974,y:35,name:'Richard Imrich',id:'Imrich:Slovensko:Slovenska_akademia_vied:Bratislava:docent:biomedicina:muz',field:'biomedic\xED\
+  \ fyzika',area:'fyzika'},{x:1984,y:35,name:'Magdal\xE9na Haraka\u013Eov\xE1',id:'Harakalova:Holandsko:University_Medical_Center_Utrecht:Utrecht:odborna_asistentka:genetika_kardiomyopatii:zena',field:'genetika\
+  \ kardiomyopati\xED',area:'medic\xEDna'},{x:1974,y:35,name:'Richard Imrich',id:'Imrich:Slovensko:Slovenska_akademia_vied:Bratislava:docent:biomedicina:muz',field:'biomedic\xED\
   na',area:'medic\xEDna'},{x:1969,y:35,name:'Monika Jani\u0161ov\xE1',id:'Janisova:Slovensko:Slovenska_akademia_vied:Bratislava:samostatna_vedecka_pracovnicka:geobotanika_a_ekologia_luk:zena',field:'geobotanika\
   \ a ekol\xF3gia l\xFAk',area:'biol\xF3gia'},{x:1968,y:35,name:'Miroslav Kocifaj',id:'Kocifaj:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:optika:muz',field:'optika',area:'fyzika'},{x:1989,y:35,name:'M\xE1\
   ria Kov\xE1\u010Dov\xE1',id:'Kovacova:Slovensko:Zilinska_univerzita:Zilina:docentka:ekonomia:zena',field:'ekon\xF3\
@@ -1409,24 +1416,25 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   \ pevn\xFDch l\xE1tok',area:'fyzika'},{x:1963,y:30,name:'Jaroslav \u0160kvarenina',id:'Skvarenina:Slovensko:Technicka_univerzita_vo_Zvolene:Zvolen:profesor:lesnicka_bioklimatologia:muz',field:'lesn\xED\
   cka bioklimatol\xF3gia',area:'geovedy'},{x:1944,y:30,name:'J\xFAlius \u0160ub\xED\
   k',id:'Subik:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:mikrobiologia:muz',field:'mikrobiol\xF3\
-  gia',area:'medic\xEDna'}]"
+  gia',area:'medic\xEDna'},{x:1980,y:30,name:'Martin Weis',id:'Weis:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:organicke_polovodice:muz',field:'organick\xE9\
+  \ polovodi\u010De',area:'fyzika'}]"
 country: "['Slovensko','USA','\u010Cesko','Rak\xFAsko','Austr\xE1lia','Nemecko','Ve\u013E\
   k\xE1 Brit\xE1nia','Kanada','\u0160vaj\u010Diarsko','Holandsko','Franc\xFAzsko','Ma\u010F\
   arsko','N\xF3rsko','\u0160v\xE9dsko','D\xE1nsko','Belgicko','Katar','Saudsk\xE1\
   \ Ar\xE1bia','\u010C\xEDna','Est\xF3nsko','F\xEDnsko','\xCDrsko','Izrael','Japonsko','Ju\u017E\
   n\xE1 K\xF3rea','Rusk\xE1 feder\xE1cia','\u0160panielsko','Spojen\xE9 arabsk\xE9\
   \ emir\xE1ty']"
-countryCount: '[248,57,47,16,14,14,13,12,12,7,5,5,5,5,4,3,2,2,1,1,1,1,1,1,1,1,1,1]'
+countryCount: '[249,57,47,16,14,14,13,12,12,8,5,5,5,5,4,3,3,2,1,1,1,1,1,1,1,1,1,1]'
 countryUrl: '[''Slovensko'',''USA'',''Cesko'',''Rakusko'',''Australia'',''Nemecko'',''Velka_Britania'',''Kanada'',''Svajciarsko'',''Holandsko'',''Francuzsko'',''Madarsko'',''Norsko'',''Svedsko'',''Dansko'',''Belgicko'',''Katar'',''Saudska_Arabia'',''Cina'',''Estonsko'',''Finsko'',''Irsko'',''Izrael'',''Japonsko'',''Juzna_Korea'',''Ruska_federacia'',''Spanielsko'',''Spojene_arabske_emiraty'']'
-affiliationCount: '[85,68,21,13,11,10,9,9,8,6,6,5,5,4,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]'
+affiliationCount: '[85,68,22,13,11,10,9,9,8,6,6,5,5,4,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]'
 odbor: "['medic\xEDna','fyzika','ch\xE9mia','biol\xF3gia','in\u017Einierstvo','geovedy','ekon\xF3\
   mia a mana\u017Ement','materi\xE1ly','matematika','informatika','umel\xE1 inteligencia','spolo\u010D\
   ensk\xE9 vedy']"
-odborCount: '[113,78,72,66,28,25,21,20,18,17,12,11]'
+odborCount: '[114,79,72,66,28,25,21,21,18,17,12,11]'
 odborMin: '[30,30,30,30,30,30,30,30,30,30,32,31]'
-odborAvg: '[49.5,58.1,41.5,42.5,43.8,41.4,38.8,40.5,38.3,46.9,49.5,41.4]'
+odborAvg: '[49.3,57.7,41.5,42.5,43.8,41.4,38.8,40.1,38.3,46.9,49.5,41.4]'
 odborMax: '[183,280,66,109,108,92,59,59,83,95,82,56]'
-odborMedian: '[44.0,42.0,39.0,35.5,36.0,37.0,37.0,38.5,34.5,40.0,43.5,38.0]'
+odborMedian: '[44.0,42.0,39.0,35.5,36.0,37.0,37.0,38.0,34.5,40.0,43.5,38.0]'
 odborUrl: '[''medicina'',''fyzika'',''chemia'',''biologia'',''inzinierstvo'',''geovedy'',''ekonomia_a_manazment'',''materialy'',''matematika'',''informatika'',''umela_inteligencia'',''spolocenske_vedy'']'
 odbor_key:
 - area: "medic\xEDna"
@@ -1444,6 +1452,7 @@ odbor_key:
   - "farmakol\xF3gia"
   - "fyziol\xF3gia"
   - "fyziol\xF3gia srdcovocievneho syst\xE9mu"
+  - "genetika kardiomyopati\xED"
   - "genetika monog\xE9novej cukrovky"
   - genetika rakoviny
   - "gynekologick\xE1 onkol\xF3gia"
@@ -1530,6 +1539,7 @@ odbor_key:
   - "nukle\xE1rna magnetick\xE1 rezonancia"
   - optika
   - optika a fotonika
+  - "organick\xE9 polovodi\u010De"
   - "r\xF6ntgenov\xFD rozptyl"
   - "rtg. optika a spinovo-rozl\xED\u0161en\xE1 fotoemisija"
   - "subjadrov\xE1 fyzika"
@@ -1679,6 +1689,7 @@ odbor_key:
   - "nanomateri\xE1ly a rtg. multivrstvy"
   - "nanotechnol\xF3gia"
   - "optick\xE9 materi\xE1ly"
+  - "povrchov\xE1 \xFAprava polym\xE9rov"
   - "pr\xE1\u0161kov\xE1 metalurgia"
   - "ultravysokoteplotn\xE1 keramika"
 - area: matematika
@@ -1730,11 +1741,11 @@ odbor_key:
   - "soci\xE1lna psychol\xF3gia"
   - "sociol\xF3gia"
 place: "['Slovensko','zahrani\u010Die']"
-placeCount: '[248,233]'
+placeCount: '[249,235]'
 placeMin: '[30,30]'
-placeAvg: '[43.2,49.9]'
+placeAvg: '[43.2,49.7]'
 placeMax: '[280,265]'
-city_markers: "[{name:'Bratislava',country:'Slovensko',count:164,lat:48.1516988,lon:17.1093063,url:'Bratislava'},{name:'Ko\u0161\
+city_markers: "[{name:'Bratislava',country:'Slovensko',count:165,lat:48.1516988,lon:17.1093063,url:'Bratislava'},{name:'Ko\u0161\
   ice',country:'Slovensko',count:35,lat:48.7172272,lon:21.2496774,url:'Kosice'},{name:'Praha',country:'\u010C\
   esko',count:22,lat:50.0874654,lon:14.4212535,url:'Praha'},{name:'Brno',country:'\u010C\
   esko',count:13,lat:49.1922443,lon:16.6113382,url:'Brno'},{name:'Zvolen',country:'Slovensko',count:12,lat:48.5782517,lon:19.1247135,url:'Zvolen'},{name:'Nitra',country:'Slovensko',count:11,lat:48.31295,lon:18.0894593,url:'Nitra'},{name:'Viede\u0148\
@@ -1744,12 +1755,12 @@ city_markers: "[{name:'Bratislava',country:'Slovensko',count:164,lat:48.1516988,
   rich',country:'\u0160vaj\u010Diarsko',count:5,lat:47.3744489,lon:8.5410422,url:'Zurich'},{name:'Martin',country:'Slovensko',count:4,lat:49.0724921,lon:18.929193,url:'Martin'},{name:'Melbourne',country:'Austr\xE1\
   lia',count:4,lat:-37.8142454,lon:144.9631732,url:'Melbourne'},{name:'Pre\u0161ov',country:'Slovensko',count:4,lat:49.0000074,lon:21.2392122,url:'Presov'},{name:'Adelaide',country:'Austr\xE1\
   lia',count:3,lat:-34.9281805,lon:138.5999312,url:'Adelaide'},{name:'Basel',country:'\u0160\
-  vaj\u010Diarsko',count:3,lat:47.5581077,lon:7.5878261,url:'Basel'},{name:'Berkeley',country:'USA',count:3,lat:37.8708393,lon:-122.272863,url:'Berkeley'},{name:'Bethesda',country:'USA',count:3,lat:38.9846816,lon:-77.0942447,url:'Bethesda'},{name:'Laxenburg',country:'Rak\xFA\
+  vaj\u010Diarsko',count:3,lat:47.5581077,lon:7.5878261,url:'Basel'},{name:'Berkeley',country:'USA',count:3,lat:37.8708393,lon:-122.272863,url:'Berkeley'},{name:'Bethesda',country:'USA',count:3,lat:38.9846816,lon:-77.0942447,url:'Bethesda'},{name:'Doha',country:'Katar',count:3,lat:25.2856329,lon:51.5264162,url:'Doha'},{name:'Laxenburg',country:'Rak\xFA\
   sko',count:3,lat:48.0686831,lon:16.3561206,url:'Laxenburg'},{name:'New York',country:'USA',count:3,lat:40.7127281,lon:-74.0060152,url:'New_York'},{name:'Ottawa',country:'Kanada',count:3,lat:45.4208777,lon:-75.6901106,url:'Ottawa'},{name:'Oxford',country:'Ve\u013E\
   k\xE1 Brit\xE1nia',count:3,lat:51.7520131,lon:-1.2578499,url:'Oxford'},{name:'Raleigh',country:'USA',count:3,lat:35.7803977,lon:-78.6390989,url:'Raleigh'},{name:'Seattle',country:'USA',count:3,lat:47.6038321,lon:-122.330062,url:'Seattle'},{name:'Sydney',country:'Austr\xE1\
   lia',count:3,lat:-33.8698439,lon:151.2082848,url:'Sydney'},{name:'Toronto',country:'Kanada',count:3,lat:43.6534817,lon:-79.3839347,url:'Toronto'},{name:'Aalborg',country:'D\xE1\
   nsko',count:2,lat:57.0462626,lon:9.9215263,url:'Aalborg'},{name:'Atlanta',country:'USA',count:2,lat:33.7544657,lon:-84.3898151,url:'Atlanta'},{name:'Bansk\xE1\
-  \ Bystrica',country:'Slovensko',count:2,lat:48.735429,lon:19.1457338,url:'Banska_Bystrica'},{name:'Columbia',country:'USA',count:2,lat:38.951883,lon:-92.3337366,url:'Columbia'},{name:'Delft',country:'Holandsko',count:2,lat:52.0114017,lon:4.35839,url:'Delft'},{name:'Doha',country:'Katar',count:2,lat:25.2856329,lon:51.5264162,url:'Doha'},{name:'Filadelfia',country:'USA',count:2,lat:39.9527237,lon:-75.1635262,url:'Filadelfia'},{name:'Fribourg',country:'\u0160\
+  \ Bystrica',country:'Slovensko',count:2,lat:48.735429,lon:19.1457338,url:'Banska_Bystrica'},{name:'Columbia',country:'USA',count:2,lat:38.951883,lon:-92.3337366,url:'Columbia'},{name:'Delft',country:'Holandsko',count:2,lat:52.0114017,lon:4.35839,url:'Delft'},{name:'Filadelfia',country:'USA',count:2,lat:39.9527237,lon:-75.1635262,url:'Filadelfia'},{name:'Fribourg',country:'\u0160\
   vaj\u010Diarsko',count:2,lat:46.8055656,lon:7.1612669,url:'Fribourg'},{name:'Glasgow',country:'Ve\u013E\
   k\xE1 Brit\xE1nia',count:2,lat:55.861155,lon:-4.2501687,url:'Glasgow'},{name:'Groningen',country:'Holandsko',count:2,lat:53.2190652,lon:6.5680077,url:'Groningen'},{name:'Mannheim',country:'Nemecko',count:2,lat:49.4892913,lon:8.4673098,url:'Mannheim'},{name:'Minneapolis',country:'USA',count:2,lat:44.9772995,lon:-93.2654692,url:'Minneapolis'},{name:'Opava',country:'\u010C\
   esko',count:2,lat:49.9389004,lon:17.9024174,url:'Opava'},{name:'Ostrava',country:'\u010C\
@@ -1758,7 +1769,7 @@ city_markers: "[{name:'Bratislava',country:'Slovensko',count:164,lat:48.1516988,
   rsko',count:2,lat:58.9699675,lon:5.7318101,url:'Stavanger'},{name:'Stockholm',country:'\u0160\
   v\xE9dsko',count:2,lat:59.3251172,lon:18.0710935,url:'Stockholm'},{name:'Thuwal',country:'Saudsk\xE1\
   \ Ar\xE1bia',count:2,lat:22.2833454,lon:39.1128145,url:'Thuwal'},{name:'Tucson',country:'USA',count:2,lat:32.2228765,lon:-110.974847,url:'Tucson'},{name:'Uppsala',country:'\u0160\
-  v\xE9dsko',count:2,lat:59.8586126,lon:17.6387436,url:'Uppsala'},{name:'Aachen',country:'Nemecko',count:1,lat:50.776351,lon:6.083862,url:'Aachen'},{name:'Aalst',country:'Belgicko',count:1,lat:50.9383226,lon:4.0392147,url:'Aalst'},{name:'Abu\
+  v\xE9dsko',count:2,lat:59.8586126,lon:17.6387436,url:'Uppsala'},{name:'Utrecht',country:'Holandsko',count:2,lat:52.0907006,lon:5.1215634,url:'Utrecht'},{name:'Aachen',country:'Nemecko',count:1,lat:50.776351,lon:6.083862,url:'Aachen'},{name:'Aalst',country:'Belgicko',count:1,lat:50.9383226,lon:4.0392147,url:'Aalst'},{name:'Abu\
   \ Dhabi',country:'Spojen\xE9 arabsk\xE9 emir\xE1ty',count:1,lat:24.4538352,lon:54.3774014,url:'Abu_Dhabi'},{name:'Antwerpy',country:'Belgicko',count:1,lat:51.2211097,lon:4.3997081,url:'Antwerpy'},{name:'Birmingham',country:'Ve\u013E\
   k\xE1 Brit\xE1nia',count:1,lat:52.4948994,lon:-1.8518439,url:'Birmingham'},{name:'Bloomington',country:'USA',count:1,lat:39.1670396,lon:-86.5342881,url:'Bloomington'},{name:'Bonn',country:'Nemecko',count:1,lat:50.7352621,lon:7.1024635,url:'Bonn'},{name:'Brisbane',country:'Austr\xE1\
   lia',count:1,lat:-27.4689623,lon:153.0235009,url:'Brisbane'},{name:'Burnaby',country:'Kanada',count:1,lat:49.2433804,lon:-122.972545,url:'Burnaby'},{name:'Cergy',country:'Franc\xFA\
@@ -1785,7 +1796,7 @@ city_markers: "[{name:'Bratislava',country:'Slovensko',count:164,lat:48.1516988,
   panielsko',count:1,lat:37.3886303,lon:-5.9953403,url:'Sevilla'},{name:'Surrey',country:'Kanada',count:1,lat:49.1913033,lon:-122.849143,url:'Surrey'},{name:'Syracuse',country:'USA',count:1,lat:43.0481221,lon:-76.1474244,url:'Syracuse'},{name:'Tallahassee',country:'USA',count:1,lat:30.4380832,lon:-84.2809332,url:'Tallahassee'},{name:'Tren\u010D\
   \xEDn',country:'Slovensko',count:1,lat:48.8922719,lon:18.0387465,url:'Trencin'},{name:'Troms\xF8\
   ',country:'N\xF3rsko',count:1,lat:69.6516345,lon:18.9558585,url:'Troms'},{name:'Turku',country:'F\xED\
-  nsko',count:1,lat:60.4515932,lon:22.2669991,url:'Turku'},{name:'Upton',country:'USA',count:1,lat:40.869543,lon:-72.8867697,url:'Upton'},{name:'Urbana-Champaign',country:'USA',count:1,lat:40.1117174,lon:-88.207301,url:'Urbana-Champaign'},{name:'Utrecht',country:'Holandsko',count:1,lat:52.0907006,lon:5.1215634,url:'Utrecht'},{name:'Vancouver',country:'Kanada',count:1,lat:49.2608724,lon:-123.113952,url:'Vancouver'},{name:'Wageningen',country:'Holandsko',count:1,lat:51.9663016,lon:5.6662814,url:'Wageningen'},{name:'Wak\u014D\
+  nsko',count:1,lat:60.4515932,lon:22.2669991,url:'Turku'},{name:'Upton',country:'USA',count:1,lat:40.869543,lon:-72.8867697,url:'Upton'},{name:'Urbana-Champaign',country:'USA',count:1,lat:40.1117174,lon:-88.207301,url:'Urbana-Champaign'},{name:'Vancouver',country:'Kanada',count:1,lat:49.2608724,lon:-123.113952,url:'Vancouver'},{name:'Wageningen',country:'Holandsko',count:1,lat:51.9663016,lon:5.6662814,url:'Wageningen'},{name:'Wak\u014D\
   ',country:'Japonsko',count:1,lat:35.7817053,lon:139.6058692,url:'Wako'},{name:'Wollongong',country:'Austr\xE1\
   lia',count:1,lat:-34.4243941,lon:150.89385,url:'Wollongong'},{name:'\u017Deneva',country:'\u0160\
   vaj\u010Diarsko',count:1,lat:46.2017559,lon:6.1466014,url:'Zeneva'}]"
@@ -1843,7 +1854,7 @@ sk_institutions: "[{name:'Slovensk\xE1 akad\xE9mia vied',city:'Bratislava',count
   n Tur\u0148a',h:31},{name:'Pavol Balgav\xFD',h:31},{name:'Tom\xE1\u0161 Szemes',h:31},{name:'Jozef\
   \ Min\xE1r',h:30},{name:'J\xFAlius \u0160ub\xEDk',h:30},{name:'Ladislav Kov\xE1\u010D\
   ',h:30},{name:'Mari\xE1n Mas\xE1r',h:30},{name:'Michal Chovanec',h:30},{name:'Peter\
-  \ Valkovi\u010D',h:30}]},{name:'Slovensk\xE1 technick\xE1 univerzita',city:'Bratislava',count:21,lat:48.248744156275585,lon:17.20219203115167,url:'Slovenska_technicka_univerzita',names:[{name:'Radko\
+  \ Valkovi\u010D',h:30}]},{name:'Slovensk\xE1 technick\xE1 univerzita',city:'Bratislava',count:22,lat:48.248744156275585,lon:17.20219203115167,url:'Slovenska_technicka_univerzita',names:[{name:'Radko\
   \ Mesiar',h:83},{name:'Mari\xE1n Valko',h:54},{name:'Vlasta Brezov\xE1',h:53},{name:'\u013D\
   ubom\xEDr \u0160vorc',h:43},{name:'Milan \u010Cert\xEDk',h:37},{name:'J\xE1n Szolgay',h:35},{name:'Karol\
   \ Mikula',h:35},{name:'Zlatica Kohajdov\xE1',h:35},{name:'Michal Jablonsk\xFD',h:34},{name:'Milan\
@@ -1851,8 +1862,8 @@ sk_institutions: "[{name:'Slovensk\xE1 akad\xE9mia vied',city:'Bratislava',count
   \ Macku\u013Eak',h:34},{name:'Jozef \u0160ir\xE1\u0148',h:32},{name:'Michal Kvasnica',h:32},{name:'Milan\
   \ Hronec',h:32},{name:'Albert Breier',h:31},{name:'Igor Bod\xEDk',h:31},{name:'Miroslav\
   \ G\xE1l',h:31},{name:'Silvia Kohnov\xE1',h:31},{name:'J\xE1n Monco\u013E',h:30},{name:'\u013D\
-  ubom\xEDr Val\xEDk',h:30}]},{name:'Slovensk\xE1 akad\xE9mia vied',city:'Ko\u0161\
-  ice',count:13,lat:48.6875,lon:21.17255661457009,url:'Slovenska_akademia_vied',names:[{name:'J\xE1\
+  ubom\xEDr Val\xEDk',h:30},{name:'Martin Weis',h:30}]},{name:'Slovensk\xE1 akad\xE9\
+  mia vied',city:'Ko\u0161ice',count:13,lat:48.6875,lon:21.17255661457009,url:'Slovenska_akademia_vied',names:[{name:'J\xE1\
   n Dusza',h:54},{name:'Andrea Laukov\xE1',h:47},{name:'Peter Kop\u010Dansk\xFD',h:42},{name:'Milan\
   \ Timko',h:39},{name:'Matej Bal\xE1\u017E',h:37},{name:'Pavol Hvizdo\u0161',h:34},{name:'Radovan\
   \ Bure\u0161',h:33},{name:'Dana Miklisov\xE1',h:32},{name:'Klaudia \u010Cobanov\xE1\
@@ -1938,9 +1949,9 @@ record_decade: "[{name:'J\xE1n Vil\u010Dek',h:102,id:'Vilcek:USA:New_York_Univer
 conn_areas:
 - label: "medic\xEDna"
   url: medicina
-  count: 113
+  count: 114
   members:
-  - &id476
+  - &id479
     name: Yehuda Shoenfeld
     last: Shoenfeld
     hindex: 183
@@ -1955,7 +1966,7 @@ conn_areas:
     affiliationurl: Reichman_University
     cityurl: Herzliya
     countryurl: Izrael
-  - &id261
+  - &id262
     name: "Jozef G\xE9cz"
     last: Gecz
     hindex: 110
@@ -1970,7 +1981,7 @@ conn_areas:
     affiliationurl: Adelaide_University
     cityurl: Adelaide
     countryurl: Australia
-  - &id305
+  - &id309
     name: "J\xE1n Vil\u010Dek"
     last: Vilcek
     hindex: 102
@@ -1985,7 +1996,7 @@ conn_areas:
     affiliationurl: New_York_University
     cityurl: New_York
     countryurl: USA
-  - &id469
+  - &id472
     name: Jozef Bartunek
     last: Bartunek
     hindex: 97
@@ -2000,7 +2011,7 @@ conn_areas:
     affiliationurl: Cardiovascular_Research_Center
     cityurl: Aalst
     countryurl: Belgicko
-  - &id431
+  - &id435
     name: Peter Boor
     last: Boor
     hindex: 91
@@ -2015,7 +2026,7 @@ conn_areas:
     affiliationurl: RWTH_Aachen
     cityurl: Aachen
     countryurl: Nemecko
-  - &id378
+  - &id382
     name: "Eleon\xF3ra Fabi\xE1nov\xE1"
     last: Fabianova
     hindex: 80
@@ -2030,7 +2041,7 @@ conn_areas:
     affiliationurl: Regionalny_urad_verejneho_zdravotnictva
     cityurl: Banska_Bystrica
     countryurl: Slovensko
-  - &id355
+  - &id359
     name: "Barbora (Voz\xE1rov\xE1) de Courten"
     last: de Courten
     hindex: 79
@@ -2045,7 +2056,7 @@ conn_areas:
     affiliationurl: Monash_University
     cityurl: Melbourne
     countryurl: Australia
-  - &id327
+  - &id331
     name: "Vladim\xEDr D\u017Eav\xEDk"
     last: Dzavik
     hindex: 78
@@ -2060,7 +2071,7 @@ conn_areas:
     affiliationurl: University_of_Toronto
     cityurl: Toronto
     countryurl: Kanada
-  - &id463
+  - &id466
     name: "M\xE1ria Du\u0161insk\xE1"
     last: Dusinska
     hindex: 77
@@ -2075,7 +2086,7 @@ conn_areas:
     affiliationurl: Norwegian_Institute_for_Air_Research
     cityurl: Kjeller
     countryurl: Norsko
-  - &id282
+  - &id286
     name: Marek Majdan
     last: Majdan
     hindex: 77
@@ -2105,7 +2116,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id252
+  - &id253
     name: "Vladim\xEDr Bencko"
     last: Bencko
     hindex: 74
@@ -2135,7 +2146,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id285
+  - &id289
     name: Ervin Fodor
     last: Fodor
     hindex: 72
@@ -2150,7 +2161,7 @@ conn_areas:
     affiliationurl: University_of_Oxford
     cityurl: Oxford
     countryurl: Velka_Britania
-  - &id247
+  - &id248
     name: "R\xF3bert Kr\xE1lovics"
     last: Kralovics
     hindex: 69
@@ -2180,7 +2191,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id397
+  - &id401
     name: "Maro\u0161 Feren\u010D\xEDk"
     last: Ferencik
     hindex: 67
@@ -2210,7 +2221,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id242
+  - &id243
     name: "Mari\xE1n Hajd\xFAch"
     last: Hajduch
     hindex: 64
@@ -2225,7 +2236,7 @@ conn_areas:
     affiliationurl: Univerzita_Palackeho_v_Olomouci
     cityurl: Olomouc
     countryurl: Cesko
-  - &id219
+  - &id220
     name: Ivan Rektor
     last: Rektor
     hindex: 64
@@ -2240,7 +2251,7 @@ conn_areas:
     affiliationurl: Masarykova_univerzita
     cityurl: Brno
     countryurl: Cesko
-  - &id276
+  - &id280
     name: "P\xE1l Maurovich-Horvat"
     last: Maurovich-Horvat
     hindex: 63
@@ -2255,7 +2266,7 @@ conn_areas:
     affiliationurl: Semmelweisova_univerzita
     cityurl: Budapest
     countryurl: Madarsko
-  - &id319
+  - &id323
     name: "Veronika Bachanov\xE1"
     last: Bachanova
     hindex: 61
@@ -2270,7 +2281,7 @@ conn_areas:
     affiliationurl: University_of_Minnesota
     cityurl: Minneapolis
     countryurl: USA
-  - &id455
+  - &id317
     name: "Michal Mokr\xFD"
     last: Mokry
     hindex: 59
@@ -2285,7 +2296,7 @@ conn_areas:
     affiliationurl: University_Medical_Center_Utrecht
     cityurl: Utrecht
     countryurl: Holandsko
-  - &id248
+  - &id249
     name: "Martin Kr\u0161\u0161\xE1k"
     last: Krssak
     hindex: 58
@@ -2300,7 +2311,7 @@ conn_areas:
     affiliationurl: Medical_University_of_Vienna
     cityurl: Vieden
     countryurl: Rakusko
-  - &id317
+  - &id321
     name: "Martin Mar\u0161ala"
     last: Marsala
     hindex: 58
@@ -2315,7 +2326,7 @@ conn_areas:
     affiliationurl: University_of_California__San_Diego
     cityurl: San_Diego
     countryurl: USA
-  - &id299
+  - &id303
     name: "J\xE1n Kehr"
     last: Kehr
     hindex: 57
@@ -2345,7 +2356,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id398
+  - &id402
     name: Peter Hedera
     last: Hedera
     hindex: 56
@@ -2375,7 +2386,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id237
+  - &id238
     name: "Miroslava Ka\u010D\xE1niov\xE1"
     last: Kacaniova
     hindex: 56
@@ -2390,7 +2401,7 @@ conn_areas:
     affiliationurl: Slovenska_polnohospodarska_univerzita
     cityurl: Nitra
     countryurl: Slovensko
-  - &id279
+  - &id283
     name: "Tom\xE1\u0161 Kalin\u010D\xEDk"
     last: Kalincik
     hindex: 56
@@ -2405,7 +2416,7 @@ conn_areas:
     affiliationurl: The_University_of_Melbourne
     cityurl: Melbourne
     countryurl: Australia
-  - &id210
+  - &id211
     name: "Peter \u0160ebo"
     last: Sebo
     hindex: 56
@@ -2420,7 +2431,7 @@ conn_areas:
     affiliationurl: Ceska_akademia_vied
     cityurl: Praha
     countryurl: Cesko
-  - &id399
+  - &id403
     name: "Marcela Brissov\xE1"
     last: Brissova
     hindex: 54
@@ -2435,7 +2446,7 @@ conn_areas:
     affiliationurl: Vanderbilt_University
     cityurl: Nashville
     countryurl: USA
-  - &id346
+  - &id350
     name: "Peter Kru\u017Eliak"
     last: Kruzliak
     hindex: 54
@@ -2450,7 +2461,7 @@ conn_areas:
     affiliationurl: Research_and_Development_Services
     cityurl: Brno
     countryurl: Cesko
-  - &id471
+  - &id474
     name: "Lenka Be\u0148ov\xE1"
     last: Benova
     hindex: 53
@@ -2465,7 +2476,7 @@ conn_areas:
     affiliationurl: Institute_of_Tropical_Medicine_Antwerp
     cityurl: Antwerpy
     countryurl: Belgicko
-  - &id270
+  - &id271
     name: "Bibiana Bielekov\xE1"
     last: Bielekova
     hindex: 53
@@ -2480,7 +2491,7 @@ conn_areas:
     affiliationurl: National_Institutes_of_Health
     cityurl: Bethesda
     countryurl: USA
-  - &id329
+  - &id333
     name: Lubor Borsig
     last: Borsig
     hindex: 53
@@ -2510,7 +2521,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id394
+  - &id398
     name: "Jozef Rovensk\xFD"
     last: Rovensky
     hindex: 53
@@ -2525,7 +2536,7 @@ conn_areas:
     affiliationurl: Narodny_ustav_reumatickych_chorob
     cityurl: Piestany
     countryurl: Slovensko
-  - &id435
+  - &id439
     name: "Andrej Kr\xE1\u013E"
     last: Kral
     hindex: 51
@@ -2555,7 +2566,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id315
+  - &id319
     name: "Igor Koz\xE1k"
     last: Kozak
     hindex: 50
@@ -2570,7 +2581,7 @@ conn_areas:
     affiliationurl: University_of_Arizona
     cityurl: Tucson
     countryurl: USA
-  - &id402
+  - &id406
     name: "Tibor Kristi\xE1n"
     last: Kristian
     hindex: 50
@@ -2600,7 +2611,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id313
+  - &id315
     name: "Tom\xE1\u0161 Trnovec"
     last: Trnovec
     hindex: 50
@@ -2615,7 +2626,7 @@ conn_areas:
     affiliationurl: Slovenska_zdravotnicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id277
+  - &id281
     name: Tivadar Tulassay
     last: Tulassay
     hindex: 49
@@ -2630,7 +2641,7 @@ conn_areas:
     affiliationurl: Semmelweisova_univerzita
     cityurl: Budapest
     countryurl: Madarsko
-  - &id176
+  - &id177
     name: "Iveta Nagyov\xE1"
     last: Nagyova
     hindex: 48
@@ -2645,7 +2656,7 @@ conn_areas:
     affiliationurl: Univerzita_Pavla_Jozefa_Safarika
     cityurl: Kosice
     countryurl: Slovensko
-  - &id404
+  - &id408
     name: Peter Kabos
     last: Kabos
     hindex: 47
@@ -2660,7 +2671,7 @@ conn_areas:
     affiliationurl: University_of_Colorado_Anschutz_Medical_Campus
     cityurl: Aurora
     countryurl: USA
-  - &id306
+  - &id310
     name: "Tom\xE1\u0161 Kirchhoff"
     last: Kirchhoff
     hindex: 47
@@ -2705,7 +2716,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id386
+  - &id390
     name: "Du\u0161an Hirjak"
     last: Hirjak
     hindex: 46
@@ -2720,7 +2731,7 @@ conn_areas:
     affiliationurl: Central_Institute_of_Mental_Health__ZI__Mannheim__Heidelberg_University
     cityurl: Mannheim
     countryurl: Nemecko
-  - &id179
+  - &id180
     name: "J\xE1n Moj\u017Ei\u0161"
     last: Mojzis
     hindex: 46
@@ -2735,7 +2746,7 @@ conn_areas:
     affiliationurl: Univerzita_Pavla_Jozefa_Safarika
     cityurl: Kosice
     countryurl: Slovensko
-  - &id272
+  - &id273
     name: "Juraj Kab\xE1t"
     last: Kabat
     hindex: 45
@@ -2750,7 +2761,7 @@ conn_areas:
     affiliationurl: National_Institutes_of_Health
     cityurl: Rockville
     countryurl: USA
-  - &id380
+  - &id384
     name: "\u013Dubica Rauov\xE1"
     last: Rauova
     hindex: 45
@@ -2765,7 +2776,7 @@ conn_areas:
     affiliationurl: University_of_Pennsylvania
     cityurl: Filadelfia
     countryurl: USA
-  - &id374
+  - &id378
     name: "Vladim\xEDr Zachar"
     last: Zachar
     hindex: 45
@@ -2840,7 +2851,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id444
+  - &id448
     name: "M\xE1ria Kukli\u0161ov\xE1"
     last: Kuklisova
     hindex: 41
@@ -2855,7 +2866,7 @@ conn_areas:
     affiliationurl: King's_College_London
     cityurl: Londyn
     countryurl: Velka_Britania
-  - &id384
+  - &id388
     name: "Erik Lip\u0161ic"
     last: Lipsic
     hindex: 41
@@ -2870,7 +2881,7 @@ conn_areas:
     affiliationurl: University_Medical_Center_Groningen
     cityurl: Groningen
     countryurl: Holandsko
-  - &id255
+  - &id256
     name: "Tom\xE1\u0161 B\xFCchler"
     last: Buchler
     hindex: 40
@@ -2885,7 +2896,7 @@ conn_areas:
     affiliationurl: Univerzita_Karlova
     cityurl: Praha
     countryurl: Cesko
-  - &id180
+  - &id181
     name: "Zuzana Gdovinov\xE1"
     last: Gdovinova
     hindex: 40
@@ -2900,7 +2911,7 @@ conn_areas:
     affiliationurl: Univerzita_Pavla_Jozefa_Safarika
     cityurl: Kosice
     countryurl: Slovensko
-  - &id314
+  - &id316
     name: "\u013Dubica Palkovi\u010Dov\xE1 Mur\xEDnov\xE1"
     last: Palkovicova Murinova
     hindex: 40
@@ -2930,7 +2941,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Martin
     countryurl: Slovensko
-  - &id351
+  - &id355
     name: "Marek S\xFDkora"
     last: Sykora
     hindex: 40
@@ -2945,7 +2956,7 @@ conn_areas:
     affiliationurl: Sigmund_Freud_University
     cityurl: Vieden
     countryurl: Rakusko
-  - &id473
+  - &id476
     name: "Eva Tvrd\xE1"
     last: Tvrda
     hindex: 40
@@ -3005,7 +3016,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id283
+  - &id287
     name: "Martin Rusn\xE1k"
     last: Rusnak
     hindex: 39
@@ -3020,7 +3031,7 @@ conn_areas:
     affiliationurl: Trnavska_univerzita
     cityurl: Trnava
     countryurl: Slovensko
-  - &id278
+  - &id282
     name: "Csaba B\xF6d\xF6r"
     last: Bodor
     hindex: 38
@@ -3035,7 +3046,7 @@ conn_areas:
     affiliationurl: Semmelweisova_univerzita
     cityurl: Budapest
     countryurl: Madarsko
-  - &id258
+  - &id259
     name: "Klaudia Jomov\xE1"
     last: Jomova
     hindex: 38
@@ -3080,7 +3091,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id376
+  - &id380
     name: Richard Franka
     last: Franka
     hindex: 37
@@ -3125,7 +3136,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Martin
     countryurl: Slovensko
-  - &id336
+  - &id340
     name: Karol Kajo
     last: Kajo
     hindex: 37
@@ -3155,7 +3166,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Martin
     countryurl: Slovensko
-  - &id387
+  - &id391
     name: "\u0160tefan Porubsk\xFD"
     last: Porubsky
     hindex: 37
@@ -3185,7 +3196,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id413
+  - &id417
     name: "Viktor Hra\u0161ka"
     last: Hraska
     hindex: 36
@@ -3200,7 +3211,7 @@ conn_areas:
     affiliationurl: Medical_College_of_Wisconsin
     cityurl: Milwaukee
     countryurl: USA
-  - &id414
+  - &id418
     name: "Juraj Ko\u0161ka"
     last: Koska
     hindex: 36
@@ -3215,7 +3226,7 @@ conn_areas:
     affiliationurl: Amgen
     cityurl: Phoenix
     countryurl: USA
-  - &id377
+  - &id381
     name: Roman Mezencev
     last: Mezencev
     hindex: 36
@@ -3230,6 +3241,21 @@ conn_areas:
     affiliationurl: Georgia_Institute_of_Technology
     cityurl: Atlanta
     countryurl: USA
+  - &id318
+    name: "Magdal\xE9na Haraka\u013Eov\xE1"
+    last: Harakalova
+    hindex: 35
+    field: "genetika kardiomyopati\xED"
+    area: "medic\xEDna"
+    affiliation: University Medical Center Utrecht
+    city: Utrecht
+    country: Holandsko
+    img: Magdalena_Harakalova_size_280px.jpg
+    card_id: Harakalova:Holandsko:University_Medical_Center_Utrecht:Utrecht:odborna_asistentka:genetika_kardiomyopatii:zena
+    areaurl: medicina
+    affiliationurl: University_Medical_Center_Utrecht
+    cityurl: Utrecht
+    countryurl: Holandsko
   - &id049
     name: Richard Imrich
     last: Imrich
@@ -3245,7 +3271,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id300
+  - &id304
     name: "Jarom\xEDr Mike\u0161"
     last: Mikes
     hindex: 35
@@ -3260,7 +3286,7 @@ conn_areas:
     affiliationurl: Karolinska_Institutet
     cityurl: Stockholm
     countryurl: Svedsko
-  - &id182
+  - &id183
     name: "Matej \u0160korv\xE1nek"
     last: Skorvanek
     hindex: 35
@@ -3275,7 +3301,7 @@ conn_areas:
     affiliationurl: Univerzita_Pavla_Jozefa_Safarika
     cityurl: Kosice
     countryurl: Slovensko
-  - &id465
+  - &id468
     name: "Pavol \u017D\xFAbor"
     last: Zubor
     hindex: 35
@@ -3290,7 +3316,7 @@ conn_areas:
     affiliationurl: Akershus_University_Hospital
     cityurl: Oslo
     countryurl: Norsko
-  - &id474
+  - &id477
     name: Ivan Jambor
     last: Jambor
     hindex: 34
@@ -3305,7 +3331,7 @@ conn_areas:
     affiliationurl: University_of_Turku
     cityurl: Turku
     countryurl: Finsko
-  - &id183
+  - &id184
     name: Martin Kello
     last: Kello
     hindex: 34
@@ -3320,7 +3346,7 @@ conn_areas:
     affiliationurl: Univerzita_Pavla_Jozefa_Safarika
     cityurl: Kosice
     countryurl: Slovensko
-  - &id359
+  - &id363
     name: Ivan Lefkovits
     last: Lefkovits
     hindex: 34
@@ -3350,7 +3376,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id287
+  - &id291
     name: "Ladislav Valkovi\u010D"
     last: Valkovic
     hindex: 34
@@ -3365,7 +3391,7 @@ conn_areas:
     affiliationurl: University_of_Oxford
     cityurl: Oxford
     countryurl: Velka_Britania
-  - &id339
+  - &id343
     name: "\u013Dubo\u0161 Drgo\u0148a"
     last: Drgona
     hindex: 33
@@ -3395,7 +3421,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id439
+  - &id443
     name: "Peter Jedli\u010Dka"
     last: Jedlicka
     hindex: 33
@@ -3440,7 +3466,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id446
+  - &id450
     name: "Iveta Garaiov\xE1"
     last: Garaiova
     hindex: 32
@@ -3455,7 +3481,7 @@ conn_areas:
     affiliationurl: Cultech_Ltd.
     cityurl: Port_Talbot
     countryurl: Velka_Britania
-  - &id251
+  - &id252
     name: "Vladim\xEDr Jur\xE1\u0161"
     last: Juras
     hindex: 32
@@ -3470,7 +3496,7 @@ conn_areas:
     affiliationurl: Medical_University_of_Vienna
     cityurl: Vieden
     countryurl: Rakusko
-  - &id360
+  - &id364
     name: "Martin Smie\u0161ko"
     last: Smiesko
     hindex: 32
@@ -3500,7 +3526,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id185
+  - &id186
     name: "Peter Jar\u010Du\u0161ka"
     last: Jarcuska
     hindex: 31
@@ -3515,7 +3541,7 @@ conn_areas:
     affiliationurl: Univerzita_Pavla_Jozefa_Safarika
     cityurl: Kosice
     countryurl: Slovensko
-  - &id419
+  - &id423
     name: "Michal Koz\xE1nek"
     last: Kozanek
     hindex: 31
@@ -3530,7 +3556,7 @@ conn_areas:
     affiliationurl: ThedaCare_Orthopedic_Care
     cityurl: Appleton
     countryurl: USA
-  - &id420
+  - &id424
     name: Ivan Luptak
     last: Luptak
     hindex: 31
@@ -3620,7 +3646,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id468
+  - &id471
     name: Peter Zvara
     last: Zvara
     hindex: 30
@@ -3637,7 +3663,7 @@ conn_areas:
     countryurl: Dansko
 - label: fyzika
   url: fyzika
-  count: 78
+  count: 79
   members:
   - &id086
     name: "Stanislav Tok\xE1r"
@@ -3654,7 +3680,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id209
+  - &id210
     name: "Roman Lys\xE1k"
     last: Lysak
     hindex: 265
@@ -3684,7 +3710,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id429
+  - &id433
     name: "Tom\xE1\u0161 Dado"
     last: Dado
     hindex: 204
@@ -3714,7 +3740,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id291
+  - &id295
     name: "Katar\xEDna K\u0159\xED\u017Ekov\xE1 Gajdo\u0161ov\xE1"
     last: Gajdosova
     hindex: 109
@@ -3759,7 +3785,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id432
+  - &id436
     name: "Jaroslav Fabi\xE1n"
     last: Fabian
     hindex: 75
@@ -3774,7 +3800,7 @@ conn_areas:
     affiliationurl: University_of_Regensburg
     cityurl: Regensburg
     countryurl: Nemecko
-  - &id453
+  - &id457
     name: "Peter \u0160vihra"
     last: Svihra
     hindex: 74
@@ -3789,7 +3815,7 @@ conn_areas:
     affiliationurl: CERN
     cityurl: Zeneva
     countryurl: Svajciarsko
-  - &id366
+  - &id370
     name: Pavel Cheben
     last: Cheben
     hindex: 73
@@ -3804,7 +3830,7 @@ conn_areas:
     affiliationurl: National_Research_Council
     cityurl: Ottawa
     countryurl: Kanada
-  - &id218
+  - &id219
     name: Norbert Werner
     last: Werner
     hindex: 70
@@ -3819,7 +3845,7 @@ conn_areas:
     affiliationurl: Masarykova_univerzita
     cityurl: Brno
     countryurl: Cesko
-  - &id449
+  - &id453
     name: Marcel Franz
     last: Franz
     hindex: 69
@@ -3849,7 +3875,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id294
+  - &id298
     name: Miro Zeman
     last: Zeman
     hindex: 68
@@ -3864,7 +3890,7 @@ conn_areas:
     affiliationurl: Delft_University_of_Technology
     cityurl: Delft
     countryurl: Holandsko
-  - &id433
+  - &id437
     name: "L\xEDvia Ludhov\xE1"
     last: Ludhova
     hindex: 67
@@ -3909,7 +3935,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id370
+  - &id374
     name: "Milo\u0161 T\xF3th"
     last: Toth
     hindex: 60
@@ -3924,7 +3950,7 @@ conn_areas:
     affiliationurl: University_of_Technology_Sydney
     cityurl: Sydney
     countryurl: Australia
-  - &id382
+  - &id386
     name: "Jozef Adam\u010D\xEDk"
     last: Adamcik
     hindex: 59
@@ -3939,7 +3965,7 @@ conn_areas:
     affiliationurl: Adolphe_Merkle_Institute
     cityurl: Fribourg
     countryurl: Svajciarsko
-  - &id333
+  - &id337
     name: Jozef Kaiser
     last: Kaiser
     hindex: 59
@@ -3954,7 +3980,7 @@ conn_areas:
     affiliationurl: Vysoke_uceni_technicke_v_Brne
     cityurl: Brno
     countryurl: Cesko
-  - &id362
+  - &id366
     name: Michal Hammel
     last: Hammel
     hindex: 58
@@ -3969,7 +3995,7 @@ conn_areas:
     affiliationurl: Lawrence_Berkeley_National_Laboratory
     cityurl: Berkeley
     countryurl: USA
-  - &id273
+  - &id274
     name: "Lubo\u0161 Mit\xE1\u0161"
     last: Mitas
     hindex: 56
@@ -3984,7 +4010,7 @@ conn_areas:
     affiliationurl: North_Carolina_State_University
     cityurl: Raleigh
     countryurl: USA
-  - &id320
+  - &id324
     name: "Ivan Tk\xE1\u010D"
     last: Tkac
     hindex: 56
@@ -3999,7 +4025,7 @@ conn_areas:
     affiliationurl: University_of_Minnesota
     cityurl: Minneapolis
     countryurl: USA
-  - &id422
+  - &id426
     name: "J\xE1n Min\xE1r"
     last: Minar
     hindex: 54
@@ -4014,7 +4040,7 @@ conn_areas:
     affiliationurl: Zapadoceska_univerzita_v_Plzni
     cityurl: Plzen
     countryurl: Cesko
-  - &id249
+  - &id250
     name: "Vladim\xEDr Mlyn\xE1rik"
     last: Mlynarik
     hindex: 52
@@ -4029,7 +4055,7 @@ conn_areas:
     affiliationurl: Medical_University_of_Vienna
     cityurl: Vieden
     countryurl: Rakusko
-  - &id178
+  - &id179
     name: Martin Gmitra
     last: Gmitra
     hindex: 47
@@ -4059,7 +4085,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id452
+  - &id456
     name: Miroslav Grmela
     last: Grmela
     hindex: 46
@@ -4074,7 +4100,7 @@ conn_areas:
     affiliationurl: Polytechnique_Montreal
     cityurl: Montreal
     countryurl: Kanada
-  - &id316
+  - &id320
     name: "Miroslav Koles\xEDk"
     last: Kolesik
     hindex: 46
@@ -4089,7 +4115,7 @@ conn_areas:
     affiliationurl: University_of_Arizona
     cityurl: Tucson
     countryurl: USA
-  - &id406
+  - &id410
     name: "Radovan Derm\xED\u0161ek"
     last: Dermisek
     hindex: 45
@@ -4104,7 +4130,7 @@ conn_areas:
     affiliationurl: Indiana_University_Bloomington
     cityurl: Bloomington
     countryurl: USA
-  - &id297
+  - &id301
     name: "Pavol Juh\xE1s"
     last: Juhas
     hindex: 45
@@ -4119,7 +4145,7 @@ conn_areas:
     affiliationurl: Google
     cityurl: Mountain_View
     countryurl: USA
-  - &id479
+  - &id482
     name: "Norbert Ku\u010Derka"
     last: Kucerka
     hindex: 45
@@ -4134,7 +4160,7 @@ conn_areas:
     affiliationurl: Joint_Institute_for_Nuclear_Research
     cityurl: Dubna
     countryurl: Ruska_federacia
-  - &id326
+  - &id330
     name: Ivan Glesk
     last: Glesk
     hindex: 44
@@ -4149,7 +4175,7 @@ conn_areas:
     affiliationurl: University_of_Strathclyde
     cityurl: Glasgow
     countryurl: Velka_Britania
-  - &id250
+  - &id251
     name: "Pavol Szomol\xE1nyi"
     last: Szomolanyi
     hindex: 44
@@ -4179,7 +4205,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id408
+  - &id412
     name: Oskar Vafek
     last: Vafek
     hindex: 43
@@ -4209,7 +4235,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id342
+  - &id346
     name: Igor Jex
     last: Jex
     hindex: 42
@@ -4239,7 +4265,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Kosice
     countryurl: Slovensko
-  - &id212
+  - &id213
     name: "Milan Palu\u0161"
     last: Palus
     hindex: 42
@@ -4254,7 +4280,7 @@ conn_areas:
     affiliationurl: Ceska_akademia_vied
     cityurl: Praha
     countryurl: Cesko
-  - &id331
+  - &id335
     name: "J\xE1n Rusz"
     last: Rusz
     hindex: 42
@@ -4299,7 +4325,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id426
+  - &id430
     name: "Zolt\xE1n V\xF6r\xF6s"
     last: Voros
     hindex: 40
@@ -4329,7 +4355,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Kosice
     countryurl: Slovensko
-  - &id356
+  - &id360
     name: "Marek Chmel\xEDk"
     last: Chmelik
     hindex: 38
@@ -4389,7 +4415,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id412
+  - &id416
     name: "Pavel Oblo\u017Einsk\xFD"
     last: Oblozinsky
     hindex: 37
@@ -4419,7 +4445,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id477
+  - &id480
     name: "Peter Sta\u0148o"
     last: Stano
     hindex: 37
@@ -4434,7 +4460,7 @@ conn_areas:
     affiliationurl: RIKEN
     cityurl: Wako
     countryurl: Japonsko
-  - &id337
+  - &id341
     name: "Marcel \u0160\xFAri"
     last: Suri
     hindex: 36
@@ -4509,7 +4535,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id224
+  - &id225
     name: "Michal Zaja\u010Dek"
     last: Zajacek
     hindex: 35
@@ -4524,7 +4550,7 @@ conn_areas:
     affiliationurl: Masarykova_univerzita
     cityurl: Brno
     countryurl: Cesko
-  - &id215
+  - &id216
     name: Marek Piliarik
     last: Piliarik
     hindex: 34
@@ -4569,7 +4595,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id340
+  - &id344
     name: "Du\u0161an Chorv\xE1t"
     last: Chorvat
     hindex: 32
@@ -4584,7 +4610,7 @@ conn_areas:
     affiliationurl: Centrum_vedecko-technickych_informacii_SR
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id416
+  - &id420
     name: Marian Jandel
     last: Jandel
     hindex: 32
@@ -4599,7 +4625,7 @@ conn_areas:
     affiliationurl: University_of_Massachusetts_Lowell
     cityurl: Lowell
     countryurl: USA
-  - &id345
+  - &id349
     name: "Jaroslav Ko\u010Di\u0161ek"
     last: Kocisek
     hindex: 32
@@ -4704,7 +4730,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id216
+  - &id217
     name: Michal Cifra
     last: Cifra
     hindex: 30
@@ -4734,7 +4760,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id462
+  - &id465
     name: "Karol Hricov\xEDni"
     last: Hricovini
     hindex: 30
@@ -4749,7 +4775,7 @@ conn_areas:
     affiliationurl: CY_Cergy_Paris_Universite
     cityurl: Cergy
     countryurl: Francuzsko
-  - &id448
+  - &id452
     name: Karol Kalna
     last: Kalna
     hindex: 30
@@ -4764,7 +4790,7 @@ conn_areas:
     affiliationurl: Swansea_University
     cityurl: Swansea
     countryurl: Velka_Britania
-  - &id454
+  - &id458
     name: "Juraj Krempask\xFD"
     last: Krempasky
     hindex: 30
@@ -4779,7 +4805,7 @@ conn_areas:
     affiliationurl: Paul_Scherrer_Institut
     cityurl: Villigen
     countryurl: Svajciarsko
-  - &id312
+  - &id314
     name: Peter Lichard
     last: Lichard
     hindex: 30
@@ -4809,6 +4835,21 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Kosice
     countryurl: Slovensko
+  - &id175
+    name: Martin Weis
+    last: Weis
+    hindex: 30
+    field: "organick\xE9 polovodi\u010De"
+    area: fyzika
+    affiliation: "Slovensk\xE1 technick\xE1 univerzita"
+    city: Bratislava
+    country: Slovensko
+    img: Martin_Weis_size_280px.jpg
+    card_id: Weis:Slovensko:Slovenska_technicka_univerzita:Bratislava:profesor:organicke_polovodice:muz
+    areaurl: fyzika
+    affiliationurl: Slovenska_technicka_univerzita
+    cityurl: Bratislava
+    countryurl: Slovensko
 - label: "ch\xE9mia"
   url: chemia
   count: 72
@@ -4828,7 +4869,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id286
+  - &id290
     name: Philipp Kukura
     last: Kukura
     hindex: 62
@@ -4843,7 +4884,7 @@ conn_areas:
     affiliationurl: University_of_Oxford
     cityurl: Oxford
     countryurl: Velka_Britania
-  - &id434
+  - &id438
     name: "Andrej Hasil\xEDk"
     last: Hasilik
     hindex: 61
@@ -4918,7 +4959,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id288
+  - &id292
     name: "Roman Bo\u010Da"
     last: Boca
     hindex: 54
@@ -4963,7 +5004,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id400
+  - &id404
     name: "Du\u0161an Hesek"
     last: Hesek
     hindex: 53
@@ -4978,7 +5019,7 @@ conn_areas:
     affiliationurl: University_of_Notre_Dame
     cityurl: Notre_Dame
     countryurl: USA
-  - &id262
+  - &id263
     name: "M\xE1ria Hrmov\xE1"
     last: Hrmova
     hindex: 53
@@ -4993,7 +5034,7 @@ conn_areas:
     affiliationurl: Adelaide_University
     cityurl: Adelaide
     countryurl: Australia
-  - &id353
+  - &id357
     name: "Imre P\xE1pai"
     last: Papai
     hindex: 53
@@ -5023,7 +5064,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id221
+  - &id222
     name: Branislav Vrana
     last: Vrana
     hindex: 52
@@ -5053,7 +5094,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id442
+  - &id446
     name: "Du\u0161an Uhr\xEDn"
     last: Uhrin
     hindex: 51
@@ -5068,7 +5109,7 @@ conn_areas:
     affiliationurl: University_of_Edinburgh
     cityurl: Edinburgh
     countryurl: Velka_Britania
-  - &id403
+  - &id407
     name: Michal Bajdich
     last: Bajdich
     hindex: 48
@@ -5098,7 +5139,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id358
+  - &id362
     name: Peter Ertl
     last: Ertl
     hindex: 47
@@ -5128,7 +5169,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id271
+  - &id272
     name: "Pavol Kov\xE1\u010D"
     last: Kovac
     hindex: 46
@@ -5143,7 +5184,7 @@ conn_areas:
     affiliationurl: National_Institutes_of_Health
     cityurl: Bethesda
     countryurl: USA
-  - &id289
+  - &id293
     name: "Stanislav Miertu\u0161"
     last: Miertus
     hindex: 46
@@ -5158,7 +5199,7 @@ conn_areas:
     affiliationurl: Univerzita_svateho_Cyrila_a_Metoda_v_Trnave
     cityurl: Trnava
     countryurl: Slovensko
-  - &id350
+  - &id354
     name: Daniel Tunega
     last: Tunega
     hindex: 46
@@ -5173,7 +5214,7 @@ conn_areas:
     affiliationurl: University_of_Natural_Resources_and_Life_Sciences
     cityurl: Vieden
     countryurl: Rakusko
-  - &id308
+  - &id278
     name: "Peter Kas\xE1k"
     last: Kasak
     hindex: 45
@@ -5188,7 +5229,7 @@ conn_areas:
     affiliationurl: Qatar_University
     cityurl: Doha
     countryurl: Katar
-  - &id243
+  - &id244
     name: Radovan Herchel
     last: Herchel
     hindex: 43
@@ -5248,7 +5289,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id334
+  - &id338
     name: "Adri\xE1na Koval\u010D\xEDk"
     last: Kovalcik
     hindex: 41
@@ -5383,7 +5424,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id344
+  - &id348
     name: Michal Straka
     last: Straka
     hindex: 39
@@ -5398,7 +5439,7 @@ conn_areas:
     affiliationurl: Ustav_organicke_chemie_a_biochemie_AV_CR
     cityurl: Praha
     countryurl: Cesko
-  - &id181
+  - &id182
     name: "Vladimir Zele\u0148\xE1k"
     last: Zelenak
     hindex: 39
@@ -5443,7 +5484,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Kosice
     countryurl: Slovensko
-  - &id318
+  - &id322
     name: "Milan Gembick\xFD"
     last: Gembicky
     hindex: 37
@@ -5458,7 +5499,7 @@ conn_areas:
     affiliationurl: University_of_California__San_Diego
     cityurl: San_Diego
     countryurl: USA
-  - &id213
+  - &id214
     name: Juraj Harmatha
     last: Harmatha
     hindex: 36
@@ -5503,7 +5544,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id290
+  - &id294
     name: "J\xE1n Titi\u0161"
     last: Titis
     hindex: 36
@@ -5533,7 +5574,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id464
+  - &id467
     name: "Michal Repisk\xFD"
     last: Repisky
     hindex: 35
@@ -5608,7 +5649,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id438
+  - &id442
     name: Tibor Macko
     last: Macko
     hindex: 34
@@ -5638,7 +5679,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id214
+  - &id215
     name: "Veronika Ostatn\xE1"
     last: Ostatna
     hindex: 34
@@ -5683,7 +5724,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id330
+  - &id334
     name: "Michal Jur\xED\u010Dek"
     last: Juricek
     hindex: 32
@@ -5713,7 +5754,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id423
+  - &id427
     name: "\u013Dubom\xEDr Lap\u010D\xEDk"
     last: Lapcik
     hindex: 32
@@ -5728,7 +5769,7 @@ conn_areas:
     affiliationurl: UTB_Zlin_/_UP_Olomouc
     cityurl: Zlin
     countryurl: Cesko
-  - &id478
+  - &id481
     name: "Milan Bal\xE1\u017E"
     last: Balaz
     hindex: 31
@@ -5788,7 +5829,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id275
+  - &id276
     name: "Elena Jakub\xEDkov\xE1"
     last: Jakubikova
     hindex: 31
@@ -5803,7 +5844,7 @@ conn_areas:
     affiliationurl: North_Carolina_State_University
     cityurl: Raleigh
     countryurl: USA
-  - &id383
+  - &id387
     name: "Tom\xE1\u0161 Majt\xE1n"
     last: Majtan
     hindex: 31
@@ -5818,7 +5859,7 @@ conn_areas:
     affiliationurl: University_of_Fribourg
     cityurl: Fribourg
     countryurl: Svajciarsko
-  - &id379
+  - &id383
     name: "Miroslav Medve\u010F"
     last: Medved
     hindex: 31
@@ -5897,7 +5938,7 @@ conn_areas:
   url: biologia
   count: 66
   members:
-  - &id235
+  - &id236
     name: "Mari\xE1n Bresti\u010D"
     last: Brestic
     hindex: 109
@@ -5912,7 +5953,7 @@ conn_areas:
     affiliationurl: Slovenska_polnohospodarska_univerzita
     cityurl: Nitra
     countryurl: Slovensko
-  - &id430
+  - &id434
     name: "Franti\u0161ek Balu\u0161ka"
     last: Baluska
     hindex: 99
@@ -5927,7 +5968,7 @@ conn_areas:
     affiliationurl: University_of_Bonn
     cityurl: Bonn
     countryurl: Nemecko
-  - &id241
+  - &id242
     name: "Jozef \u0160amaj"
     last: Samaj
     hindex: 71
@@ -5942,7 +5983,7 @@ conn_areas:
     affiliationurl: Univerzita_Palackeho_v_Olomouci
     cityurl: Olomouc
     countryurl: Cesko
-  - &id424
+  - &id428
     name: "Eva Benkov\xE1"
     last: Benkova
     hindex: 70
@@ -5957,7 +5998,7 @@ conn_areas:
     affiliationurl: IST_Austria
     cityurl: Klosterneuburg
     countryurl: Rakusko
-  - &id390
+  - &id394
     name: Ladislav Mucina
     last: Mucina
     hindex: 70
@@ -5972,7 +6013,7 @@ conn_areas:
     affiliationurl: Murdoch_University
     cityurl: Perth
     countryurl: Australia
-  - &id321
+  - &id325
     name: "Peter \u0160utovsk\xFD"
     last: Sutovsky
     hindex: 70
@@ -6002,7 +6043,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id220
+  - &id221
     name: "Stano Pek\xE1r"
     last: Pekar
     hindex: 61
@@ -6017,7 +6058,7 @@ conn_areas:
     affiliationurl: Masarykova_univerzita
     cityurl: Brno
     countryurl: Cesko
-  - &id236
+  - &id237
     name: "Marek \u017Div\u010D\xE1k"
     last: Zivcak
     hindex: 58
@@ -6032,7 +6073,7 @@ conn_areas:
     affiliationurl: Slovenska_polnohospodarska_univerzita
     cityurl: Nitra
     countryurl: Slovensko
-  - &id367
+  - &id371
     name: "Martin Hol\u010D\xEDk"
     last: Holcik
     hindex: 57
@@ -6047,7 +6088,7 @@ conn_areas:
     affiliationurl: Carleton_University
     cityurl: Ottawa
     countryurl: Kanada
-  - &id328
+  - &id332
     name: "Andrea Juri\u0161icov\xE1"
     last: Jurisicova
     hindex: 55
@@ -6092,7 +6133,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id238
+  - &id239
     name: "Peter Mass\xE1nyi"
     last: Massanyi
     hindex: 50
@@ -6107,7 +6148,7 @@ conn_areas:
     affiliationurl: Slovenska_polnohospodarska_univerzita
     cityurl: Nitra
     countryurl: Slovensko
-  - &id388
+  - &id392
     name: "Tom\xE1\u0161 Grim"
     last: Grim
     hindex: 49
@@ -6152,7 +6193,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id177
+  - &id178
     name: "Martin Ba\u010Dkor"
     last: Backor
     hindex: 47
@@ -6182,7 +6223,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id257
+  - &id258
     name: Alexander V. Sirotkin
     last: Sirotkin
     hindex: 46
@@ -6197,7 +6238,7 @@ conn_areas:
     affiliationurl: Univerzita_Konstantina_Filozofa
     cityurl: Nitra
     countryurl: Slovensko
-  - &id443
+  - &id447
     name: "Martin Luk\xE1\u010D"
     last: Lukac
     hindex: 44
@@ -6212,7 +6253,7 @@ conn_areas:
     affiliationurl: University_of_Reading
     cityurl: Reading
     countryurl: Velka_Britania
-  - &id199
+  - &id200
     name: "Du\u0161an G\xF6m\xF6ry"
     last: Gomory
     hindex: 42
@@ -6227,7 +6268,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_vo_Zvolene
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id264
+  - &id265
     name: "Tom\xE1\u0161 Hl\xE1sny"
     last: Hlasny
     hindex: 42
@@ -6242,7 +6283,7 @@ conn_areas:
     affiliationurl: Ceska_zemedelska_univerzita_v_Praze
     cityurl: Praha
     countryurl: Cesko
-  - &id409
+  - &id413
     name: "Ivan \u0160imko"
     last: Simko
     hindex: 42
@@ -6287,7 +6328,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id200
+  - &id201
     name: Ladislav Paule
     last: Paule
     hindex: 39
@@ -6302,7 +6343,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_vo_Zvolene
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id201
+  - &id202
     name: "Franti\u0161ek Ka\u010D\xEDk"
     last: Kacik
     hindex: 38
@@ -6317,7 +6358,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_vo_Zvolene
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id244
+  - &id245
     name: "Miroslav Ove\u010Dka"
     last: Ovecka
     hindex: 38
@@ -6377,7 +6418,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id265
+  - &id266
     name: "Martin Mikol\xE1\u0161"
     last: Mikolas
     hindex: 36
@@ -6392,7 +6433,7 @@ conn_areas:
     affiliationurl: Ceska_zemedelska_univerzita_v_Praze
     cityurl: Praha
     countryurl: Cesko
-  - &id364
+  - &id368
     name: "Tom\xE1\u0161 Drgo\u0148"
     last: Drgon
     hindex: 35
@@ -6437,7 +6478,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id203
+  - &id204
     name: "Michal Bo\u0161e\u013Ea"
     last: Bosela
     hindex: 34
@@ -6452,7 +6493,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_vo_Zvolene
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id381
+  - &id385
     name: "Jozef Mad\u017Eo"
     last: Madzo
     hindex: 34
@@ -6467,7 +6508,7 @@ conn_areas:
     affiliationurl: The_Wistar_Institute
     cityurl: Filadelfia
     countryurl: USA
-  - &id204
+  - &id205
     name: "Franti\u0161ek M\xE1li\u0161"
     last: Malis
     hindex: 34
@@ -6482,7 +6523,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_vo_Zvolene
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id266
+  - &id267
     name: "Peter Surov\xFD"
     last: Surovy
     hindex: 34
@@ -6527,7 +6568,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id415
+  - &id419
     name: "Martin Dov\u010Diak"
     last: Dovciak
     hindex: 33
@@ -6572,7 +6613,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id260
+  - &id261
     name: "Franti\u0161ek Petrovi\u010D"
     last: Petrovic
     hindex: 33
@@ -6587,7 +6628,7 @@ conn_areas:
     affiliationurl: Univerzita_Konstantina_Filozofa
     cityurl: Nitra
     countryurl: Slovensko
-  - &id245
+  - &id246
     name: "O\u013Ega \u0160amajov\xE1"
     last: Samajova
     hindex: 33
@@ -6617,7 +6658,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id184
+  - &id185
     name: "Eva \u010Cell\xE1rov\xE1"
     last: Cellarova
     hindex: 32
@@ -6662,7 +6703,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id341
+  - &id345
     name: "Vladim\xEDr Kov\xE1\u010D"
     last: Kovac
     hindex: 32
@@ -6692,7 +6733,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Kosice
     countryurl: Slovensko
-  - &id256
+  - &id257
     name: "Patrik Mr\xE1z"
     last: Mraz
     hindex: 32
@@ -6722,7 +6763,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id418
+  - &id422
     name: "Juraj \u0160vitel"
     last: Svitel
     hindex: 32
@@ -6737,7 +6778,7 @@ conn_areas:
     affiliationurl: NGM_Biopharmaceuticals
     cityurl: San_Francisco
     countryurl: USA
-  - &id206
+  - &id207
     name: Marek Svitok
     last: Svitok
     hindex: 32
@@ -6752,7 +6793,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_vo_Zvolene
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id347
+  - &id351
     name: "Norbert Luk\xE1\u010D"
     last: Lukac
     hindex: 31
@@ -6782,7 +6823,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id246
+  - &id247
     name: "Tom\xE1\u0161 Tak\xE1\u010D"
     last: Takac
     hindex: 31
@@ -6812,7 +6853,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id187
+  - &id188
     name: Marcel Uhrin
     last: Uhrin
     hindex: 31
@@ -6891,7 +6932,7 @@ conn_areas:
   url: inzinierstvo
   count: 28
   members:
-  - &id188
+  - &id189
     name: "Sl\xE1vka Jadlovsk\xE1"
     last: Jadlovska
     hindex: 108
@@ -6906,7 +6947,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_v_Kosiciach
     cityurl: Presov
     countryurl: Slovensko
-  - &id293
+  - &id297
     name: Pavol Bauer
     last: Bauer
     hindex: 76
@@ -6921,7 +6962,7 @@ conn_areas:
     affiliationurl: Delft_University_of_Technology
     cityurl: Delft
     countryurl: Holandsko
-  - &id470
+  - &id473
     name: "Imrich Chlamt\xE1\u010D"
     last: Chlamtac
     hindex: 71
@@ -6966,7 +7007,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id467
+  - &id470
     name: "Gabriel Bek\xF6"
     last: Beko
     hindex: 48
@@ -6981,7 +7022,7 @@ conn_areas:
     affiliationurl: Technical_University_of_Denmark
     cityurl: Kongens_Lyngby
     countryurl: Dansko
-  - &id371
+  - &id375
     name: "Branislav Hredz\xE1k"
     last: Hredzak
     hindex: 48
@@ -6996,7 +7037,7 @@ conn_areas:
     affiliationurl: University_of_New_South_Wales
     cityurl: Sydney
     countryurl: Australia
-  - &id190
+  - &id191
     name: "Ivo Petr\xE1\u0161"
     last: Petras
     hindex: 48
@@ -7011,7 +7052,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_v_Kosiciach
     cityurl: Kosice
     countryurl: Slovensko
-  - &id325
+  - &id329
     name: "J\xE1n \u0160ef\u010D\xEDk"
     last: Sefcik
     hindex: 47
@@ -7026,7 +7067,7 @@ conn_areas:
     affiliationurl: University_of_Strathclyde
     cityurl: Glasgow
     countryurl: Velka_Britania
-  - &id191
+  - &id192
     name: Sergej Hloch
     last: Hloch
     hindex: 44
@@ -7041,7 +7082,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_v_Kosiciach
     cityurl: Kosice
     countryurl: Slovensko
-  - &id427
+  - &id431
     name: "Branislav Kus\xFD"
     last: Kusy
     hindex: 40
@@ -7056,7 +7097,7 @@ conn_areas:
     affiliationurl: CSIRO
     cityurl: Brisbane
     countryurl: Australia
-  - &id343
+  - &id347
     name: "Miroslav \u0160o\xF3\u0161"
     last: Soos
     hindex: 40
@@ -7071,7 +7112,7 @@ conn_areas:
     affiliationurl: Vysoka_skola_chemicko-technologicka
     cityurl: Praha
     countryurl: Cesko
-  - &id193
+  - &id194
     name: Gabriel Fedorko
     last: Fedorko
     hindex: 39
@@ -7086,7 +7127,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_v_Kosiciach
     cityurl: Kosice
     countryurl: Slovensko
-  - &id229
+  - &id230
     name: Juraj Gerlici
     last: Gerlici
     hindex: 36
@@ -7101,7 +7142,7 @@ conn_areas:
     affiliationurl: Zilinska_univerzita
     cityurl: Zilina
     countryurl: Slovensko
-  - &id428
+  - &id432
     name: "Jan Nem\u010D\xEDk"
     last: Nemcik
     hindex: 36
@@ -7116,7 +7157,7 @@ conn_areas:
     affiliationurl: University_of_Wollongong
     cityurl: Wollongong
     countryurl: Australia
-  - &id239
+  - &id240
     name: "Jan Val\xED\u010Dek"
     last: Valicek
     hindex: 36
@@ -7146,7 +7187,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id233
+  - &id234
     name: Ivan Kuric
     last: Kuric
     hindex: 34
@@ -7161,7 +7202,7 @@ conn_areas:
     affiliationurl: Zilinska_univerzita
     cityurl: Zilina
     countryurl: Slovensko
-  - &id196
+  - &id197
     name: "Vieroslav Moln\xE1r"
     last: Molnar
     hindex: 34
@@ -7191,7 +7232,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id459
+  - &id462
     name: Viktor Fischer
     last: Fischer
     hindex: 33
@@ -7206,7 +7247,7 @@ conn_areas:
     affiliationurl: Universite_Jean_Monnet
     cityurl: Saint-Etienne
     countryurl: Francuzsko
-  - &id197
+  - &id198
     name: "Martina Zele\u0148\xE1kov\xE1"
     last: Zelenakova
     hindex: 33
@@ -7266,7 +7307,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id240
+  - &id241
     name: "Marta Harni\u010D\xE1rov\xE1"
     last: Harnicarova
     hindex: 31
@@ -7281,7 +7322,7 @@ conn_areas:
     affiliationurl: Slovenska_polnohospodarska_univerzita
     cityurl: Nitra
     countryurl: Slovensko
-  - &id198
+  - &id199
     name: Peter Papcun
     last: Papcun
     hindex: 30
@@ -7315,7 +7356,7 @@ conn_areas:
   url: geovedy
   count: 25
   members:
-  - &id365
+  - &id369
     name: "J\xE1n Veizer"
     last: Veizer
     hindex: 92
@@ -7330,7 +7371,7 @@ conn_areas:
     affiliationurl: University_of_Ottawa
     cityurl: Ottawa
     countryurl: Kanada
-  - &id348
+  - &id352
     name: Juraj Parajka
     last: Parajka
     hindex: 57
@@ -7345,7 +7386,7 @@ conn_areas:
     affiliationurl: Vienna_University_of_Technology
     cityurl: Vieden
     countryurl: Rakusko
-  - &id295
+  - &id299
     name: "Peter Moln\xE1r"
     last: Molnar
     hindex: 56
@@ -7360,7 +7401,7 @@ conn_areas:
     affiliationurl: ETH_Zurich
     cityurl: Zurich
     countryurl: Svajciarsko
-  - &id267
+  - &id268
     name: "Juraj Balkovi\u010D"
     last: Balkovic
     hindex: 48
@@ -7375,7 +7416,7 @@ conn_areas:
     affiliationurl: International_Institute_for_Applied_Systems_Analysis
     cityurl: Laxenburg
     countryurl: Rakusko
-  - &id391
+  - &id395
     name: "Martin Dani\u0161\xEDk"
     last: Danisik
     hindex: 48
@@ -7390,7 +7431,7 @@ conn_areas:
     affiliationurl: Curtin_University
     cityurl: Perth
     countryurl: Australia
-  - &id405
+  - &id409
     name: John Nabelek
     last: Nabelek
     hindex: 47
@@ -7405,7 +7446,7 @@ conn_areas:
     affiliationurl: Oregon_State_University
     cityurl: Corvallis
     countryurl: USA
-  - &id253
+  - &id254
     name: Ondrej Lexa
     last: Lexa
     hindex: 46
@@ -7420,7 +7461,7 @@ conn_areas:
     affiliationurl: Univerzita_Karlova
     cityurl: Praha
     countryurl: Cesko
-  - &id407
+  - &id411
     name: Henrietta Dulai
     last: Dulai
     hindex: 43
@@ -7450,7 +7491,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id322
+  - &id326
     name: Peter I. Nabelek
     last: Nabelek
     hindex: 41
@@ -7465,7 +7506,7 @@ conn_areas:
     affiliationurl: University_of_Missouri
     cityurl: Columbia
     countryurl: USA
-  - &id268
+  - &id269
     name: Peter Rafaj
     last: Rafaj
     hindex: 40
@@ -7480,7 +7521,7 @@ conn_areas:
     affiliationurl: International_Institute_for_Applied_Systems_Analysis
     cityurl: Laxenburg
     countryurl: Rakusko
-  - &id472
+  - &id475
     name: "R\xF3bert Tenzer"
     last: Tenzer
     hindex: 39
@@ -7510,7 +7551,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id332
+  - &id336
     name: Peter Lazor
     last: Lazor
     hindex: 37
@@ -7540,7 +7581,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id389
+  - &id393
     name: "Michal Nem\u010Dok"
     last: Nemcok
     hindex: 35
@@ -7555,7 +7596,7 @@ conn_areas:
     affiliationurl: VSB__Technicka_univerzita_Ostrava
     cityurl: Ostrava
     countryurl: Cesko
-  - &id269
+  - &id270
     name: "Rastislav Skalsk\xFD"
     last: Skalsky
     hindex: 35
@@ -7600,7 +7641,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id263
+  - &id264
     name: "Juraj Farka\u0161"
     last: Farkas
     hindex: 32
@@ -7675,7 +7716,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id208
+  - &id209
     name: "Jaroslav \u0160kvarenina"
     last: Skvarenina
     hindex: 30
@@ -7694,7 +7735,7 @@ conn_areas:
   url: ekonomia_a_manazment
   count: 21
   members:
-  - &id189
+  - &id190
     name: "Be\xE1ta Gavurov\xE1"
     last: Gavurova
     hindex: 59
@@ -7709,7 +7750,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_v_Kosiciach
     cityurl: Kosice
     countryurl: Slovensko
-  - &id227
+  - &id228
     name: "Tom\xE1\u0161 Klie\u0161tik"
     last: Kliestik
     hindex: 53
@@ -7724,7 +7765,7 @@ conn_areas:
     affiliationurl: Zilinska_univerzita
     cityurl: Zilina
     countryurl: Slovensko
-  - &id228
+  - &id229
     name: "Katar\xEDna Val\xE1\u0161kov\xE1"
     last: Valaskova
     hindex: 48
@@ -7754,7 +7795,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id480
+  - &id483
     name: Pavel Ciaian
     last: Ciaian
     hindex: 46
@@ -7769,7 +7810,7 @@ conn_areas:
     affiliationurl: Europska_komisia
     cityurl: Sevilla
     countryurl: Spanielsko
-  - &id254
+  - &id255
     name: "Roman Horv\xE1th"
     last: Horvath
     hindex: 44
@@ -7784,7 +7825,7 @@ conn_areas:
     affiliationurl: Univerzita_Karlova
     cityurl: Praha
     countryurl: Cesko
-  - &id222
+  - &id223
     name: Juraj Nemec
     last: Nemec
     hindex: 41
@@ -7799,7 +7840,7 @@ conn_areas:
     affiliationurl: Masarykova_univerzita
     cityurl: Brno
     countryurl: Cesko
-  - &id437
+  - &id441
     name: Jarko Fidrmuc
     last: Fidrmuc
     hindex: 38
@@ -7814,7 +7855,7 @@ conn_areas:
     affiliationurl: Zeppelin_University
     cityurl: Friedrichshafen
     countryurl: Nemecko
-  - &id411
+  - &id415
     name: "\u013Dubo\u0161 P\xE1stor"
     last: Pastor
     hindex: 38
@@ -7829,7 +7870,7 @@ conn_areas:
     affiliationurl: University_of_Chicago
     cityurl: Chicago
     countryurl: USA
-  - &id352
+  - &id356
     name: Martin Kahanec
     last: Kahanec
     hindex: 37
@@ -7844,7 +7885,7 @@ conn_areas:
     affiliationurl: Central_European_University
     cityurl: Vieden
     countryurl: Rakusko
-  - &id324
+  - &id328
     name: "Peter Moln\xE1r"
     last: Molnar
     hindex: 37
@@ -7859,7 +7900,7 @@ conn_areas:
     affiliationurl: University_of_Stavanger
     cityurl: Stavanger
     countryurl: Norsko
-  - &id231
+  - &id232
     name: "M\xE1ria Kov\xE1\u010Dov\xE1"
     last: Kovacova
     hindex: 35
@@ -7874,7 +7915,7 @@ conn_areas:
     affiliationurl: Zilinska_univerzita
     cityurl: Zilina
     countryurl: Slovensko
-  - &id232
+  - &id233
     name: "J\xE1n Dvorsk\xFD"
     last: Dvorsky
     hindex: 34
@@ -7889,7 +7930,7 @@ conn_areas:
     affiliationurl: Zilinska_univerzita
     cityurl: Zilina
     countryurl: Slovensko
-  - &id338
+  - &id342
     name: Ladislav Mura
     last: Mura
     hindex: 34
@@ -7919,7 +7960,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id456
+  - &id459
     name: "Du\u0161an Dr\xE1bik"
     last: Drabik
     hindex: 33
@@ -7934,7 +7975,7 @@ conn_areas:
     affiliationurl: Wageningen_University
     cityurl: Wageningen
     countryurl: Holandsko
-  - &id234
+  - &id235
     name: "Pavol \u010Eurana"
     last: Durana
     hindex: 33
@@ -7949,7 +7990,7 @@ conn_areas:
     affiliationurl: Zilinska_univerzita
     cityurl: Zilina
     countryurl: Slovensko
-  - &id205
+  - &id206
     name: "Milo\u0161 Hitka"
     last: Hitka
     hindex: 33
@@ -7964,7 +8005,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_vo_Zvolene
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id460
+  - &id463
     name: "J\xE1n Fidrmuc"
     last: Fidrmuc
     hindex: 32
@@ -7979,7 +8020,7 @@ conn_areas:
     affiliationurl: Universite_de_Lille
     cityurl: Lille
     countryurl: Francuzsko
-  - &id421
+  - &id425
     name: "Alexander Chud\xEDk"
     last: Chudik
     hindex: 30
@@ -7994,7 +8035,7 @@ conn_areas:
     affiliationurl: Federal_Reserve_Bank_of_Dallas
     cityurl: Dallas
     countryurl: USA
-  - &id226
+  - &id227
     name: "\u0160tefan Ly\xF3csa"
     last: Lyocsa
     hindex: 30
@@ -8011,9 +8052,9 @@ conn_areas:
     countryurl: Cesko
 - label: "materi\xE1ly"
   url: materialy
-  count: 20
+  count: 21
   members:
-  - &id425
+  - &id429
     name: "Jozef Ke\u010Dk\xE9\u0161"
     last: Keckes
     hindex: 59
@@ -8028,7 +8069,7 @@ conn_areas:
     affiliationurl: Montanuniversitat_Leoben
     cityurl: Leoben
     countryurl: Rakusko
-  - &id307
+  - &id277
     name: Igor Krupa
     last: Krupa
     hindex: 56
@@ -8058,7 +8099,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Kosice
     countryurl: Slovensko
-  - &id436
+  - &id440
     name: "Vladim\xEDr \u0160epel\xE1k"
     last: Sepelak
     hindex: 50
@@ -8073,7 +8114,7 @@ conn_areas:
     affiliationurl: Karlsruhe_Institute_of_Technology
     cityurl: Karlsruhe
     countryurl: Nemecko
-  - &id349
+  - &id353
     name: "Viera Sk\xE1kalov\xE1"
     last: Skakalova
     hindex: 46
@@ -8088,7 +8129,7 @@ conn_areas:
     affiliationurl: University_of_Vienna
     cityurl: Vieden
     countryurl: Rakusko
-  - &id211
+  - &id212
     name: Alexander Kromka
     last: Kromka
     hindex: 45
@@ -8103,7 +8144,7 @@ conn_areas:
     affiliationurl: Ceska_akademia_vied
     cityurl: Praha
     countryurl: Cesko
-  - &id395
+  - &id399
     name: "Du\u0161an Galusek"
     last: Galusek
     hindex: 43
@@ -8163,7 +8204,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id202
+  - &id203
     name: "\u013Dubo\u0161 Kri\u0161\u0165\xE1k"
     last: Kristak
     hindex: 38
@@ -8178,7 +8219,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_vo_Zvolene
     cityurl: Zvolen
     countryurl: Slovensko
-  - &id466
+  - &id469
     name: "Martina Petranikov\xE1"
     last: Petranikova
     hindex: 37
@@ -8193,7 +8234,7 @@ conn_areas:
     affiliationurl: Chalmers_University_of_Technology
     cityurl: Goteborg
     countryurl: Svedsko
-  - &id372
+  - &id376
     name: "Ondrej Mur\xE1nsky"
     last: Muransky
     hindex: 35
@@ -8238,6 +8279,21 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Kosice
     countryurl: Slovensko
+  - &id279
+    name: Anton Popelka
+    last: Popelka
+    hindex: 33
+    field: "povrchov\xE1 \xFAprava polym\xE9rov"
+    area: "materi\xE1ly"
+    affiliation: Qatar University
+    city: Doha
+    country: Katar
+    img: Anton_Popelka_size_280px.jpg
+    card_id: Popelka:Katar:Qatar_University:Doha:vedec:povrchova_uprava_polymerov:muz
+    areaurl: materialy
+    affiliationurl: Qatar_University
+    cityurl: Doha
+    countryurl: Katar
   - &id065
     name: Peter Tatarko
     last: Tatarko
@@ -8253,7 +8309,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id354
+  - &id358
     name: "Katalin Bal\xE1zsi"
     last: Balazsi
     hindex: 32
@@ -8268,7 +8324,7 @@ conn_areas:
     affiliationurl: HUN-REN_Centre_for_Energy_Research
     cityurl: Budapest
     countryurl: Madarsko
-  - &id385
+  - &id389
     name: "Tibor Kudern\xE1\u010D"
     last: Kudernac
     hindex: 32
@@ -8298,7 +8354,7 @@ conn_areas:
     affiliationurl: Slovenska_akademia_vied
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id207
+  - &id208
     name: "Roman R\xE9h"
     last: Reh
     hindex: 30
@@ -8332,7 +8388,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id392
+  - &id396
     name: "Eva \u010Cul\xE1kov\xE1"
     last: Culakova
     hindex: 49
@@ -8347,7 +8403,7 @@ conn_areas:
     affiliationurl: University_of_Rochester_Medical_Center
     cityurl: Rochester
     countryurl: USA
-  - &id451
+  - &id455
     name: Alexander Rosa
     last: Rosa
     hindex: 47
@@ -8377,7 +8433,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id192
+  - &id193
     name: "Igor Podlubn\xFD"
     last: Podlubny
     hindex: 42
@@ -8392,7 +8448,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_v_Kosiciach
     cityurl: Kosice
     countryurl: Slovensko
-  - &id194
+  - &id195
     name: "Martin Ba\u010Da"
     last: Baca
     hindex: 35
@@ -8452,7 +8508,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id195
+  - &id196
     name: "Jozef D\u017Eurina"
     last: Dzurina
     hindex: 34
@@ -8467,7 +8523,7 @@ conn_areas:
     affiliationurl: Technicka_univerzita_v_Kosiciach
     cityurl: Kosice
     countryurl: Slovensko
-  - &id440
+  - &id444
     name: "M\xE1ria Luk\xE1\u010Dov\xE1-Medvi\u010Fov\xE1"
     last: Lukacova-Medvidova
     hindex: 33
@@ -8497,7 +8553,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id461
+  - &id464
     name: "Ctirad Klim\u010D\xEDk"
     last: Klimcik
     hindex: 32
@@ -8527,7 +8583,7 @@ conn_areas:
     affiliationurl: Slovenska_technicka_univerzita
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id447
+  - &id451
     name: Gabriela Czanner
     last: Czanner
     hindex: 30
@@ -8542,7 +8598,7 @@ conn_areas:
     affiliationurl: University_of_Southampton
     cityurl: Southampton
     countryurl: Velka_Britania
-  - &id217
+  - &id218
     name: "Mari\xE1n Fabi\xE1n"
     last: Fabian
     hindex: 30
@@ -8557,7 +8613,7 @@ conn_areas:
     affiliationurl: Ceska_akademia_vied
     cityurl: Praha
     countryurl: Cesko
-  - &id225
+  - &id226
     name: Stanislav Katina
     last: Katina
     hindex: 30
@@ -8572,7 +8628,7 @@ conn_areas:
     affiliationurl: Masarykova_univerzita
     cityurl: Brno
     countryurl: Cesko
-  - &id357
+  - &id361
     name: Demeter Krupka
     last: Krupka
     hindex: 30
@@ -8591,7 +8647,7 @@ conn_areas:
   url: informatika
   count: 17
   members:
-  - &id396
+  - &id400
     name: "Kl\xE1ra Nahrstedt"
     last: Nahrstedt
     hindex: 95
@@ -8606,7 +8662,7 @@ conn_areas:
     affiliationurl: University_of_Illinois_Urbana-Champaign
     cityurl: Urbana-Champaign
     countryurl: USA
-  - &id373
+  - &id377
     name: "Igor Juri\u0161ica"
     last: Jurisica
     hindex: 94
@@ -8621,7 +8677,7 @@ conn_areas:
     affiliationurl: Krembil_Research_Institute
     cityurl: Toronto
     countryurl: Kanada
-  - &id368
+  - &id372
     name: "Rastislav Bod\xEDk"
     last: Bodik
     hindex: 55
@@ -8636,7 +8692,7 @@ conn_areas:
     affiliationurl: University_of_Washington
     cityurl: Seattle
     countryurl: USA
-  - &id309
+  - &id311
     name: Pavol Hell
     last: Hell
     hindex: 52
@@ -8651,7 +8707,7 @@ conn_areas:
     affiliationurl: Simon_Fraser_University
     cityurl: Burnaby
     countryurl: Kanada
-  - &id274
+  - &id275
     name: "Helena Mit\xE1\u0161ov\xE1"
     last: Mitasova
     hindex: 52
@@ -8666,7 +8722,7 @@ conn_areas:
     affiliationurl: North_Carolina_State_University
     cityurl: Raleigh
     countryurl: USA
-  - &id441
+  - &id445
     name: "Peter Ti\u0148o"
     last: Tino
     hindex: 51
@@ -8681,7 +8737,7 @@ conn_areas:
     affiliationurl: University_of_Birmingham
     cityurl: Birmingham
     countryurl: Velka_Britania
-  - &id310
+  - &id312
     name: Marek Hatala
     last: Hatala
     hindex: 48
@@ -8696,7 +8752,7 @@ conn_areas:
     affiliationurl: Simon_Fraser_University
     cityurl: Surrey
     countryurl: Kanada
-  - &id296
+  - &id300
     name: "Juraj Hromkovi\u010D"
     last: Hromkovic
     hindex: 40
@@ -8711,7 +8767,7 @@ conn_areas:
     affiliationurl: ETH_Zurich
     cityurl: Zurich
     countryurl: Svajciarsko
-  - &id302
+  - &id306
     name: Ivan Viola
     last: Viola
     hindex: 40
@@ -8726,7 +8782,7 @@ conn_areas:
     affiliationurl: KAUST
     cityurl: Thuwal
     countryurl: Saudska_Arabia
-  - &id223
+  - &id224
     name: "Eva Budinsk\xE1"
     last: Budinska
     hindex: 36
@@ -8741,7 +8797,7 @@ conn_areas:
     affiliationurl: Masarykova_univerzita
     cityurl: Brno
     countryurl: Cesko
-  - &id230
+  - &id231
     name: Jaroslav Frnda
     last: Frnda
     hindex: 35
@@ -8756,7 +8812,7 @@ conn_areas:
     affiliationurl: Zilinska_univerzita
     cityurl: Zilina
     countryurl: Slovensko
-  - &id298
+  - &id302
     name: "Martin P\xE1l"
     last: Pal
     hindex: 35
@@ -8771,7 +8827,7 @@ conn_areas:
     affiliationurl: Google
     cityurl: Zurich
     countryurl: Svajciarsko
-  - &id393
+  - &id397
     name: "Daniel \u0160tefankovi\u010D"
     last: Stefankovic
     hindex: 34
@@ -8801,7 +8857,7 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id375
+  - &id379
     name: Peter Dolog
     last: Dolog
     hindex: 33
@@ -8816,7 +8872,7 @@ conn_areas:
     affiliationurl: Aalborg_Universitet
     cityurl: Aalborg
     countryurl: Dansko
-  - &id281
+  - &id285
     name: Martin Tomko
     last: Tomko
     hindex: 33
@@ -8831,7 +8887,7 @@ conn_areas:
     affiliationurl: The_University_of_Melbourne
     cityurl: Melbourne
     countryurl: Australia
-  - &id304
+  - &id308
     name: "Peter Bod\xEDk"
     last: Bodik
     hindex: 30
@@ -8850,7 +8906,7 @@ conn_areas:
   url: umela_inteligencia
   count: 12
   members:
-  - &id301
+  - &id305
     name: "Peter Richt\xE1rik"
     last: Richtarik
     hindex: 82
@@ -8865,7 +8921,7 @@ conn_areas:
     affiliationurl: KAUST
     cityurl: Thuwal
     countryurl: Saudska_Arabia
-  - &id361
+  - &id365
     name: "Ru\u017Eena Bajcsy"
     last: Bajcsy
     hindex: 80
@@ -8880,7 +8936,7 @@ conn_areas:
     affiliationurl: University_of_California__Berkeley
     cityurl: Berkeley
     countryurl: USA
-  - &id458
+  - &id461
     name: Michal Valko
     last: Valko
     hindex: 55
@@ -8895,7 +8951,7 @@ conn_areas:
     affiliationurl: Isara_Labs
     cityurl: Pariz
     countryurl: Francuzsko
-  - &id401
+  - &id405
     name: "Jana Ko\u0161eck\xE1"
     last: Kosecka
     hindex: 52
@@ -8910,7 +8966,7 @@ conn_areas:
     affiliationurl: George_Mason_University
     cityurl: Fairfax
     countryurl: USA
-  - &id363
+  - &id367
     name: "Branislav Kveto\u0148"
     last: Kveton
     hindex: 48
@@ -8925,7 +8981,7 @@ conn_areas:
     affiliationurl: Amazon
     cityurl: Berkeley
     countryurl: USA
-  - &id369
+  - &id373
     name: "Martin Pelik\xE1n"
     last: Pelikan
     hindex: 45
@@ -8940,7 +8996,7 @@ conn_areas:
     affiliationurl: Apple
     cityurl: Seattle
     countryurl: USA
-  - &id303
+  - &id307
     name: "Miroslav Dud\xEDk"
     last: Dudik
     hindex: 42
@@ -8955,7 +9011,7 @@ conn_areas:
     affiliationurl: Microsoft_Research
     cityurl: New_York
     countryurl: USA
-  - &id481
+  - &id484
     name: "Martin Tak\xE1\u010D"
     last: Takac
     hindex: 42
@@ -8970,7 +9026,7 @@ conn_areas:
     affiliationurl: MBZUAI
     cityurl: Abu_Dhabi
     countryurl: Spojene_arabske_emiraty
-  - &id410
+  - &id414
     name: "Milo\u0161 Hauskrecht"
     last: Hauskrecht
     hindex: 40
@@ -8985,7 +9041,7 @@ conn_areas:
     affiliationurl: University_of_Pittsburgh
     cityurl: Pittsburgh
     countryurl: USA
-  - &id335
+  - &id339
     name: "M\xE1ria Bielikov\xE1"
     last: Bielikova
     hindex: 39
@@ -9000,7 +9056,7 @@ conn_areas:
     affiliationurl: Kempelen_Institute_of_Intelligent_Technologies
     cityurl: Bratislava
     countryurl: Slovensko
-  - &id292
+  - &id296
     name: "Zuzana K\xFAkelov\xE1"
     last: Kukelova
     hindex: 37
@@ -9015,7 +9071,7 @@ conn_areas:
     affiliationurl: Ceske_vysoke_uceni_technicke_v_Prahe
     cityurl: Praha
     countryurl: Cesko
-  - &id417
+  - &id421
     name: Marek Petrik
     last: Petrik
     hindex: 32
@@ -9034,7 +9090,7 @@ conn_areas:
   url: spolocenske_vedy
   count: 11
   members:
-  - &id175
+  - &id176
     name: "Andrea Madarasov\xE1 Geckov\xE1"
     last: Geckova
     hindex: 56
@@ -9049,7 +9105,7 @@ conn_areas:
     affiliationurl: Univerzita_Pavla_Jozefa_Safarika
     cityurl: Kosice
     countryurl: Slovensko
-  - &id475
+  - &id478
     name: "Ladislav Timu\u013E\xE1k"
     last: Timulak
     hindex: 53
@@ -9064,7 +9120,7 @@ conn_areas:
     affiliationurl: Trinity_College_Dublin
     cityurl: Dublin
     countryurl: Irsko
-  - &id450
+  - &id454
     name: "Anna Zajacov\xE1"
     last: Zajacova
     hindex: 53
@@ -9079,7 +9135,7 @@ conn_areas:
     affiliationurl: University_of_Western_Ontario
     cityurl: London
     countryurl: Kanada
-  - &id323
+  - &id327
     name: "Nat\xE1lia Ku\u010D\xEDrkov\xE1"
     last: Kucirkova
     hindex: 49
@@ -9094,7 +9150,7 @@ conn_areas:
     affiliationurl: University_of_Stavanger
     cityurl: Stavanger
     countryurl: Norsko
-  - &id280
+  - &id284
     name: Marek Tesar
     last: Tesar
     hindex: 40
@@ -9109,7 +9165,7 @@ conn_areas:
     affiliationurl: The_University_of_Melbourne
     cityurl: Melbourne
     countryurl: Australia
-  - &id284
+  - &id288
     name: Peter Halama
     last: Halama
     hindex: 38
@@ -9124,7 +9180,7 @@ conn_areas:
     affiliationurl: Trnavska_univerzita
     cityurl: Trnava
     countryurl: Slovensko
-  - &id445
+  - &id449
     name: Miroslav Sirota
     last: Sirota
     hindex: 38
@@ -9139,7 +9195,7 @@ conn_areas:
     affiliationurl: University_of_Essex
     cityurl: Essex/Colchester
     countryurl: Velka_Britania
-  - &id259
+  - &id260
     name: "\u0160tefan Be\u0148u\u0161"
     last: Benus
     hindex: 33
@@ -9154,7 +9210,7 @@ conn_areas:
     affiliationurl: Univerzita_Konstantina_Filozofa
     cityurl: Nitra
     countryurl: Slovensko
-  - &id457
+  - &id460
     name: "Ondrej Mita\u0161"
     last: Mitas
     hindex: 33
@@ -9169,7 +9225,7 @@ conn_areas:
     affiliationurl: Breda_University_of_Applied_Sciences
     cityurl: Breda
     countryurl: Holandsko
-  - &id311
+  - &id313
     name: Milan Kubiatko
     last: Kubiatko
     hindex: 31
@@ -9184,7 +9240,7 @@ conn_areas:
     affiliationurl: Slezska_univerzita_v_Opave
     cityurl: Opava
     countryurl: Cesko
-  - &id186
+  - &id187
     name: "Pavol \u0160tekauer"
     last: Stekauer
     hindex: 31
@@ -9363,7 +9419,7 @@ conn_affiliations:
   - *id153
 - label: "Slovensk\xE1 technick\xE1 univerzita"
   url: Slovenska_technicka_univerzita
-  count: 21
+  count: 22
   members:
   - *id154
   - *id155
@@ -9386,11 +9442,11 @@ conn_affiliations:
   - *id172
   - *id173
   - *id174
+  - *id175
 - label: "Univerzita Pavla Jozefa \u0160af\xE1rika"
   url: Univerzita_Pavla_Jozefa_Safarika
   count: 13
   members:
-  - *id175
   - *id176
   - *id177
   - *id178
@@ -9403,11 +9459,11 @@ conn_affiliations:
   - *id185
   - *id186
   - *id187
+  - *id188
 - label: "Technick\xE1 univerzita v Ko\u0161iciach"
   url: Technicka_univerzita_v_Kosiciach
   count: 11
   members:
-  - *id188
   - *id189
   - *id190
   - *id191
@@ -9418,11 +9474,11 @@ conn_affiliations:
   - *id196
   - *id197
   - *id198
+  - *id199
 - label: "Technick\xE1 univerzita vo Zvolene"
   url: Technicka_univerzita_vo_Zvolene
   count: 10
   members:
-  - *id199
   - *id200
   - *id201
   - *id202
@@ -9432,11 +9488,11 @@ conn_affiliations:
   - *id206
   - *id207
   - *id208
+  - *id209
 - label: "\u010Cesk\xE1 akad\xE9mia vied"
   url: Ceska_akademia_vied
   count: 9
   members:
-  - *id209
   - *id210
   - *id211
   - *id212
@@ -9445,11 +9501,11 @@ conn_affiliations:
   - *id215
   - *id216
   - *id217
+  - *id218
 - label: Masarykova univerzita
   url: Masarykova_univerzita
   count: 9
   members:
-  - *id218
   - *id219
   - *id220
   - *id221
@@ -9458,11 +9514,11 @@ conn_affiliations:
   - *id224
   - *id225
   - *id226
+  - *id227
 - label: "\u017Dilinsk\xE1 univerzita"
   url: Zilinska_univerzita
   count: 8
   members:
-  - *id227
   - *id228
   - *id229
   - *id230
@@ -9470,258 +9526,266 @@ conn_affiliations:
   - *id232
   - *id233
   - *id234
+  - *id235
 - label: "Slovensk\xE1 po\u013Enohospod\xE1rska univerzita"
   url: Slovenska_polnohospodarska_univerzita
   count: 6
   members:
-  - *id235
   - *id236
   - *id237
   - *id238
   - *id239
   - *id240
+  - *id241
 - label: "Univerzita Palack\xE9ho v Olomouci"
   url: Univerzita_Palackeho_v_Olomouci
   count: 6
   members:
-  - *id241
   - *id242
   - *id243
   - *id244
   - *id245
   - *id246
+  - *id247
 - label: Medical University of Vienna
   url: Medical_University_of_Vienna
   count: 5
   members:
-  - *id247
   - *id248
   - *id249
   - *id250
   - *id251
+  - *id252
 - label: Univerzita Karlova
   url: Univerzita_Karlova
   count: 5
   members:
-  - *id252
   - *id253
   - *id254
   - *id255
   - *id256
+  - *id257
 - label: "Univerzita Kon\u0161tant\xEDna Filozofa"
   url: Univerzita_Konstantina_Filozofa
   count: 4
   members:
-  - *id257
   - *id258
   - *id259
   - *id260
+  - *id261
 - label: Adelaide University
   url: Adelaide_University
   count: 3
   members:
-  - *id261
   - *id262
   - *id263
+  - *id264
 - label: "\u010Cesk\xE1 zem\u011Bd\u011Blsk\xE1 univerzita v Praze"
   url: Ceska_zemedelska_univerzita_v_Praze
   count: 3
   members:
-  - *id264
   - *id265
   - *id266
+  - *id267
 - label: International Institute for Applied Systems Analysis
   url: International_Institute_for_Applied_Systems_Analysis
   count: 3
   members:
-  - *id267
   - *id268
   - *id269
+  - *id270
 - label: National Institutes of Health
   url: National_Institutes_of_Health
   count: 3
   members:
-  - *id270
   - *id271
   - *id272
+  - *id273
 - label: North Carolina State University
   url: North_Carolina_State_University
   count: 3
   members:
-  - *id273
   - *id274
   - *id275
+  - *id276
+- label: Qatar University
+  url: Qatar_University
+  count: 3
+  members:
+  - *id277
+  - *id278
+  - *id279
 - label: Semmelweisova univerzita
   url: Semmelweisova_univerzita
   count: 3
   members:
-  - *id276
-  - *id277
-  - *id278
+  - *id280
+  - *id281
+  - *id282
 - label: The University of Melbourne
   url: The_University_of_Melbourne
   count: 3
   members:
-  - *id279
-  - *id280
-  - *id281
+  - *id283
+  - *id284
+  - *id285
 - label: "Trnavsk\xE1 univerzita"
   url: Trnavska_univerzita
   count: 3
   members:
-  - *id282
-  - *id283
-  - *id284
+  - *id286
+  - *id287
+  - *id288
 - label: University of Oxford
   url: University_of_Oxford
   count: 3
   members:
-  - *id285
-  - *id286
-  - *id287
+  - *id289
+  - *id290
+  - *id291
 - label: "Univerzita sv\xE4t\xE9ho Cyrila a Metoda v Trnave"
   url: Univerzita_svateho_Cyrila_a_Metoda_v_Trnave
   count: 3
   members:
-  - *id288
-  - *id289
-  - *id290
+  - *id292
+  - *id293
+  - *id294
 - label: "\u010Cesk\xE9 vysok\xE9 u\u010Den\xED technick\xE9 v Prahe"
   url: Ceske_vysoke_uceni_technicke_v_Prahe
   count: 2
   members:
-  - *id291
-  - *id292
+  - *id295
+  - *id296
 - label: Delft University of Technology
   url: Delft_University_of_Technology
   count: 2
   members:
-  - *id293
-  - *id294
+  - *id297
+  - *id298
 - label: "ETH Z\xFCrich"
   url: ETH_Zurich
   count: 2
   members:
-  - *id295
-  - *id296
+  - *id299
+  - *id300
 - label: Google
   url: Google
   count: 2
   members:
-  - *id297
-  - *id298
+  - *id301
+  - *id302
 - label: Karolinska Institutet
   url: Karolinska_Institutet
   count: 2
   members:
-  - *id299
-  - *id300
+  - *id303
+  - *id304
 - label: KAUST
   url: KAUST
   count: 2
   members:
-  - *id301
-  - *id302
+  - *id305
+  - *id306
 - label: Microsoft Research
   url: Microsoft_Research
   count: 2
   members:
-  - *id303
-  - *id304
+  - *id307
+  - *id308
 - label: New York University
   url: New_York_University
   count: 2
   members:
-  - *id305
-  - *id306
-- label: Qatar University
-  url: Qatar_University
-  count: 2
-  members:
-  - *id307
-  - *id308
+  - *id309
+  - *id310
 - label: Simon Fraser University
   url: Simon_Fraser_University
   count: 2
   members:
-  - *id309
-  - *id310
+  - *id311
+  - *id312
 - label: "Slezsk\xE1 univerzita v Opave"
   url: Slezska_univerzita_v_Opave
   count: 2
   members:
-  - *id311
-  - *id312
+  - *id313
+  - *id314
 - label: "Slovensk\xE1 zdravotn\xEDcka univerzita"
   url: Slovenska_zdravotnicka_univerzita
   count: 2
   members:
-  - *id313
-  - *id314
-- label: University of Arizona
-  url: University_of_Arizona
-  count: 2
-  members:
   - *id315
   - *id316
-- label: University of California, San Diego
-  url: University_of_California__San_Diego
+- label: University Medical Center Utrecht
+  url: University_Medical_Center_Utrecht
   count: 2
   members:
   - *id317
   - *id318
-- label: University of Minnesota
-  url: University_of_Minnesota
+- label: University of Arizona
+  url: University_of_Arizona
   count: 2
   members:
   - *id319
   - *id320
-- label: University of Missouri
-  url: University_of_Missouri
+- label: University of California, San Diego
+  url: University_of_California__San_Diego
   count: 2
   members:
   - *id321
   - *id322
-- label: University of Stavanger
-  url: University_of_Stavanger
+- label: University of Minnesota
+  url: University_of_Minnesota
   count: 2
   members:
   - *id323
   - *id324
-- label: University of Strathclyde
-  url: University_of_Strathclyde
+- label: University of Missouri
+  url: University_of_Missouri
   count: 2
   members:
   - *id325
   - *id326
-- label: University of Toronto
-  url: University_of_Toronto
+- label: University of Stavanger
+  url: University_of_Stavanger
   count: 2
   members:
   - *id327
   - *id328
-- label: University of Zurich
-  url: University_of_Zurich
+- label: University of Strathclyde
+  url: University_of_Strathclyde
   count: 2
   members:
   - *id329
   - *id330
-- label: Uppsala University
-  url: Uppsala_University
+- label: University of Toronto
+  url: University_of_Toronto
   count: 2
   members:
   - *id331
   - *id332
-- label: "Vysok\xE9 u\u010Den\xED technick\xE9 v Brn\u011B"
-  url: Vysoke_uceni_technicke_v_Brne
+- label: University of Zurich
+  url: University_of_Zurich
   count: 2
   members:
   - *id333
   - *id334
+- label: Uppsala University
+  url: Uppsala_University
+  count: 2
+  members:
+  - *id335
+  - *id336
+- label: "Vysok\xE9 u\u010Den\xED technick\xE9 v Brn\u011B"
+  url: Vysoke_uceni_technicke_v_Brne
+  count: 2
+  members:
+  - *id337
+  - *id338
 conn_cities:
 - label: Bratislava
   url: Bratislava
-  count: 164
+  count: 165
   members:
   - *id086
   - *id087
@@ -9755,7 +9819,7 @@ conn_cities:
   - *id016
   - *id098
   - *id017
-  - *id313
+  - *id315
   - *id018
   - *id019
   - *id099
@@ -9783,10 +9847,10 @@ conn_cities:
   - *id030
   - *id031
   - *id112
-  - *id314
+  - *id316
   - *id032
   - *id033
-  - *id335
+  - *id339
   - *id114
   - *id115
   - *id034
@@ -9801,7 +9865,7 @@ conn_cities:
   - *id158
   - *id039
   - *id040
-  - *id336
+  - *id340
   - *id041
   - *id124
   - *id042
@@ -9812,7 +9876,7 @@ conn_cities:
   - *id126
   - *id046
   - *id127
-  - *id337
+  - *id341
   - *id047
   - *id128
   - *id048
@@ -9832,7 +9896,7 @@ conn_cities:
   - *id134
   - *id054
   - *id163
-  - *id338
+  - *id342
   - *id055
   - *id164
   - *id135
@@ -9841,7 +9905,7 @@ conn_cities:
   - *id137
   - *id056
   - *id057
-  - *id339
+  - *id343
   - *id059
   - *id060
   - *id062
@@ -9851,11 +9915,11 @@ conn_cities:
   - *id064
   - *id065
   - *id066
-  - *id340
+  - *id344
   - *id068
   - *id166
   - *id069
-  - *id341
+  - *id345
   - *id167
   - *id140
   - *id141
@@ -9887,138 +9951,138 @@ conn_cities:
   - *id085
   - *id174
   - *id153
+  - *id175
 - label: "Ko\u0161ice"
   url: Kosice
   count: 35
   members:
-  - *id189
-  - *id175
-  - *id011
-  - *id176
   - *id190
+  - *id176
+  - *id011
   - *id177
-  - *id178
-  - *id020
-  - *id179
   - *id191
-  - *id025
-  - *id192
+  - *id178
+  - *id179
+  - *id020
   - *id180
+  - *id192
+  - *id025
   - *id193
-  - *id037
   - *id181
-  - *id038
   - *id194
+  - *id037
   - *id182
+  - *id038
   - *id195
-  - *id053
   - *id183
-  - *id058
-  - *id197
+  - *id196
+  - *id053
   - *id184
+  - *id058
+  - *id198
+  - *id185
   - *id067
   - *id070
   - *id073
   - *id074
-  - *id185
   - *id186
   - *id187
+  - *id188
   - *id081
-  - *id198
+  - *id199
   - *id084
 - label: Praha
   url: Praha
   count: 22
   members:
-  - *id209
-  - *id291
-  - *id252
   - *id210
+  - *id295
   - *id253
   - *id211
   - *id254
-  - *id264
-  - *id342
   - *id212
   - *id255
-  - *id343
-  - *id344
-  - *id292
-  - *id213
   - *id265
-  - *id215
-  - *id266
-  - *id345
+  - *id346
+  - *id213
   - *id256
+  - *id347
+  - *id348
+  - *id296
+  - *id214
+  - *id266
   - *id216
+  - *id267
+  - *id349
+  - *id257
   - *id217
+  - *id218
 - label: Brno
   url: Brno
   count: 13
   members:
-  - *id218
   - *id219
   - *id220
-  - *id333
-  - *id346
   - *id221
-  - *id334
+  - *id337
+  - *id350
   - *id222
+  - *id338
   - *id223
   - *id224
-  - *id214
   - *id225
+  - *id215
   - *id226
+  - *id227
 - label: Zvolen
   url: Zvolen
   count: 12
   members:
-  - *id199
   - *id200
   - *id201
   - *id202
   - *id203
   - *id204
   - *id205
-  - *id061
   - *id206
-  - *id082
+  - *id061
   - *id207
+  - *id082
   - *id208
+  - *id209
 - label: Nitra
   url: Nitra
   count: 11
   members:
-  - *id235
   - *id236
   - *id237
   - *id238
-  - *id257
-  - *id258
   - *id239
+  - *id258
   - *id259
-  - *id260
   - *id240
-  - *id347
+  - *id260
+  - *id261
+  - *id241
+  - *id351
 - label: "Viede\u0148"
   url: Vieden
   count: 10
   members:
-  - *id247
   - *id248
-  - *id348
   - *id249
-  - *id349
-  - *id350
-  - *id250
-  - *id351
   - *id352
+  - *id250
+  - *id353
+  - *id354
   - *id251
+  - *id355
+  - *id356
+  - *id252
 - label: "\u017Dilina"
   url: Zilina
   count: 8
   members:
-  - *id227
   - *id228
   - *id229
   - *id230
@@ -10026,44 +10090,45 @@ conn_cities:
   - *id232
   - *id233
   - *id234
+  - *id235
 - label: Olomouc
   url: Olomouc
   count: 6
   members:
-  - *id241
   - *id242
   - *id243
   - *id244
   - *id245
   - *id246
+  - *id247
 - label: Trnava
   url: Trnava
   count: 6
   members:
-  - *id282
+  - *id286
+  - *id292
+  - *id293
+  - *id287
   - *id288
-  - *id289
-  - *id283
-  - *id284
-  - *id290
+  - *id294
 - label: "Budape\u0161\u0165"
   url: Budapest
   count: 5
   members:
-  - *id276
-  - *id353
-  - *id277
-  - *id278
-  - *id354
+  - *id280
+  - *id357
+  - *id281
+  - *id282
+  - *id358
 - label: "Z\xFCrich"
   url: Zurich
   count: 5
   members:
-  - *id295
-  - *id329
-  - *id296
-  - *id298
-  - *id330
+  - *id299
+  - *id333
+  - *id300
+  - *id302
+  - *id334
 - label: Martin
   url: Martin
   count: 4
@@ -10076,249 +10141,256 @@ conn_cities:
   url: Melbourne
   count: 4
   members:
-  - *id355
-  - *id279
-  - *id280
-  - *id281
+  - *id359
+  - *id283
+  - *id284
+  - *id285
 - label: "Pre\u0161ov"
   url: Presov
   count: 4
   members:
-  - *id188
-  - *id356
-  - *id196
-  - *id357
+  - *id189
+  - *id360
+  - *id197
+  - *id361
 - label: Adelaide
   url: Adelaide
   count: 3
   members:
-  - *id261
   - *id262
   - *id263
+  - *id264
 - label: Basel
   url: Basel
   count: 3
   members:
-  - *id358
-  - *id359
-  - *id360
-- label: Berkeley
-  url: Berkeley
-  count: 3
-  members:
-  - *id361
   - *id362
   - *id363
-- label: Bethesda
-  url: Bethesda
-  count: 3
-  members:
-  - *id270
-  - *id271
   - *id364
-- label: Laxenburg
-  url: Laxenburg
-  count: 3
-  members:
-  - *id267
-  - *id268
-  - *id269
-- label: New York
-  url: New_York
-  count: 3
-  members:
-  - *id305
-  - *id306
-  - *id303
-- label: Ottawa
-  url: Ottawa
+- label: Berkeley
+  url: Berkeley
   count: 3
   members:
   - *id365
   - *id366
   - *id367
+- label: Bethesda
+  url: Bethesda
+  count: 3
+  members:
+  - *id271
+  - *id272
+  - *id368
+- label: Doha
+  url: Doha
+  count: 3
+  members:
+  - *id277
+  - *id278
+  - *id279
+- label: Laxenburg
+  url: Laxenburg
+  count: 3
+  members:
+  - *id268
+  - *id269
+  - *id270
+- label: New York
+  url: New_York
+  count: 3
+  members:
+  - *id309
+  - *id310
+  - *id307
+- label: Ottawa
+  url: Ottawa
+  count: 3
+  members:
+  - *id369
+  - *id370
+  - *id371
 - label: Oxford
   url: Oxford
   count: 3
   members:
-  - *id285
-  - *id286
-  - *id287
+  - *id289
+  - *id290
+  - *id291
 - label: Raleigh
   url: Raleigh
   count: 3
   members:
-  - *id273
   - *id274
   - *id275
+  - *id276
 - label: Seattle
   url: Seattle
   count: 3
   members:
-  - *id368
-  - *id369
-  - *id304
+  - *id372
+  - *id373
+  - *id308
 - label: Sydney
   url: Sydney
   count: 3
   members:
-  - *id370
-  - *id371
-  - *id372
+  - *id374
+  - *id375
+  - *id376
 - label: Toronto
   url: Toronto
   count: 3
   members:
-  - *id373
-  - *id327
-  - *id328
+  - *id377
+  - *id331
+  - *id332
 - label: Aalborg
   url: Aalborg
   count: 2
   members:
-  - *id374
-  - *id375
+  - *id378
+  - *id379
 - label: Atlanta
   url: Atlanta
   count: 2
   members:
-  - *id376
-  - *id377
+  - *id380
+  - *id381
 - label: "Bansk\xE1 Bystrica"
   url: Banska_Bystrica
   count: 2
   members:
-  - *id378
-  - *id379
+  - *id382
+  - *id383
 - label: Columbia
   url: Columbia
   count: 2
   members:
-  - *id321
-  - *id322
+  - *id325
+  - *id326
 - label: Delft
   url: Delft
   count: 2
   members:
-  - *id293
-  - *id294
-- label: Doha
-  url: Doha
-  count: 2
-  members:
-  - *id307
-  - *id308
+  - *id297
+  - *id298
 - label: Filadelfia
   url: Filadelfia
   count: 2
   members:
-  - *id380
-  - *id381
+  - *id384
+  - *id385
 - label: Fribourg
   url: Fribourg
   count: 2
   members:
-  - *id382
-  - *id383
+  - *id386
+  - *id387
 - label: Glasgow
   url: Glasgow
   count: 2
   members:
-  - *id325
-  - *id326
+  - *id329
+  - *id330
 - label: Groningen
   url: Groningen
   count: 2
   members:
-  - *id384
-  - *id385
+  - *id388
+  - *id389
 - label: Mannheim
   url: Mannheim
   count: 2
   members:
-  - *id386
-  - *id387
+  - *id390
+  - *id391
 - label: Minneapolis
   url: Minneapolis
   count: 2
   members:
-  - *id319
-  - *id320
+  - *id323
+  - *id324
 - label: Opava
   url: Opava
   count: 2
   members:
-  - *id311
-  - *id312
+  - *id313
+  - *id314
 - label: Ostrava
   url: Ostrava
   count: 2
   members:
-  - *id388
-  - *id389
+  - *id392
+  - *id393
 - label: Perth
   url: Perth
   count: 2
   members:
-  - *id390
-  - *id391
+  - *id394
+  - *id395
 - label: Rochester
   url: Rochester
   count: 2
   members:
-  - *id392
-  - *id393
+  - *id396
+  - *id397
 - label: San Diego
   url: San_Diego
   count: 2
   members:
-  - *id317
-  - *id318
+  - *id321
+  - *id322
 - label: Stavanger
   url: Stavanger
   count: 2
   members:
-  - *id323
-  - *id324
+  - *id327
+  - *id328
 - label: Stockholm
   url: Stockholm
   count: 2
   members:
-  - *id299
-  - *id300
+  - *id303
+  - *id304
 - label: Thuwal
   url: Thuwal
   count: 2
   members:
-  - *id301
-  - *id302
+  - *id305
+  - *id306
 - label: Tucson
   url: Tucson
   count: 2
   members:
-  - *id315
-  - *id316
+  - *id319
+  - *id320
 - label: Uppsala
   url: Uppsala
   count: 2
   members:
-  - *id331
-  - *id332
+  - *id335
+  - *id336
+- label: Utrecht
+  url: Utrecht
+  count: 2
+  members:
+  - *id317
+  - *id318
 conn_countries:
 - label: Slovensko
   url: Slovensko
-  count: 248
+  count: 249
   members:
   - *id086
   - *id087
   - *id088
-  - *id235
-  - *id188
+  - *id236
+  - *id189
   - *id089
   - *id154
-  - *id378
+  - *id382
   - *id090
-  - *id282
+  - *id286
   - *id001
   - *id002
   - *id091
@@ -10330,61 +10402,61 @@ conn_countries:
   - *id095
   - *id005
   - *id006
-  - *id189
+  - *id190
   - *id007
   - *id096
-  - *id236
+  - *id237
   - *id008
   - *id097
-  - *id175
+  - *id176
   - *id009
-  - *id237
+  - *id238
   - *id010
-  - *id288
+  - *id292
   - *id011
   - *id012
   - *id155
   - *id156
   - *id013
-  - *id227
+  - *id228
   - *id014
-  - *id394
+  - *id398
   - *id015
   - *id016
   - *id098
-  - *id238
+  - *id239
   - *id017
-  - *id313
+  - *id315
   - *id018
   - *id019
-  - *id176
-  - *id190
-  - *id228
   - *id177
-  - *id099
+  - *id191
+  - *id229
   - *id178
+  - *id099
+  - *id179
   - *id100
   - *id101
   - *id020
   - *id021
   - *id102
   - *id103
-  - *id289
-  - *id179
-  - *id257
+  - *id293
+  - *id180
+  - *id258
   - *id104
-  - *id191
+  - *id192
   - *id022
   - *id023
-  - *id395
+  - *id399
   - *id105
   - *id024
   - *id157
   - *id106
-  - *id199
+  - *id200
   - *id025
   - *id107
-  - *id192
+  - *id193
   - *id108
   - *id026
   - *id109
@@ -10396,31 +10468,31 @@ conn_countries:
   - *id030
   - *id031
   - *id112
-  - *id180
-  - *id314
+  - *id181
+  - *id316
   - *id032
   - *id113
   - *id033
-  - *id335
+  - *id339
   - *id114
   - *id115
   - *id034
-  - *id193
+  - *id194
   - *id035
   - *id116
   - *id117
-  - *id200
-  - *id283
+  - *id201
+  - *id287
   - *id036
   - *id118
   - *id037
-  - *id181
-  - *id356
-  - *id284
-  - *id258
-  - *id201
-  - *id119
+  - *id182
+  - *id360
+  - *id288
+  - *id259
   - *id202
+  - *id119
+  - *id203
   - *id120
   - *id121
   - *id038
@@ -10428,7 +10500,7 @@ conn_countries:
   - *id039
   - *id040
   - *id122
-  - *id336
+  - *id340
   - *id041
   - *id123
   - *id124
@@ -10437,45 +10509,45 @@ conn_countries:
   - *id043
   - *id044
   - *id045
-  - *id229
+  - *id230
   - *id126
   - *id046
   - *id127
-  - *id337
-  - *id290
-  - *id239
+  - *id341
+  - *id294
+  - *id240
   - *id047
-  - *id194
+  - *id195
   - *id128
   - *id048
   - *id129
-  - *id230
+  - *id231
   - *id130
   - *id049
   - *id050
   - *id051
   - *id159
-  - *id231
+  - *id232
   - *id160
   - *id131
-  - *id182
+  - *id183
   - *id161
   - *id132
   - *id133
   - *id052
-  - *id203
-  - *id232
-  - *id195
+  - *id204
+  - *id233
+  - *id196
   - *id053
   - *id162
-  - *id183
+  - *id184
   - *id134
-  - *id233
+  - *id234
   - *id054
   - *id163
-  - *id204
-  - *id196
-  - *id338
+  - *id205
+  - *id197
+  - *id342
   - *id055
   - *id164
   - *id135
@@ -10483,38 +10555,38 @@ conn_countries:
   - *id136
   - *id137
   - *id056
-  - *id259
+  - *id260
   - *id057
   - *id058
-  - *id339
-  - *id234
-  - *id205
+  - *id343
+  - *id235
+  - *id206
   - *id059
   - *id060
   - *id061
   - *id062
   - *id138
-  - *id260
+  - *id261
   - *id139
   - *id063
   - *id064
   - *id065
   - *id066
-  - *id197
-  - *id184
-  - *id340
+  - *id198
+  - *id185
+  - *id344
   - *id067
   - *id068
   - *id166
   - *id069
-  - *id341
+  - *id345
   - *id167
   - *id070
   - *id140
   - *id141
   - *id071
   - *id168
-  - *id206
+  - *id207
   - *id142
   - *id072
   - *id169
@@ -10523,18 +10595,18 @@ conn_countries:
   - *id171
   - *id074
   - *id075
-  - *id240
-  - *id185
+  - *id241
+  - *id186
   - *id172
   - *id076
-  - *id347
+  - *id351
   - *id077
-  - *id379
+  - *id383
   - *id143
-  - *id186
+  - *id187
   - *id144
   - *id145
-  - *id187
+  - *id188
   - *id146
   - *id078
   - *id147
@@ -10543,394 +10615,397 @@ conn_countries:
   - *id081
   - *id148
   - *id082
-  - *id357
+  - *id361
   - *id149
   - *id083
   - *id150
   - *id173
-  - *id198
+  - *id199
   - *id151
-  - *id207
-  - *id084
   - *id208
+  - *id084
+  - *id209
   - *id152
   - *id085
   - *id174
   - *id153
+  - *id175
 - label: USA
   url: USA
   count: 57
   members:
-  - *id305
-  - *id396
-  - *id361
-  - *id321
-  - *id397
-  - *id319
-  - *id362
-  - *id317
-  - *id398
-  - *id273
-  - *id320
-  - *id368
-  - *id399
-  - *id270
+  - *id309
   - *id400
+  - *id365
+  - *id325
   - *id401
-  - *id274
-  - *id315
+  - *id323
+  - *id366
+  - *id321
   - *id402
-  - *id392
+  - *id274
+  - *id324
+  - *id372
   - *id403
-  - *id363
-  - *id404
-  - *id306
-  - *id405
-  - *id316
   - *id271
+  - *id404
+  - *id405
+  - *id275
+  - *id319
   - *id406
-  - *id297
-  - *id272
-  - *id369
-  - *id380
+  - *id396
   - *id407
+  - *id367
   - *id408
-  - *id303
+  - *id310
   - *id409
-  - *id322
+  - *id320
+  - *id272
   - *id410
+  - *id301
+  - *id273
+  - *id373
+  - *id384
   - *id411
-  - *id376
-  - *id318
   - *id412
+  - *id307
   - *id413
+  - *id326
   - *id414
-  - *id377
-  - *id364
-  - *id381
-  - *id393
   - *id415
+  - *id380
+  - *id322
   - *id416
   - *id417
   - *id418
-  - *id275
+  - *id381
+  - *id368
+  - *id385
+  - *id397
   - *id419
   - *id420
-  - *id304
   - *id421
+  - *id422
+  - *id276
+  - *id423
+  - *id424
+  - *id308
+  - *id425
 - label: "\u010Cesko"
   url: Cesko
   count: 47
   members:
-  - *id209
-  - *id291
-  - *id252
-  - *id241
-  - *id218
+  - *id210
+  - *id295
+  - *id253
   - *id242
   - *id219
-  - *id220
-  - *id333
-  - *id210
-  - *id346
-  - *id422
-  - *id221
-  - *id388
-  - *id253
-  - *id211
-  - *id254
   - *id243
-  - *id264
-  - *id342
-  - *id212
-  - *id334
+  - *id220
+  - *id221
+  - *id337
+  - *id211
+  - *id350
+  - *id426
   - *id222
+  - *id392
+  - *id254
+  - *id212
   - *id255
-  - *id343
-  - *id344
   - *id244
-  - *id292
-  - *id223
-  - *id213
   - *id265
-  - *id389
+  - *id346
+  - *id213
+  - *id338
+  - *id223
+  - *id256
+  - *id347
+  - *id348
+  - *id245
+  - *id296
   - *id224
   - *id214
-  - *id215
   - *id266
-  - *id245
-  - *id345
-  - *id423
-  - *id256
-  - *id311
-  - *id246
-  - *id216
-  - *id217
+  - *id393
   - *id225
-  - *id312
+  - *id215
+  - *id216
+  - *id267
+  - *id246
+  - *id349
+  - *id427
+  - *id257
+  - *id313
+  - *id247
+  - *id217
+  - *id218
   - *id226
+  - *id314
+  - *id227
 - label: "Rak\xFAsko"
   url: Rakusko
   count: 16
   members:
-  - *id424
-  - *id247
-  - *id425
+  - *id428
   - *id248
-  - *id348
+  - *id429
   - *id249
-  - *id267
-  - *id349
-  - *id350
+  - *id352
   - *id250
   - *id268
-  - *id351
-  - *id426
-  - *id352
-  - *id269
+  - *id353
+  - *id354
   - *id251
+  - *id269
+  - *id355
+  - *id430
+  - *id356
+  - *id270
+  - *id252
 - label: "Austr\xE1lia"
   url: Australia
   count: 14
   members:
-  - *id261
-  - *id355
-  - *id390
-  - *id370
-  - *id279
   - *id262
-  - *id391
-  - *id371
-  - *id427
-  - *id280
-  - *id428
-  - *id372
-  - *id281
+  - *id359
+  - *id394
+  - *id374
+  - *id283
   - *id263
+  - *id395
+  - *id375
+  - *id431
+  - *id284
+  - *id432
+  - *id376
+  - *id285
+  - *id264
 - label: Nemecko
   url: Nemecko
   count: 14
   members:
-  - *id429
-  - *id430
-  - *id431
-  - *id432
   - *id433
   - *id434
   - *id435
   - *id436
-  - *id386
   - *id437
-  - *id387
   - *id438
   - *id439
   - *id440
+  - *id390
+  - *id441
+  - *id391
+  - *id442
+  - *id443
+  - *id444
 - label: "Ve\u013Ek\xE1 Brit\xE1nia"
   url: Velka_Britania
   count: 13
   members:
-  - *id285
-  - *id286
-  - *id441
-  - *id442
-  - *id325
-  - *id326
-  - *id443
-  - *id444
+  - *id289
+  - *id290
   - *id445
-  - *id287
   - *id446
+  - *id329
+  - *id330
   - *id447
   - *id448
+  - *id449
+  - *id291
+  - *id450
+  - *id451
+  - *id452
 - label: Kanada
   url: Kanada
   count: 12
   members:
-  - *id373
-  - *id365
-  - *id327
-  - *id366
-  - *id449
-  - *id367
-  - *id328
-  - *id450
-  - *id309
-  - *id310
-  - *id451
-  - *id452
+  - *id377
+  - *id369
+  - *id331
+  - *id370
+  - *id453
+  - *id371
+  - *id332
+  - *id454
+  - *id311
+  - *id312
+  - *id455
+  - *id456
 - label: "\u0160vaj\u010Diarsko"
   url: Svajciarsko
   count: 12
   members:
-  - *id453
-  - *id382
-  - *id295
-  - *id329
-  - *id358
-  - *id296
-  - *id298
-  - *id359
-  - *id330
-  - *id360
-  - *id383
-  - *id454
+  - *id457
+  - *id386
+  - *id299
+  - *id333
+  - *id362
+  - *id300
+  - *id302
+  - *id363
+  - *id334
+  - *id364
+  - *id387
+  - *id458
 - label: Holandsko
   url: Holandsko
-  count: 7
+  count: 8
   members:
-  - *id293
-  - *id294
-  - *id455
-  - *id384
-  - *id456
-  - *id457
-  - *id385
+  - *id297
+  - *id298
+  - *id317
+  - *id388
+  - *id318
+  - *id459
+  - *id460
+  - *id389
 - label: "Franc\xFAzsko"
   url: Francuzsko
   count: 5
   members:
-  - *id458
-  - *id459
-  - *id460
   - *id461
   - *id462
+  - *id463
+  - *id464
+  - *id465
 - label: "Ma\u010Farsko"
   url: Madarsko
   count: 5
   members:
-  - *id276
-  - *id353
-  - *id277
-  - *id278
-  - *id354
+  - *id280
+  - *id357
+  - *id281
+  - *id282
+  - *id358
 - label: "N\xF3rsko"
   url: Norsko
   count: 5
   members:
-  - *id463
-  - *id323
-  - *id324
-  - *id464
-  - *id465
+  - *id466
+  - *id327
+  - *id328
+  - *id467
+  - *id468
 - label: "\u0160v\xE9dsko"
   url: Svedsko
   count: 5
   members:
-  - *id299
-  - *id331
-  - *id332
-  - *id466
-  - *id300
+  - *id303
+  - *id335
+  - *id336
+  - *id469
+  - *id304
 - label: "D\xE1nsko"
   url: Dansko
   count: 4
   members:
-  - *id467
-  - *id374
-  - *id375
-  - *id468
+  - *id470
+  - *id378
+  - *id379
+  - *id471
 - label: Belgicko
   url: Belgicko
   count: 3
   members:
-  - *id469
-  - *id470
-  - *id471
+  - *id472
+  - *id473
+  - *id474
 - label: Katar
   url: Katar
-  count: 2
+  count: 3
   members:
-  - *id307
-  - *id308
+  - *id277
+  - *id278
+  - *id279
 - label: "Saudsk\xE1 Ar\xE1bia"
   url: Saudska_Arabia
   count: 2
   members:
-  - *id301
-  - *id302
+  - *id305
+  - *id306
 - label: "\u010C\xEDna"
   url: Cina
   count: 1
   members:
-  - *id472
+  - *id475
 - label: "Est\xF3nsko"
   url: Estonsko
   count: 1
   members:
-  - *id473
+  - *id476
 - label: "F\xEDnsko"
   url: Finsko
   count: 1
   members:
-  - *id474
+  - *id477
 - label: "\xCDrsko"
   url: Irsko
   count: 1
   members:
-  - *id475
+  - *id478
 - label: Izrael
   url: Izrael
   count: 1
   members:
-  - *id476
+  - *id479
 - label: Japonsko
   url: Japonsko
   count: 1
   members:
-  - *id477
+  - *id480
 - label: "Ju\u017En\xE1 K\xF3rea"
   url: Juzna_Korea
   count: 1
   members:
-  - *id478
+  - *id481
 - label: "Rusk\xE1 feder\xE1cia"
   url: Ruska_federacia
   count: 1
   members:
-  - *id479
+  - *id482
 - label: "\u0160panielsko"
   url: Spanielsko
   count: 1
   members:
-  - *id480
+  - *id483
 - label: "Spojen\xE9 arabsk\xE9 emir\xE1ty"
   url: Spojene_arabske_emiraty
   count: 1
   members:
-  - *id481
+  - *id484
 h_updated: 27. 12. 2026
 h_updated_iso: '2026-12-27'
 area_menu:
 - name: "biol\xF3gia"
   url: biologia
-  n: 84
+  n: 85
 - name: "ekon\xF3mia a mana\u017Ement"
   url: ekonomia_a_manazment
   n: 22
 - name: fyzika
   url: fyzika
-  n: 85
+  n: 86
 - name: geovedy
   url: geovedy
   n: 38
 - name: "ch\xE9mia"
   url: chemia
-  n: 88
+  n: 89
 - name: informatika
   url: informatika
   n: 24
 - name: "in\u017Einierstvo"
   url: inzinierstvo
-  n: 33
+  n: 34
 - name: matematika
   url: matematika
   n: 23
 - name: "materi\xE1ly"
   url: materialy
-  n: 33
+  n: 34
 - name: "medic\xEDna"
   url: medicina
-  n: 137
+  n: 138
 - name: "spolo\u010Densk\xE9 vedy"
   url: spolocenske_vedy
   n: 14
