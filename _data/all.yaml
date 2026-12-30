@@ -155,9 +155,9 @@
   affiliation: Reichman University
   city: Herzliya
   country: Izrael
-  hindex: 183
+  hindex: 184
   scholar: https://scholar.google.com/citations?user=h8OgRLoAAAAJ
-  last_update: '2026-11-09'
+  last_update: '2026-12-30'
   links:
   - - "wikip\xE9dia"
     - https://en.wikipedia.org/wiki/Yehuda_Shoenfeld
@@ -1646,6 +1646,57 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "L\xEDvia Ludhov\xE1"
+  last: Ludhova
+  year: 1973
+  sex: "\u017Eena"
+  position: profesorka
+  field: "fyzika neutr\xEDn"
+  pribeh: "V J\xFClichu po\u010D\xFAva neutr\xEDna zo Slnka aj z nitra Zeme \u2014\
+    \ \u010Dastice, ktor\xE9 takmer ni\u010D nezasiahnu, okrem jej detektorov."
+  affiliation: "J\xFClich Research Centre"
+  city: "J\xFClich"
+  country: Nemecko
+  hindex: 68
+  scholar: https://scholar.google.com/citations?hl=en&user=qZt_50MAAAAJ
+  last_update: '2026-12-30'
+  links:
+  - - AcademiaNet
+    - https://www.academia-net.org/profil/prof-dr-dr-livia-ludhova/1877446
+  - - inspirehep
+    - https://inspirehep.net/authors/1059189
+  - - lab
+    - https://collaborations.fz-juelich.de/ikp/neutrino/index.html
+  - - LinkedIn
+    - https://www.linkedin.com/in/livia-ludhova-73985a6b/?originalSubdomain=de
+  - - orcid
+    - https://orcid.org/0000-0002-3875-0590
+  - - prabook
+    - https://prabook.com/web/livia.ludhova/13385
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Livia-Ludhova
+  - - science.sk
+    - https://science.dennikn.sk/kto-je-kto-v-slovenskej-vede/osobnosti/veda-a-vyskum/3519-livia-ludhova
+  - - travel
+    - https://www.livialudhova.com/about
+  - - web
+    - https://collaborations.fz-juelich.de/ikp/neutrino/group_mem/group_mem_livia.html
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/AAE-4487-2020
+  img: Livia_Ludhova_size_280px.jpg
+  photos_alt:
+  - alt/Livia_Ludhova_alt1.jpg
+  - alt/Livia_Ludhova_alt2.jpg
+  - alt/Livia_Ludhova_alt3.jpg
+  update_status: UPDATED
+  countryurl: Nemecko
+  fieldurl: fyzika_neutrin
+  area: fyzika
+  areaurl: fyzika
+  positionurl: profesorka
+  affiliationurl: Julich_Research_Centre
+  cityurl: Julich
+  sexurl: zena
 - name: Miro Zeman
   last: Zeman
   year: 1957
@@ -1710,57 +1761,6 @@
   affiliationurl: Oregon_Health_and_Science_University
   cityurl: Portland
   sexurl: muz
-- name: "L\xEDvia Ludhov\xE1"
-  last: Ludhova
-  year: 1973
-  sex: "\u017Eena"
-  position: profesorka
-  field: "fyzika neutr\xEDn"
-  pribeh: "V J\xFClichu po\u010D\xFAva neutr\xEDna zo Slnka aj z nitra Zeme \u2014\
-    \ \u010Dastice, ktor\xE9 takmer ni\u010D nezasiahnu, okrem jej detektorov."
-  affiliation: "J\xFClich Research Centre"
-  city: "J\xFClich"
-  country: Nemecko
-  hindex: 67
-  scholar: https://scholar.google.com/citations?hl=en&user=qZt_50MAAAAJ
-  last_update: '2026-10-23'
-  links:
-  - - AcademiaNet
-    - https://www.academia-net.org/profil/prof-dr-dr-livia-ludhova/1877446
-  - - inspirehep
-    - https://inspirehep.net/authors/1059189
-  - - lab
-    - https://collaborations.fz-juelich.de/ikp/neutrino/index.html
-  - - LinkedIn
-    - https://www.linkedin.com/in/livia-ludhova-73985a6b/?originalSubdomain=de
-  - - orcid
-    - https://orcid.org/0000-0002-3875-0590
-  - - prabook
-    - https://prabook.com/web/livia.ludhova/13385
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Livia-Ludhova
-  - - science.sk
-    - https://science.dennikn.sk/kto-je-kto-v-slovenskej-vede/osobnosti/veda-a-vyskum/3519-livia-ludhova
-  - - travel
-    - https://www.livialudhova.com/about
-  - - web
-    - https://collaborations.fz-juelich.de/ikp/neutrino/group_mem/group_mem_livia.html
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/AAE-4487-2020
-  img: Livia_Ludhova_size_280px.jpg
-  photos_alt:
-  - alt/Livia_Ludhova_alt1.jpg
-  - alt/Livia_Ludhova_alt2.jpg
-  - alt/Livia_Ludhova_alt3.jpg
-  update_status: UPDATED
-  countryurl: Nemecko
-  fieldurl: fyzika_neutrin
-  area: fyzika
-  areaurl: fyzika
-  positionurl: profesorka
-  affiliationurl: Julich_Research_Centre
-  cityurl: Julich
-  sexurl: zena
 - name: Peter Biely
   last: Biely
   year: 1941

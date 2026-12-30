@@ -169,7 +169,7 @@ hindex:
 - 32
 - 69
 - 37
-- 183
+- 184
 - 40
 - 50
 - 42
@@ -256,7 +256,7 @@ hindex:
 - 32
 - 53
 - 36
-- 67
+- 68
 - 35
 - 37
 - 59
@@ -671,7 +671,7 @@ fields:
   - 64
   - 30
   - 37
-  - 183
+  - 184
   - 40
   - 50
   - 32
@@ -862,7 +862,7 @@ fields:
   - 69
   - 35
   - 37
-  - 67
+  - 68
   - 66
   - 40
   - 31
@@ -1088,7 +1088,7 @@ year_hist_count: '[8,27,63,70,70,41,4,201]'
 year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1979,y:265,name:'Roman Lys\xE1k',id:'Lysak:Cesko:Ceska_akademia_vied:Praha:vedec:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1983,y:242,name:'Pavol Barto\u0161',id:'Bartos:Slovensko:Univerzita_Komenskeho:Bratislava:docent:subjadrova_fyzika:muz',field:'subjadrov\xE1\
-  \ fyzika',area:'fyzika'},{x:1948,y:183,name:'Yehuda Shoenfeld',id:'Shoenfeld:Izrael:Reichman_University:Herzliya:profesor:imunologia:muz',field:'imunol\xF3\
+  \ fyzika',area:'fyzika'},{x:1948,y:184,name:'Yehuda Shoenfeld',id:'Shoenfeld:Izrael:Reichman_University:Herzliya:profesor:imunologia:muz',field:'imunol\xF3\
   gia',area:'medic\xEDna'},{x:1946,y:181,name:'Branislav Sit\xE1r',id:'Sitar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:subjadrova_fyzika:muz',field:'subjadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1962,y:110,name:'Jozef G\xE9cz',id:'Gecz:Australia:Adelaide_University:Adelaide:profesor:neurogenetika:muz',field:'neurogenetika',area:'medic\xED\
   na'},{x:1959,y:109,name:'Mari\xE1n Bresti\u010D',id:'Brestic:Slovensko:Slovenska_polnohospodarska_univerzita:Nitra:profesor:fyziologia_rastlin:muz',field:'fyziol\xF3\
@@ -1123,9 +1123,9 @@ year_hindex_xy: "[{x:1952,y:280,name:'Stanislav Tok\xE1r',id:'Tokar:Slovensko:Un
   mia',area:'fyzika'},{x:1970,y:69,name:'R\xF3bert Kr\xE1lovics',id:'Kralovics:Rakusko:Medical_University_of_Vienna:Vieden:vedec:hematologia:muz',field:'hematol\xF3\
   gia',area:'medic\xEDna'},{x:1942,y:69,name:'Pavel Povinec',id:'Povinec:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:jadrova_fyzika:muz',field:'jadrov\xE1\
   \ fyzika',area:'fyzika'},{x:1973,y:68,name:'Peter Kubatka',id:'Kubatka:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:onkologia:muz',field:'onkol\xF3\
-  gia',area:'medic\xEDna'},{x:1957,y:68,name:'Miro Zeman',id:'Zeman:Holandsko:Delft_University_of_Technology:Delft:profesor:fotovoltaika:muz',field:'fotovoltaika',area:'fyzika'},{x:1973,y:67,name:'L\xED\
-  via Ludhov\xE1',id:'Ludhova:Nemecko:Julich_Research_Centre:Julich:profesorka:fyzika_neutrin:zena',field:'fyzika\
-  \ neutr\xEDn',area:'fyzika'},{x:1941,y:66,name:'Peter Biely',id:'Biely:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:biochemia:muz',field:'bioch\xE9\
+  gia',area:'medic\xEDna'},{x:1973,y:68,name:'L\xEDvia Ludhov\xE1',id:'Ludhova:Nemecko:Julich_Research_Centre:Julich:profesorka:fyzika_neutrin:zena',field:'fyzika\
+  \ neutr\xEDn',area:'fyzika'},{x:1957,y:68,name:'Miro Zeman',id:'Zeman:Holandsko:Delft_University_of_Technology:Delft:profesor:fotovoltaika:muz',field:'fotovoltaika',area:'fyzika'},{x:1941,y:66,name:'Peter\
+  \ Biely',id:'Biely:Slovensko:Slovenska_akademia_vied:Bratislava:vedec:biochemia:muz',field:'bioch\xE9\
   mia',area:'ch\xE9mia'},{x:1957,y:66,name:'Vladim\xEDr Bu\u017Eek',id:'Buzek:Slovensko:Slovenska_akademia_vied:Bratislava:profesor:kvantova_fyzika:muz',field:'kvantov\xE1\
   \ fyzika',area:'fyzika'},{x:1971,y:64,name:'Alexandra Bra\u017Einov\xE1',id:'Brazinova:Slovensko:Univerzita_Komenskeho:Bratislava:profesorka:epidemiologia:zena',field:'epidemiol\xF3\
   gia',area:'medic\xEDna'},{x:1969,y:64,name:'Mari\xE1n Hajd\xFAch',id:'Hajduch:Cesko:Univerzita_Palackeho_v_Olomouci:Olomouc:docent:onkologia:muz',field:'onkol\xF3\
@@ -1433,7 +1433,7 @@ odbor: "['medic\xEDna','fyzika','ch\xE9mia','biol\xF3gia','in\u017Einierstvo','g
 odborCount: '[114,79,72,66,28,25,21,21,18,17,12,11]'
 odborMin: '[30,30,30,30,30,30,30,30,30,30,32,31]'
 odborAvg: '[49.3,57.7,41.5,42.5,43.8,41.4,38.8,40.1,38.3,46.9,49.5,41.4]'
-odborMax: '[183,280,66,109,108,92,59,59,83,95,82,56]'
+odborMax: '[184,280,66,109,108,92,59,59,83,95,82,56]'
 odborMedian: '[44.0,42.0,39.0,35.5,36.0,37.0,37.0,38.0,34.5,40.0,43.5,38.0]'
 odborUrl: '[''medicina'',''fyzika'',''chemia'',''biologia'',''inzinierstvo'',''geovedy'',''ekonomia_a_manazment'',''materialy'',''matematika'',''informatika'',''umela_inteligencia'',''spolocenske_vedy'']'
 odbor_key:
@@ -1743,7 +1743,7 @@ odbor_key:
 place: "['Slovensko','zahrani\u010Die']"
 placeCount: '[249,235]'
 placeMin: '[30,30]'
-placeAvg: '[43.2,49.7]'
+placeAvg: '[43.2,49.8]'
 placeMax: '[280,265]'
 city_markers: "[{name:'Bratislava',country:'Slovensko',count:165,lat:48.1516988,lon:17.1093063,url:'Bratislava'},{name:'Ko\u0161\
   ice',country:'Slovensko',count:35,lat:48.7172272,lon:21.2496774,url:'Kosice'},{name:'Praha',country:'\u010C\
@@ -1927,7 +1927,7 @@ sk_institutions: "[{name:'Slovensk\xE1 akad\xE9mia vied',city:'Bratislava',count
   an Galusek',h:43}]},{name:'Univerzita Mateja Bela',city:'Bansk\xE1 Bystrica',count:1,lat:48.684,lon:19.146,url:'Univerzita_Mateja_Bela',names:[{name:'Miroslav\
   \ Medve\u010F',h:31}]}]"
 record_area: "[{name:'Stanislav Tok\xE1r',h:280,id:'Tokar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:subjadrova_fyzika:muz',area:'fyzika'},{name:'Yehuda\
-  \ Shoenfeld',h:183,id:'Shoenfeld:Izrael:Reichman_University:Herzliya:profesor:imunologia:muz',area:'medic\xED\
+  \ Shoenfeld',h:184,id:'Shoenfeld:Izrael:Reichman_University:Herzliya:profesor:imunologia:muz',area:'medic\xED\
   na'},{name:'Mari\xE1n Bresti\u010D',h:109,id:'Brestic:Slovensko:Slovenska_polnohospodarska_univerzita:Nitra:profesor:fyziologia_rastlin:muz',area:'biol\xF3\
   gia'},{name:'Sl\xE1vka Jadlovsk\xE1',h:108,id:'Jadlovska:Slovensko:Technicka_univerzita_v_Kosiciach:Presov:odborna_asistentka:kybernetika:zena',area:'in\u017E\
   inierstvo'},{name:'Kl\xE1ra Nahrstedt',h:95,id:'Nahrstedt:USA:University_of_Illinois_Urbana-Champaign:Urbana-Champaign:profesorka:distribuovane_systemy:zena',area:'informatika'},{name:'J\xE1\
@@ -1940,7 +1940,7 @@ record_area: "[{name:'Stanislav Tok\xE1r',h:280,id:'Tokar:Slovensko:Univerzita_K
   ly'},{name:'Andrea Madarasov\xE1 Geckov\xE1',h:56,id:'Geckova:Slovensko:Univerzita_Pavla_Jozefa_Safarika:Kosice:profesorka:socialna_psychologia:zena',area:'spolo\u010D\
   ensk\xE9 vedy'}]"
 record_decade: "[{name:'J\xE1n Vil\u010Dek',h:102,id:'Vilcek:USA:New_York_University:New_York:profesor:imunologia:muz',decade:'1930s'},{name:'Yehuda\
-  \ Shoenfeld',h:183,id:'Shoenfeld:Izrael:Reichman_University:Herzliya:profesor:imunologia:muz',decade:'1940s'},{name:'Stanislav\
+  \ Shoenfeld',h:184,id:'Shoenfeld:Izrael:Reichman_University:Herzliya:profesor:imunologia:muz',decade:'1940s'},{name:'Stanislav\
   \ Tok\xE1r',h:280,id:'Tokar:Slovensko:Univerzita_Komenskeho:Bratislava:profesor:subjadrova_fyzika:muz',decade:'1950s'},{name:'Jozef\
   \ G\xE9cz',h:110,id:'Gecz:Australia:Adelaide_University:Adelaide:profesor:neurogenetika:muz',decade:'1960s'},{name:'Roman\
   \ Lys\xE1k',h:265,id:'Lysak:Cesko:Ceska_akademia_vied:Praha:vedec:subjadrova_fyzika:muz',decade:'1970s'},{name:'Pavol\
@@ -1954,7 +1954,7 @@ conn_areas:
   - &id479
     name: Yehuda Shoenfeld
     last: Shoenfeld
-    hindex: 183
+    hindex: 184
     field: "imunol\xF3gia"
     area: "medic\xEDna"
     affiliation: Reichman University
@@ -3875,6 +3875,21 @@ conn_areas:
     affiliationurl: Univerzita_Komenskeho
     cityurl: Bratislava
     countryurl: Slovensko
+  - &id437
+    name: "L\xEDvia Ludhov\xE1"
+    last: Ludhova
+    hindex: 68
+    field: "fyzika neutr\xEDn"
+    area: fyzika
+    affiliation: "J\xFClich Research Centre"
+    city: "J\xFClich"
+    country: Nemecko
+    img: Livia_Ludhova_size_280px.jpg
+    card_id: Ludhova:Nemecko:Julich_Research_Centre:Julich:profesorka:fyzika_neutrin:zena
+    areaurl: fyzika
+    affiliationurl: Julich_Research_Centre
+    cityurl: Julich
+    countryurl: Nemecko
   - &id298
     name: Miro Zeman
     last: Zeman
@@ -3890,21 +3905,6 @@ conn_areas:
     affiliationurl: Delft_University_of_Technology
     cityurl: Delft
     countryurl: Holandsko
-  - &id437
-    name: "L\xEDvia Ludhov\xE1"
-    last: Ludhova
-    hindex: 67
-    field: "fyzika neutr\xEDn"
-    area: fyzika
-    affiliation: "J\xFClich Research Centre"
-    city: "J\xFClich"
-    country: Nemecko
-    img: Livia_Ludhova_size_280px.jpg
-    card_id: Ludhova:Nemecko:Julich_Research_Centre:Julich:profesorka:fyzika_neutrin:zena
-    areaurl: fyzika
-    affiliationurl: Julich_Research_Centre
-    cityurl: Julich
-    countryurl: Nemecko
   - &id004
     name: "Vladim\xEDr Bu\u017Eek"
     last: Buzek
