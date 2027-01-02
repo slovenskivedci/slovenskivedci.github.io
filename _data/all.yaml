@@ -1608,6 +1608,39 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: "Maro\u0161 Feren\u010D\xEDk"
+  last: Ferencik
+  year: null
+  sex: "mu\u017E"
+  position: docent
+  field: "kardiol\xF3gia"
+  pribeh: "V Oregone \u010D\xEDta CT srdca tak, aby sa plak na vencoch priznal sk\xF4\
+    r, ne\u017E urob\xED dramu."
+  affiliation: Oregon Health and Science University
+  city: Portland
+  country: USA
+  hindex: 68
+  scholar: https://scholar.google.com/citations?user=3R-9xP4AAAAJ
+  last_update: '2027-01-02'
+  links:
+  - - LinkedIn
+    - https://www.linkedin.com/in/maros-ferencik-2861587/
+  - - SCCT
+    - https://scct.org/page/BioMarosFerencik
+  - - twitter
+    - https://mobile.twitter.com/cardiacctguy
+  - - web
+    - https://www.ohsu.edu/people/maros-ferencik-md-phd
+  img: Maros_Ferencik_size_280px.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: kardiologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: docent
+  affiliationurl: Oregon_Health_and_Science_University
+  cityurl: Portland
+  sexurl: muz
 - name: Peter Kubatka
   last: Kubatka
   year: 1973
@@ -1727,39 +1760,6 @@
   positionurl: profesor
   affiliationurl: Delft_University_of_Technology
   cityurl: Delft
-  sexurl: muz
-- name: "Maro\u0161 Feren\u010D\xEDk"
-  last: Ferencik
-  year: null
-  sex: "mu\u017E"
-  position: docent
-  field: "kardiol\xF3gia"
-  pribeh: "V Oregone \u010D\xEDta CT srdca tak, aby sa plak na vencoch priznal sk\xF4\
-    r, ne\u017E urob\xED dramu."
-  affiliation: Oregon Health and Science University
-  city: Portland
-  country: USA
-  hindex: 67
-  scholar: https://scholar.google.com/citations?user=3R-9xP4AAAAJ
-  last_update: '2026-11-16'
-  links:
-  - - LinkedIn
-    - https://www.linkedin.com/in/maros-ferencik-2861587/
-  - - SCCT
-    - https://scct.org/page/BioMarosFerencik
-  - - twitter
-    - https://mobile.twitter.com/cardiacctguy
-  - - web
-    - https://www.ohsu.edu/people/maros-ferencik-md-phd
-  img: Maros_Ferencik_size_280px.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: kardiologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: docent
-  affiliationurl: Oregon_Health_and_Science_University
-  cityurl: Portland
   sexurl: muz
 - name: Peter Biely
   last: Biely
@@ -1900,6 +1900,34 @@
   affiliationurl: Univerzita_Palackeho_v_Olomouci
   cityurl: Olomouc
   sexurl: muz
+- name: "P\xE1l Maurovich-Horvat"
+  last: Maurovich-Horvat
+  year: 1978
+  sex: "mu\u017E"
+  position: profesor
+  field: "kardiovaskul\xE1rna r\xE1diol\xF3gia"
+  pribeh: "Narodil sa v Kom\xE1rne a zmaturoval na tamoj\u0161om Gymn\xE1ziu Hansa\
+    \ Selyeho. Na Semmelweisovej univerzite v Budape\u0161ti vedie Kliniku lek\xE1\
+    rskeho zobrazovania a pomocou CT h\u013Ead\xE1 v srdcov\xFDch tepn\xE1ch nebezpe\u010D\
+    n\xE9 plaky sk\xF4r, ne\u017E sp\xF4sobia infarkt."
+  affiliation: Semmelweisova univerzita
+  city: "Budape\u0161\u0165"
+  country: "Ma\u010Farsko"
+  hindex: 64
+  scholar: https://scholar.google.com/citations?user=l-SLNAYAAAAJ
+  last_update: '2027-01-02'
+  links:
+  - - "wikip\xE9dia"
+    - https://hu.wikipedia.org/wiki/Maurovich-Horvat_P%C3%A1l
+  img: Pal_Maurovich-Horvat_size_280px.jpg
+  countryurl: Madarsko
+  fieldurl: kardiovaskularna_radiologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: Semmelweisova_univerzita
+  cityurl: Budapest
+  sexurl: muz
 - name: Ivan Rektor
   last: Rektor
   year: 1948-2026
@@ -1965,34 +1993,6 @@
   positionurl: docent
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
-  sexurl: muz
-- name: "P\xE1l Maurovich-Horvat"
-  last: Maurovich-Horvat
-  year: 1978
-  sex: "mu\u017E"
-  position: profesor
-  field: "kardiovaskul\xE1rna r\xE1diol\xF3gia"
-  pribeh: "Narodil sa v Kom\xE1rne a zmaturoval na tamoj\u0161om Gymn\xE1ziu Hansa\
-    \ Selyeho. Na Semmelweisovej univerzite v Budape\u0161ti vedie Kliniku lek\xE1\
-    rskeho zobrazovania a pomocou CT h\u013Ead\xE1 v srdcov\xFDch tepn\xE1ch nebezpe\u010D\
-    n\xE9 plaky sk\xF4r, ne\u017E sp\xF4sobia infarkt."
-  affiliation: Semmelweisova univerzita
-  city: "Budape\u0161\u0165"
-  country: "Ma\u010Farsko"
-  hindex: 63
-  scholar: https://scholar.google.com/citations?user=l-SLNAYAAAAJ
-  last_update: '2026-11-09'
-  links:
-  - - "wikip\xE9dia"
-    - https://hu.wikipedia.org/wiki/Maurovich-Horvat_P%C3%A1l
-  img: Pal_Maurovich-Horvat_size_280px.jpg
-  countryurl: Madarsko
-  fieldurl: kardiovaskularna_radiologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesor
-  affiliationurl: Semmelweisova_univerzita
-  cityurl: Budapest
   sexurl: muz
 - name: Philipp Kukura
   last: Kukura
@@ -4599,6 +4599,51 @@
   affiliationurl: Slovenska_zdravotnicka_univerzita
   cityurl: Bratislava
   sexurl: muz
+- name: Michal Bajdich
+  last: Bajdich
+  year: ''
+  sex: "mu\u017E"
+  position: vedec
+  field: "v\xFDpo\u010Dtov\xE1 katal\xFDza"
+  pribeh: "V Standforde po\u010D\xEDta katalyz\xE1tory, k\xFDm sa z elektr\xF3dy nestane\
+    \ slu\u0161n\xFD robotn\xEDk energetiky."
+  affiliation: Stanford University
+  city: Menlo Park
+  country: USA
+  hindex: 49
+  scholar: https://scholar.google.com/citations?hl=en&user=x9sZ1Q4AAAAJ
+  last_update: '2027-01-02'
+  links:
+  - - Catalysis-Hub
+    - https://www.catalysis-hub.org
+  - - facebook
+    - https://www.facebook.com/michal.bajdich.37
+  - - LinkedIn
+    - https://www.linkedin.com/in/michal-bajdich-1a1b3426
+  - - loop
+    - https://loop.frontiersin.org/people/1122602/overview
+  - - orcid
+    - https://orcid.org/0000-0003-1168-8616
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Michal-Bajdich
+  - - Stanford
+    - https://profiles.stanford.edu/michal-bajdich
+  - - SUNCAT Stanford
+    - https://suncat.stanford.edu/people/michal-bajdich
+  - - "\u017Eivotopis"
+    - https://suncat.stanford.edu/sites/default/files/MBajdich_CV_late_2020_0.pdf
+  img: Michal_Bajdich_size_280px.jpg
+  photos_alt:
+  - alt/Michal_Bajdich_alt1.jpg
+  update_status: UPDATED
+  countryurl: USA
+  fieldurl: vypoctova_katalyza
+  area: "ch\xE9mia"
+  areaurl: chemia
+  positionurl: vedec
+  affiliationurl: Stanford_University
+  cityurl: Menlo_Park
+  sexurl: muz
 - name: "Eva \u010Cul\xE1kov\xE1"
   last: Culakova
   year: ''
@@ -4664,6 +4709,43 @@
   positionurl: profesor
   affiliationurl: Ostravska_univerzita
   cityurl: Ostrava
+  sexurl: muz
+- name: Marek Hatala
+  last: Hatala
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "d\xE1tov\xE1 veda"
+  pribeh: "D\xE1ta a u\u010Denie na Univerzite Simona Frasera: vzdel\xE1vacie technol\xF3\
+    gie, ktor\xE9 vedia, \u010Do \u0161tudent e\u0161te nevie, slu\u0161ne."
+  affiliation: Simon Fraser University
+  city: Surrey
+  country: Kanada
+  hindex: 49
+  scholar: https://scholar.google.com/citations?user=ApdHT0UAAAAJ&hl=en
+  last_update: '2027-01-02'
+  links:
+  - - dblp
+    - https://dblp.org/pid/37/2425.html
+  - - LinkedIn
+    - https://www.linkedin.com/in/marek-hatala-9887972/?originalSubdomain=ca
+  - - research.com
+    - https://research.com/u/marek-hatala
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Marek-Hatala
+  - - web
+    - https://www.sfu.ca/siat/people/research-faculty/marek-hatala.html
+  img: Marek_Hatala_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Kanada
+  fieldurl: datova_veda
+  area: informatika
+  areaurl: informatika
+  area2: "spolo\u010Densk\xE9 vedy"
+  area2url: spolocenske_vedy
+  positionurl: profesor
+  affiliationurl: Simon_Fraser_University
+  cityurl: Surrey
   sexurl: muz
 - name: "Nat\xE1lia Ku\u010D\xEDrkov\xE1"
   last: Kucirkova
@@ -4775,51 +4857,6 @@
   positionurl: profesor
   affiliationurl: Semmelweisova_univerzita
   cityurl: Budapest
-  sexurl: muz
-- name: Michal Bajdich
-  last: Bajdich
-  year: ''
-  sex: "mu\u017E"
-  position: vedec
-  field: "v\xFDpo\u010Dtov\xE1 katal\xFDza"
-  pribeh: "V Standforde po\u010D\xEDta katalyz\xE1tory, k\xFDm sa z elektr\xF3dy nestane\
-    \ slu\u0161n\xFD robotn\xEDk energetiky."
-  affiliation: Stanford University
-  city: Menlo Park
-  country: USA
-  hindex: 48
-  scholar: https://scholar.google.com/citations?hl=en&user=x9sZ1Q4AAAAJ
-  last_update: '2026-12-13'
-  links:
-  - - Catalysis-Hub
-    - https://www.catalysis-hub.org
-  - - facebook
-    - https://www.facebook.com/michal.bajdich.37
-  - - LinkedIn
-    - https://www.linkedin.com/in/michal-bajdich-1a1b3426
-  - - loop
-    - https://loop.frontiersin.org/people/1122602/overview
-  - - orcid
-    - https://orcid.org/0000-0003-1168-8616
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Michal-Bajdich
-  - - Stanford
-    - https://profiles.stanford.edu/michal-bajdich
-  - - SUNCAT Stanford
-    - https://suncat.stanford.edu/people/michal-bajdich
-  - - "\u017Eivotopis"
-    - https://suncat.stanford.edu/sites/default/files/MBajdich_CV_late_2020_0.pdf
-  img: Michal_Bajdich_size_280px.jpg
-  photos_alt:
-  - alt/Michal_Bajdich_alt1.jpg
-  update_status: UPDATED
-  countryurl: USA
-  fieldurl: vypoctova_katalyza
-  area: "ch\xE9mia"
-  areaurl: chemia
-  positionurl: vedec
-  affiliationurl: Stanford_University
-  cityurl: Menlo_Park
   sexurl: muz
 - name: "Juraj Balkovi\u010D"
   last: Balkovic
@@ -4950,43 +4987,6 @@
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
-- name: Marek Hatala
-  last: Hatala
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "d\xE1tov\xE1 veda"
-  pribeh: "D\xE1ta a u\u010Denie na Univerzite Simona Frasera: vzdel\xE1vacie technol\xF3\
-    gie, ktor\xE9 vedia, \u010Do \u0161tudent e\u0161te nevie, slu\u0161ne."
-  affiliation: Simon Fraser University
-  city: Surrey
-  country: Kanada
-  hindex: 48
-  scholar: https://scholar.google.com/citations?user=ApdHT0UAAAAJ&hl=en
-  last_update: '2026-08-25'
-  links:
-  - - dblp
-    - https://dblp.org/pid/37/2425.html
-  - - LinkedIn
-    - https://www.linkedin.com/in/marek-hatala-9887972/?originalSubdomain=ca
-  - - research.com
-    - https://research.com/u/marek-hatala
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Marek-Hatala
-  - - web
-    - https://www.sfu.ca/siat/people/research-faculty/marek-hatala.html
-  img: Marek_Hatala_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Kanada
-  fieldurl: datova_veda
-  area: informatika
-  areaurl: informatika
-  area2: "spolo\u010Densk\xE9 vedy"
-  area2url: spolocenske_vedy
-  positionurl: profesor
-  affiliationurl: Simon_Fraser_University
-  cityurl: Surrey
-  sexurl: muz
 - name: "Branislav Hredz\xE1k"
   last: Hredzak
   year: ''
@@ -5044,6 +5044,33 @@
   positionurl: docent
   affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
+  sexurl: muz
+- name: Peter Kabos
+  last: Kabos
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "onkol\xF3gia rakoviny prsn\xEDka"
+  pribeh: "Medic\xEDnu vy\u0161tudoval na Univerzite Komensk\xE9ho. V Colorade dnes\
+    \ lie\u010Di pacientky s rakovinou prsn\xEDka a sk\xFAma, pre\u010Do n\xE1dory\
+    \ prest\xE1vaj\xFA reagova\u0165 na hormon\xE1lnu lie\u010Dbu."
+  affiliation: University of Colorado Anschutz Medical Campus
+  city: Aurora
+  country: USA
+  hindex: 48
+  scholar: https://scholar.google.com/citations?user=3j_f_90AAAAJ
+  last_update: '2027-01-02'
+  links:
+  - - web
+    - https://som.cuanschutz.edu/Profiles/Faculty/Profile/13514
+  img: Peter_Kabos_size_280px.jpg
+  countryurl: USA
+  fieldurl: onkologia_rakoviny_prsnika
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: profesor
+  affiliationurl: University_of_Colorado_Anschutz_Medical_Campus
+  cityurl: Aurora
   sexurl: muz
 - name: "Iveta Nagyov\xE1"
   last: Nagyova
@@ -5308,33 +5335,6 @@
   positionurl: profesor
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
-  sexurl: muz
-- name: Peter Kabos
-  last: Kabos
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "onkol\xF3gia rakoviny prsn\xEDka"
-  pribeh: "Medic\xEDnu vy\u0161tudoval na Univerzite Komensk\xE9ho. V Colorade dnes\
-    \ lie\u010Di pacientky s rakovinou prsn\xEDka a sk\xFAma, pre\u010Do n\xE1dory\
-    \ prest\xE1vaj\xFA reagova\u0165 na hormon\xE1lnu lie\u010Dbu."
-  affiliation: University of Colorado Anschutz Medical Campus
-  city: Aurora
-  country: USA
-  hindex: 47
-  scholar: https://scholar.google.com/citations?user=3j_f_90AAAAJ
-  last_update: '2026-10-30'
-  links:
-  - - web
-    - https://som.cuanschutz.edu/Profiles/Faculty/Profile/13514
-  img: Peter_Kabos_size_280px.jpg
-  countryurl: USA
-  fieldurl: onkologia_rakoviny_prsnika
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: profesor
-  affiliationurl: University_of_Colorado_Anschutz_Medical_Campus
-  cityurl: Aurora
   sexurl: muz
 - name: "Tom\xE1\u0161 Kirchhoff"
   last: Kirchhoff
@@ -6096,6 +6096,33 @@
   affiliationurl: Univerzita_Komenskeho
   cityurl: Bratislava
   sexurl: muz
+- name: Sergej Hloch
+  last: Hloch
+  year: ''
+  sex: "mu\u017E"
+  position: profesor
+  field: "v\xFDrobn\xE9 technol\xF3gie"
+  pribeh: "V Ko\u0161iciach re\u017Ee vodn\xFDm l\xFA\u010Dom: v\xFDrobn\xE1 technol\xF3\
+    gia, ktor\xE1 vode d\xE1va povolanie a kovu pokoru."
+  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
+  city: "Ko\u0161ice"
+  country: Slovensko
+  hindex: 45
+  scholar: https://scholar.google.sk/citations?user=uZbRKFUAAAAJ&amp;hl=sk
+  last_update: '2027-01-02'
+  links:
+  - - web
+    - http://kavt.fvt.tuke.sk/katedra/zamestnanci/4
+  img: Sergej_Hloch_size_280px.jpeg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: vyrobne_technologie
+  area: "in\u017Einierstvo"
+  areaurl: inzinierstvo
+  positionurl: profesor
+  affiliationurl: Technicka_univerzita_v_Kosiciach
+  cityurl: Kosice
+  sexurl: muz
 - name: "Pavol Juh\xE1s"
   last: Juhas
   year: ''
@@ -6387,33 +6414,6 @@
   positionurl: profesor
   affiliationurl: University_of_Strathclyde
   cityurl: Glasgow
-  sexurl: muz
-- name: Sergej Hloch
-  last: Hloch
-  year: ''
-  sex: "mu\u017E"
-  position: profesor
-  field: "v\xFDrobn\xE9 technol\xF3gie"
-  pribeh: "V Ko\u0161iciach re\u017Ee vodn\xFDm l\xFA\u010Dom: v\xFDrobn\xE1 technol\xF3\
-    gia, ktor\xE1 vode d\xE1va povolanie a kovu pokoru."
-  affiliation: "Technick\xE1 univerzita v Ko\u0161iciach"
-  city: "Ko\u0161ice"
-  country: Slovensko
-  hindex: 44
-  scholar: https://scholar.google.sk/citations?user=uZbRKFUAAAAJ&amp;hl=sk
-  last_update: '2026-08-30'
-  links:
-  - - web
-    - http://kavt.fvt.tuke.sk/katedra/zamestnanci/4
-  img: Sergej_Hloch_size_280px.jpeg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: vyrobne_technologie
-  area: "in\u017Einierstvo"
-  areaurl: inzinierstvo
-  positionurl: profesor
-  affiliationurl: Technicka_univerzita_v_Kosiciach
-  cityurl: Kosice
   sexurl: muz
 - name: "Roman Horv\xE1th"
   last: Horvath
@@ -6813,6 +6813,45 @@
   areaurl: chemia
   positionurl: profesor
   affiliationurl: Slovenska_technicka_univerzita
+  cityurl: Bratislava
+  sexurl: muz
+- name: Jozef Ukropec
+  last: Ukropec
+  year: 1974
+  sex: "mu\u017E"
+  position: vedec
+  field: "patofyziol\xF3gia"
+  pribeh: "Tukov\xE9 tkanivo na SAV: adipocyt u\u0148ho nie je vrecko, ale endokrinn\xFD\
+    \ kolega s n\xE1zorom."
+  affiliation: "Slovensk\xE1 akad\xE9mia vied"
+  city: Bratislava
+  country: Slovensko
+  hindex: 43
+  scholar: https://scholar.google.com/citations?user=geK1ms0AAAAJ&amp;hl=en
+  last_update: '2027-01-02'
+  links:
+  - - ESET Science Award
+    - https://www.esetscienceaward.sk/sk/finalisti/jozef-ukropec
+  - - loop
+    - https://loop.frontiersin.org/people/506233/overview
+  - - orcid
+    - https://orcid.org/0000-0001-8401-6621
+  - - ResearchGate
+    - https://www.researchgate.net/profile/Jozef_Ukropec
+  - - web
+    - https://www.sav.sk/?lang=en&doc=user-org-user&user_no=1273
+  - - Web of Science
+    - https://www.webofscience.com/wos/author/rid/HSD-8319-2023
+  - - "\u017Eivotopis"
+    - https://www.sav.sk/?lang=en&doc=user-org-user&user_no=1273&action=cv
+  img: Jozef_Ukropec_size_280px.jpg
+  update_status: UPDATED
+  countryurl: Slovensko
+  fieldurl: patofyziologia
+  area: "medic\xEDna"
+  areaurl: medicina
+  positionurl: vedec
+  affiliationurl: Slovenska_akademia_vied
   cityurl: Bratislava
   sexurl: muz
 - name: Oskar Vafek
@@ -7336,45 +7375,6 @@
   positionurl: docent
   affiliationurl: MBZUAI
   cityurl: Abu_Dhabi
-  sexurl: muz
-- name: Jozef Ukropec
-  last: Ukropec
-  year: 1974
-  sex: "mu\u017E"
-  position: vedec
-  field: "patofyziol\xF3gia"
-  pribeh: "Tukov\xE9 tkanivo na SAV: adipocyt u\u0148ho nie je vrecko, ale endokrinn\xFD\
-    \ kolega s n\xE1zorom."
-  affiliation: "Slovensk\xE1 akad\xE9mia vied"
-  city: Bratislava
-  country: Slovensko
-  hindex: 42
-  scholar: https://scholar.google.com/citations?user=geK1ms0AAAAJ&amp;hl=en
-  last_update: '2026-08-25'
-  links:
-  - - ESET Science Award
-    - https://www.esetscienceaward.sk/sk/finalisti/jozef-ukropec
-  - - loop
-    - https://loop.frontiersin.org/people/506233/overview
-  - - orcid
-    - https://orcid.org/0000-0001-8401-6621
-  - - ResearchGate
-    - https://www.researchgate.net/profile/Jozef_Ukropec
-  - - web
-    - https://www.sav.sk/?lang=en&doc=user-org-user&user_no=1273
-  - - Web of Science
-    - https://www.webofscience.com/wos/author/rid/HSD-8319-2023
-  - - "\u017Eivotopis"
-    - https://www.sav.sk/?lang=en&doc=user-org-user&user_no=1273&action=cv
-  img: Jozef_Ukropec_size_280px.jpg
-  update_status: UPDATED
-  countryurl: Slovensko
-  fieldurl: patofyziologia
-  area: "medic\xEDna"
-  areaurl: medicina
-  positionurl: vedec
-  affiliationurl: Slovenska_akademia_vied
-  cityurl: Bratislava
   sexurl: muz
 - name: "Juraj Bujd\xE1k"
   last: Bujdak
@@ -14294,6 +14294,32 @@
   affiliationurl: Technicka_univerzita_vo_Zvolene
   cityurl: Zvolen
   sexurl: muz
+- name: "Tom\xE1\u0161 Szemes"
+  last: Szemes
+  year: 1980
+  sex: "mu\u017E"
+  position: docent
+  field: genomika
+  pribeh: "V Genetone \u010D\xEDta \u013Eudsk\xE9 gen\xF3my tak, aby diagn\xF3za pri\u0161\
+    la ako spr\xE1va, nie ako z\xE1hada v rodokmeni."
+  affiliation: "Univerzita Komensk\xE9ho"
+  city: Bratislava
+  country: Slovensko
+  hindex: 32
+  scholar: https://scholar.google.com/citations?hl=sk&user=DrkNZcIAAAAJ
+  last_update: '2027-01-02'
+  links:
+  - - web
+    - https://geneton.sk/en/team/szemes/
+  img: Tomas_Szemes_size_280px.jpg
+  countryurl: Slovensko
+  fieldurl: genomika
+  area: "biol\xF3gia"
+  areaurl: biologia
+  positionurl: docent
+  affiliationurl: Univerzita_Komenskeho
+  cityurl: Bratislava
+  sexurl: muz
 - name: "Milan Bal\xE1\u017E"
   last: Balaz
   year: ''
@@ -14971,32 +14997,6 @@
   positionurl: profesor
   affiliationurl: Univerzita_Pavla_Jozefa_Safarika
   cityurl: Kosice
-  sexurl: muz
-- name: "Tom\xE1\u0161 Szemes"
-  last: Szemes
-  year: 1980
-  sex: "mu\u017E"
-  position: docent
-  field: genomika
-  pribeh: "V Genetone \u010D\xEDta \u013Eudsk\xE9 gen\xF3my tak, aby diagn\xF3za pri\u0161\
-    la ako spr\xE1va, nie ako z\xE1hada v rodokmeni."
-  affiliation: "Univerzita Komensk\xE9ho"
-  city: Bratislava
-  country: Slovensko
-  hindex: 31
-  scholar: https://scholar.google.com/citations?hl=sk&user=DrkNZcIAAAAJ
-  last_update: '2026-10-04'
-  links:
-  - - web
-    - https://geneton.sk/en/team/szemes/
-  img: Tomas_Szemes_size_280px.jpg
-  countryurl: Slovensko
-  fieldurl: genomika
-  area: "biol\xF3gia"
-  areaurl: biologia
-  positionurl: docent
-  affiliationurl: Univerzita_Komenskeho
-  cityurl: Bratislava
   sexurl: muz
 - name: "Tom\xE1\u0161 Tak\xE1\u010D"
   last: Takac
